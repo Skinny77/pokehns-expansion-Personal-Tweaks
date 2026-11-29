@@ -11,6 +11,7 @@
 >9. rework route encounters to add diversity - in progress
 >10. Add egg and tutor moves to move relearner in Blackthorn - planned
 >11. remove heart scale cost from move relearner in blackthorn - planned
+>12. add dynamic trainer levels (https://www.pokecommunity.com/threads/tutorial-set-trainers-pokémons-levels-dynamically.427634/) - planned
 
 
 ![HnS Logo](HnS_Logo.png)
