@@ -7300,11 +7300,11 @@ AI: Basic Trainer
 Mugshot: Green
 Items: Potion / Potion
 
-Pineco @ Quick Claw
+Pineco @ Damp Rock
 Level: 15
 Ability: Sturdy
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
-- Tackle
+- Light Screen
 - Protect
 - Bug Bite
 - Rain Dance
@@ -7313,7 +7313,7 @@ Shuckle @ Oran Berry
 Level: 15
 Ability: Sturdy
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
-- Defense Curl
+- Infestation
 - Acid
 - Sticky Web
 - Wrap
@@ -7345,7 +7345,7 @@ IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Leech Life
 - Confusion
 
-Scyther @ Toxic Orb
+Scyther @ Silver Powder
 Level: 16
 Ability: Swarm
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
