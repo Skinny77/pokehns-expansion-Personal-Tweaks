@@ -1,4 +1,5 @@
 #include "global.h"
+#include "caps.h"
 #include "battle.h"
 #include "battle_anim.h"
 #include "challenge_menu.h"
@@ -2001,6 +2002,40 @@ void CustomTrainerPartyAssignMoves(struct Pokemon *mon, const struct TrainerMon 
     }
 }
 
+static bool8 ShouldScaleTrainerClass(u8 trainerClass)
+{
+    switch (trainerClass)
+    {
+    // Johto & Kanto Gym Leaders, Elite Four, Champion, Rivals, and Bosses
+    case TRAINER_CLASS_LEADER_HNS:
+    case TRAINER_CLASS_LEADER_KANTO_HNS:
+    case TRAINER_CLASS_ELITE_FOUR_HNS:
+    case TRAINER_CLASS_CHAMPION_HNS:
+    case TRAINER_CLASS_RIVAL_HNS:
+    case TRAINER_CLASS_ROCKET_ADMIN_HNS:
+    case TRAINER_CLASS_MYSTERY_MAN_HNS:
+    case TRAINER_CLASS_KIMONO_GIRL_HNS:
+    case TRAINER_CLASS_PKMN_TRAINER_1_HNS:
+    case TRAINER_CLASS_PROFESSOR_HNS:
+    case TRAINER_CLASS_DEVELOPER_HNS:
+    case TRAINER_CLASS_SAGE_HNS
+    // Vanilla / FRLG fallbacks just in case any trainer uses them
+    case TRAINER_CLASS_LEADER:
+    case TRAINER_CLASS_ELITE_FOUR:
+    case TRAINER_CLASS_CHAMPION:
+    case TRAINER_CLASS_RIVAL:
+    case TRAINER_CLASS_LEADER_FRLG:
+    case TRAINER_CLASS_ELITE_FOUR_FRLG:
+    case TRAINER_CLASS_CHAMPION_FRLG:
+    case TRAINER_CLASS_RIVAL_EARLY_FRLG:
+    case TRAINER_CLASS_RIVAL_LATE_FRLG:
+    case TRAINER_CLASS_BOSS_FRLG:
+        return FALSE;
+    default:
+        return TRUE;
+    }
+}
+
 u8 CreateNPCTrainerPartyFromTrainer(struct Pokemon *party, const struct Trainer *trainer, bool32 firstTrainer, u32 battleTypeFlags)
 {
     u32 personalityValue;
@@ -2027,6 +2062,75 @@ u8 CreateNPCTrainerPartyFromTrainer(struct Pokemon *party, const struct Trainer 
 
         u32 monIndices[monsCount];
         DoTrainerPartyPool(trainer, monIndices, monsCount, battleTypeFlags);
+        
+        u16 baseDynamicLevel = 0;
+        u8 levelSpread[2] = {0, 0};
+        u16 partyLevelAdjust = 0;
+        u8 validMons = 0;
+        static const u8 minDynamicLevel = 3;
+        u32 currentLevelCap = GetCurrentLevelCap();
+        bool8 scaleTrainer = (party != gPlayerParty) && ShouldScaleTrainerClass(trainer->trainerClass);
+
+        if (scaleTrainer)
+        {
+            for (i = 0; i < PARTY_SIZE; i++)
+            {
+                u16 playerSpecies = GetMonData(&gPlayerParty[i], MON_DATA_SPECIES_OR_EGG);
+                if (playerSpecies == SPECIES_NONE)
+                    break;
+                if (playerSpecies == SPECIES_EGG)
+                    continue;
+
+                u8 monLvl = GetMonData(&gPlayerParty[i], MON_DATA_LEVEL);
+                baseDynamicLevel += monLvl;
+
+                if (validMons == 0)
+                {
+                    levelSpread[0] = monLvl;
+                    levelSpread[1] = monLvl;
+                }
+                else
+                {
+                    if (monLvl < levelSpread[0])
+                        levelSpread[0] = monLvl;
+                    else if (monLvl > levelSpread[1])
+                        levelSpread[1] = monLvl;
+                }
+                validMons++;
+            }
+
+            if (validMons > 0)
+            {
+                baseDynamicLevel /= validMons;
+                partyLevelAdjust = levelSpread[1] - levelSpread[0];
+
+                if (levelSpread[1] - baseDynamicLevel < 10)
+                    partyLevelAdjust = 0;
+                else if (levelSpread[1] - baseDynamicLevel < 20)
+                    partyLevelAdjust /= 10;
+                else if (levelSpread[1] - baseDynamicLevel < 30)
+                    partyLevelAdjust /= 5;
+                else if (levelSpread[1] - baseDynamicLevel < 40)
+                    partyLevelAdjust = (partyLevelAdjust * 3) / 10;
+                else if (levelSpread[1] - baseDynamicLevel < 50)
+                    partyLevelAdjust = (partyLevelAdjust * 2) / 5;
+                else if (levelSpread[1] - baseDynamicLevel < 60)
+                    partyLevelAdjust /= 2;
+                else if (levelSpread[1] - baseDynamicLevel < 70)
+                    partyLevelAdjust = (partyLevelAdjust * 3) / 5;
+                else if (levelSpread[1] - baseDynamicLevel < 80)
+                    partyLevelAdjust = (partyLevelAdjust * 7) / 10;
+                else if (levelSpread[1] - baseDynamicLevel < 90)
+                    partyLevelAdjust = (partyLevelAdjust * 4) / 5;
+
+                baseDynamicLevel += partyLevelAdjust;
+            }
+
+            if (baseDynamicLevel < minDynamicLevel)
+                baseDynamicLevel = minDynamicLevel;
+            if (baseDynamicLevel > currentLevelCap)
+                baseDynamicLevel = currentLevelCap;
+        }
 
         for (i = 0; i < monsCount; i++)
         {
@@ -2064,7 +2168,26 @@ u8 CreateNPCTrainerPartyFromTrainer(struct Pokemon *party, const struct Trainer 
                 #if RANDOMIZER_AVAILABLE == TRUE
                 species = RandomizeTrainerMon(trainer->trainerClass, i, monsCount, species);
                 #endif
-                CreateMon(&party[i], species, partyData[monIndex].lvl, personalityValue, otId);
+                u8 finalLvl = partyData[monIndex].lvl;
+
+                if (scaleTrainer && validMons > 0)
+                {
+                    s32 randDiff = (Random() % 5) - 2; // -2 to +2 level variance
+                    s32 scaledLvl = (s32)baseDynamicLevel + randDiff;
+
+                    if (scaledLvl < minDynamicLevel)
+                        scaledLvl = minDynamicLevel;
+                    if (scaledLvl > (s32)currentLevelCap)
+                        scaledLvl = currentLevelCap;
+                    if (scaledLvl > MAX_LEVEL)
+                        scaledLvl = MAX_LEVEL;
+
+                    if ((u8)scaledLvl > finalLvl)
+                        finalLvl = (u8)scaledLvl;
+                }
+
+                CreateMon(&party[i], species, finalLvl, personalityValue, otId);
+
             }
             SetMonData(&party[i], MON_DATA_HELD_ITEM, &partyData[monIndex].heldItem);
 
