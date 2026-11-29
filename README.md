@@ -5,6 +5,12 @@
 >3. Adding option to obtain sinnoh starters - planned
 >4. ability to set your starter - planned
 >5. Enable the Dexnav - Done
+>6. Tweak types of select final evo mons - Done
+>7. Adjust level up movepools - planned
+>8. improve gym leader teams - in progress
+>9. rework route encounters to add diversity - in progress
+>10. Add egg and tutor moves to move relearner in Blackthorn - planned
+>11. remove heart scale cost from move relearner in blackthorn - planned
 
 
 ![HnS Logo](HnS_Logo.png)
