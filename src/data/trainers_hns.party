@@ -7300,29 +7300,59 @@ AI: Basic Trainer
 Mugshot: Green
 Items: Potion / Potion
 
-Pineco
+Pineco @ Quick Claw
 Level: 15
+Ability: Sturdy
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
-- Pin Missile
-- Headbutt
+- Toxic Spikes
+- Protect
+- Bug Bite
+- Rain Dance
+
+Shuckle @ Oran Berry
+Level: 15
+Ability: Sturdy
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+- Defense Curl
 - Rollout
-- Harden
+- Sticky Web
+- Wrap
 
-Ledian
+Volbeat @ Magnet
 Level: 15
+Ability: Swarm
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
-- Thunder Punch
-- Comet Punch
-- Supersonic
-- Reflect
-
-Scyther @ Berry Juice
-Level: 16
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+- Thunder Wave
+- Spark
 - Quick Attack
+- U-Turn
+
+Surskit @ Mystic Water
+Level: 15
+Ability: Swift Swim
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+- Aqua Jet
+- Rain Dance
+- U-Turn
+- Icy Wind
+
+Dustox @ Black Sludge
+Level: 15
+Ability: Compound Eyes
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+- Poison Powder
+- Gust
+- Leech Life
+- Confusion
+
+Scyther @ Toxic Orb
+Level: 16
+Ability: Swarm
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+- Wing Attack
 - Fury Cutter
-- U Turn 
-- Pursuit
+- U-Turn
+- Quick Attack
 
 === TRAINER_BUGSY_2_HNS ===
 Name: BUGSY
