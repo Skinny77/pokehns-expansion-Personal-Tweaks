@@ -2018,7 +2018,6 @@ static bool8 ShouldScaleTrainerClass(u8 trainerClass)
     case TRAINER_CLASS_PKMN_TRAINER_1_HNS:
     case TRAINER_CLASS_PROFESSOR_HNS:
     case TRAINER_CLASS_DEVELOPER_HNS:
-    case TRAINER_CLASS_SAGE_HNS:
     // Vanilla / FRLG fallbacks just in case any trainer uses them
     case TRAINER_CLASS_LEADER:
     case TRAINER_CLASS_ELITE_FOUR:
