@@ -7176,14 +7176,19 @@ Double Battle: No
 AI: Basic Trainer
 Mugshot: Light Blue
 
-Skarmory @ Sharp Beak
+Swapping Sand Attack for Growl is a great call—accuracy drops are just as RNG-dependent as evasion boosts, whereas Growl creates a clean, predictable decision point (stay in and accept the Attack drop, or pivot out without getting punished by Spikes).
+Moving the Sharp Beak to Taillow also sharpens its role as the fast offensive glass cannon, and giving Skarmory a Rawst Berry gives it a specific thematic counterplay hook against early burn users like your Hisuian Growlithe or Slugma without making it unkillable.
+Here is the updated Falkner block ready to drop straight into your trainer data:
+### Falkner
+
+Skarmory @ Rawst Berry
 Level: 9
 Ability: Sturdy
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
-- Spikes
+- Wing Attack
 - Metal Claw
-- Peck
 - Leer
+- Growl
 
 Wingull @ Mystic Water
 Level: 10
@@ -7192,7 +7197,7 @@ IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Wing Attack
 - Water Gun
 - Quick Attack
-- U-Turn
+- Roost
 
 Gligar @ Poison Barb
 Level: 10
@@ -7203,32 +7208,32 @@ IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Poison Sting
 - Quick Attack
 
-Taillow @ Flame Orb
+Taillow @ Sharp Beak
 Level: 9
 Ability: Guts
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Peck
 - Quick Attack
-- Roost
+- Focus Energy
 - Work Up
 
 Murkrow @ Scope Lens
 Level: 9
-Ability: Prankster
+Ability: Super Luck
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Pursuit
 - Peck
-- Swagger
-- Torment
-
-Noctowl @ Focus Band
-Level: 11
-Ability: Tinted Lens
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
-- Hypnosis
+- Astonish
 - Roost
+
+Noctowl @ Oran Berry
+Level: 11
+Ability: Keen Eye
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+- Growl
 - Confusion
 - Peck
+- Reflect
 
 === TRAINER_FALKNER_2_HNS ===
 Name: FALKNER
