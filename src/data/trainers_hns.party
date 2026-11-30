@@ -6414,17 +6414,41 @@ Music: Hg Sage
 Double Battle: No
 AI: Check Bad Move
 
-Oddish
-Level: 7
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Weepinbell @ Miracle Seed
+Level: 11
+Ability: Chlorophyll
+Nature: Mild
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
-Sunkern
-Level: 8
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Meditite @ Oran Berry
+Level: 10
+Ability: Pure Power
+Nature: Jolly
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
-Bellsprout
-Level: 9
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Gastly @ Spell Tag
+Level: 10
+Ability: Levitate
+Nature: Timid
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+
+Elekid @ Magnet
+Level: 10
+Ability: Static
+Nature: Naive
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+
+Riolu @ Muscle Band
+Level: 11
+Ability: Inner Focus
+Nature: Hasty
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+
+Hoothoot @ Oran Berry
+Level: 11
+Ability: Insomnia
+Nature: Calm
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 === TRAINER_GAKU_HNS ===
 Name: GAKU
@@ -7300,11 +7324,11 @@ AI: Basic Trainer
 Mugshot: Green
 Items: Potion / Potion
 
-Pineco @ Quick Claw
+Pineco @ Damp Rock
 Level: 15
 Ability: Sturdy
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
-- Toxic Spikes
+- Light Screen
 - Protect
 - Bug Bite
 - Rain Dance
@@ -7313,8 +7337,8 @@ Shuckle @ Oran Berry
 Level: 15
 Ability: Sturdy
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
-- Defense Curl
-- Rollout
+- Infestation
+- Acid
 - Sticky Web
 - Wrap
 
@@ -7345,7 +7369,7 @@ IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Leech Life
 - Confusion
 
-Scyther @ Toxic Orb
+Scyther @ Silver Powder
 Level: 16
 Ability: Swarm
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
@@ -7424,25 +7448,55 @@ AI: Basic Trainer
 Mugshot: Pink
 Items: Super Potion / Potion
 
-Clefairy
+Growlithe @ Charcoal
 Level: 20
-IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
+Ability: Intimidate
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+- Flame Wheel
+- Headbutt
+- Bite
+- Roar
+
+Delcatty @ Silk Scarf
+Level: 20
+Ability: Cute Charm
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+- Fake Out
+- Disarming Voice
 - Headbutt
 - Charm
-- Sweet Kiss
-- Metronome
 
-Teddiursa
+Lopunny @ Black Belt
 Level: 20
-IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
-- Fury Swipes
-- Fake Tears
-- Lick
-- Mud Slap
+Ability: Limber
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+- Double Kick
+- Headbutt
+- Quick Attack
+- Attract
+
+Staravia @ Oran Berry
+Level: 20
+Ability: Intimidate
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+- Wing Attack
+- Quick Attack
+- Take Down
+- Feather Dance
+
+Bibarel @ Mystic Water
+Level: 20
+Ability: Unaware
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+- Aqua Jet
+- Headbutt
+- Bulldoze
+- Defense Curl
 
 Miltank @ Sitrus Berry
 Level: 21
-IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
+Ability: Thick Fat
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Rollout
 - Attract
 - Stomp
@@ -9521,29 +9575,59 @@ AI: Basic Trainer
 Mugshot: Dark Red
 Items: Potion
 
-Zubat
-Level: 15
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-- Absorb
-- Supersonic
-- Poison Sting
-- Astonish
-
-Larvitar
+Vulpix-Alola @ Never-Melt Ice
 Level: 16
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-- Bite
-- Rock Throw
-- Screech
-- Sandstorm
+Ability: Snow Cloak
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+- Icy Wind
+- Disarming Voice
+- Extrasensory
+- Quick Attack
 
-Bayleef
+Bronzor @ Oran Berry
+Level: 16
+Ability: Levitate
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+- Confusion
+- Gyro Ball
+- Payback
+- Light Screen
+
+Slowpoke @ Mystic Water
+Level: 16
+Ability: Regenerator
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+- Water Pulse
+- Confusion
+- Yawn
+- Slack Off
+
+Misdreavus @ Spell Tag
+Level: 17
+Ability: Levitate
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+- Shadow Sneak
+- Psybeam
+- Will-O-Wisp
+- Icy Wind
+
+Riolu @ Black Belt
+Level: 17
+Ability: Inner Focus
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+- Force Palm
+- Bite
+- Quick Attack
+- Metal Claw
+
+Bayleef @ Miracle Seed
 Level: 18
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Ability: Overgrow
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 - Razor Leaf
+- Magical Leaf
 - Reflect
-- Poison Powder
-- Tackle
+- Synthesis
 
 === TRAINER_RIVAL_CHIKORITA_3_HNS ===
 Name: {B_RIVAL_NAME}
@@ -9841,29 +9925,59 @@ AI: Basic Trainer
 Mugshot: Dark Red
 Items: Potion
 
-Zubat
-Level: 15
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-- Absorb
-- Supersonic
-- Poison Sting
-- Astonish
-
-Larvitar
+Vulpix-Alola @ Never-Melt Ice
 Level: 16
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-- Bite
-- Rock Throw
-- Screech
-- Sandstorm
+Ability: Snow Cloak
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+- Icy Wind
+- Disarming Voice
+- Extrasensory
+- Quick Attack
 
-Quilava
+Bronzor @ Oran Berry
+Level: 16
+Ability: Levitate
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+- Confusion
+- Gyro Ball
+- Payback
+- Light Screen
+
+Slowpoke @ Mystic Water
+Level: 16
+Ability: Regenerator
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+- Water Pulse
+- Confusion
+- Yawn
+- Slack Off
+
+Misdreavus @ Spell Tag
+Level: 17
+Ability: Levitate
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+- Shadow Sneak
+- Psybeam
+- Will-O-Wisp
+- Icy Wind
+
+Riolu @ Black Belt
+Level: 17
+Ability: Inner Focus
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+- Force Palm
+- Bite
+- Quick Attack
+- Metal Claw
+
+Quilava @ Charcoal
 Level: 18
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-- Leer
-- Smokescreen
-- Ember
-- Tackle
+Ability: Blaze
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+- Flame Wheel
+- Quick Attack
+- Swift
+- Reversal
 
 === TRAINER_RIVAL_CYNDAQUIL_3_HNS ===
 Name: {B_RIVAL_NAME}
@@ -10161,29 +10275,59 @@ AI: Basic Trainer
 Mugshot: Dark Red
 Items: Potion
 
-Zubat
-Level: 15
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-- Absorb
-- Supersonic
-- Poison Sting
-- Astonish
-
-Larvitar
+Vulpix-Alola @ Never-Melt Ice
 Level: 16
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-- Bite
-- Rock Throw
-- Screech
-- Sandstorm
+Ability: Snow Cloak
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+- Icy Wind
+- Disarming Voice
+- Extrasensory
+- Quick Attack
 
-Croconaw
+Bronzor @ Oran Berry
+Level: 16
+Ability: Levitate
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+- Confusion
+- Gyro Ball
+- Payback
+- Light Screen
+
+Slowpoke @ Mystic Water
+Level: 16
+Ability: Regenerator
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+- Water Pulse
+- Confusion
+- Yawn
+- Slack Off
+
+Misdreavus @ Spell Tag
+Level: 17
+Ability: Levitate
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+- Shadow Sneak
+- Psybeam
+- Will-O-Wisp
+- Icy Wind
+
+Riolu @ Black Belt
+Level: 17
+Ability: Inner Focus
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+- Force Palm
+- Bite
+- Quick Attack
+- Metal Claw
+
+Croconaw @ Mystic Water
 Level: 18
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-- Scratch
-- Rage
-- Bubble Beam
-- Leer
+Ability: Torrent
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+- Water Pulse
+- Bite
+- Ice Fang
+- Scary Face
 
 === TRAINER_RIVAL_TOTODILE_3_HNS ===
 Name: {B_RIVAL_NAME}
@@ -10618,17 +10762,59 @@ Double Battle: No
 AI: Check Bad Move
 Mugshot: Dark Red
 
-Koffing
-Level: 12
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-
-Slowpoke
+Koffing @ Poison Barb
 Level: 13
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Ability: Levitate
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+- Sludge
+- Assurance
+- Clear Smog
+- Tackle
 
-Houndour
+Chinchou @ Magnet
+Level: 14
+Ability: Volt Absorb
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+- Spark
+- Bubble Beam
+- Icy Wind
+- Thunder Wave
+
+Tangela @ Miracle Seed
+Level: 14
+Ability: Chlorophyll
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+- Mega Drain
+- Vine Whip
+- Bind
+- Growth
+
+Sableye @ Black Glasses
+Level: 14
+Ability: Prankster
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+- Will-O-Wisp
+- Knock Off
+- Shadow Sneak
+- Taunt
+
+Croagunk @ Black Belt
+Level: 14
+Ability: Poison Touch
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+- Low Kick
+- Poison Sting
+- Pursuit
+- Mud-Slap
+
+Houndour @ Charcoal
 Level: 15
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Ability: Flash Fire
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+- Flame Wheel
+- Bite
+- Beat Up
+- Odor Sleuth
 
 === TRAINER_PROTON_2_HNS ===
 Name: PROTON
