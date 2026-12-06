@@ -37071,6 +37071,7 @@
 			      "species": "SPECIES_GOLDUCK"
 			    }
 			  ]
+			}
 			},
           "rock_smash_mons": {
             "encounter_rate": 60,
@@ -37459,6 +37460,7 @@
 			      "species": "SPECIES_GOLDUCK"
 			    }
 			  ]
+			}
 			},
 				"rock_smash_mons": {
 			  "encounter_rate": 20,
@@ -37489,6 +37491,7 @@
 			      "species": "SPECIES_MANKEY"
 			    }
 			  ]
+				}
 			},
 			"fishing_mons": {
 			  "encounter_rate": 30,
@@ -37643,6 +37646,7 @@
 			      "species": "SPECIES_GOLDUCK"
 			    }
 			  ]
+			}
 			},
 				"rock_smash_mons": {
 			  "encounter_rate": 20,
@@ -37673,6 +37677,7 @@
 			      "species": "SPECIES_MANKEY"
 			    }
 			  ]
+				}
 			},
 			"fishing_mons": {
 			  "encounter_rate": 30,
@@ -37728,6 +37733,7 @@
 			      "species": "SPECIES_POLIWRATH"
 			    }
 			  ]
+			}
 			},
         {
           "map": "MAP_DARK_CAVE_SOUTH_SIDE_HNS",
@@ -38255,6 +38261,7 @@
 			      "species": "SPECIES_MANKEY"
 			    }
 			  ]
+			}
 			},
         {
           "map": "MAP_ROUTE36_HNS",
@@ -38354,6 +38361,7 @@
 			      "species": "SPECIES_MANKEY"
 			    }
 			  ]
+			}
 			},
         {
           "map": "MAP_RUINS_OF_ALPH_B1F_HNS",
@@ -38551,6 +38559,7 @@
 			      "species": "SPECIES_MANKEY"
 			    }
 			  ]
+			}
 			},
           "fishing_mons": {
             "encounter_rate": 30,
@@ -38734,6 +38743,7 @@
 			      "species": "SPECIES_MANKEY"
 			    }
 			  ]
+			}
 			},
           "fishing_mons": {
             "encounter_rate": 30,
@@ -38887,6 +38897,7 @@
 			      "species": "SPECIES_GOLDUCK"
 			    }
 			  ]
+			}
 			},
 				"rock_smash_mons": {
 			  "encounter_rate": 20,
@@ -38917,6 +38928,7 @@
 			      "species": "SPECIES_MANKEY"
 			    }
 			  ]
+				}
 			},
 			"fishing_mons": {
 			  "encounter_rate": 30,
@@ -38972,6 +38984,7 @@
 			      "species": "SPECIES_POLIWRATH"
 			    }
 			  ]
+			}
 			},
         {
           "map": "MAP_ROUTE32_HNS",
@@ -39070,6 +39083,7 @@
 			      "species": "SPECIES_GOLDUCK"
 			    }
 			  ]
+			}
 			},
 				"rock_smash_mons": {
 			  "encounter_rate": 20,
@@ -39100,6 +39114,7 @@
 			      "species": "SPECIES_MANKEY"
 			    }
 			  ]
+				}
 			},
 			"fishing_mons": {
 			  "encounter_rate": 30,
@@ -39155,6 +39170,7 @@
 			      "species": "SPECIES_POLIWRATH"
 			    }
 			  ]
+			}
 			},
         {
           "map": "MAP_UNION_CAVE_1F_HNS",
@@ -39305,9 +39321,10 @@
 			    {
 			      "min_level": 30,
 			      "max_level": 35,
-			      "species": "SPECIES_KABUTO"
+			      "species": "SPECIES_OMANYTE"
 			    }
 			  ]
+			}
 			},
         {
           "map": "MAP_UNION_CAVE_B1F_HNS",
@@ -39393,7 +39410,7 @@
             {
               "min_level": 21,
               "max_level": 25,
-              "species": "SPECIES_SEEL"
+              "species": "SPECIES_MARILL"
             },
             {
               "min_level": 22,
@@ -39403,7 +39420,7 @@
             {
               "min_level": 24,
               "max_level": 26,
-              "species": "SPECIES_DEWGONG"
+              "species": "SPECIES_AZUMARILL"
             }
           ]
         },
@@ -39458,9 +39475,10 @@
 			    {
 			      "min_level": 30,
 			      "max_level": 35,
-			      "species": "SPECIES_KABUTO"
+			      "species": "SPECIES_OMANYTE"
 			    }
 			  ]
+			}
 			},
         {
           "map": "MAP_UNION_CAVE_B2F_HNS",
@@ -61400,6 +61418,7 @@
 			      "species": "SPECIES_GOLDUCK"
 			    }
 			  ]
+	  }
 			},
 			"rock_smash_mons": {
 			  "encounter_rate": 20,
@@ -61430,6 +61449,7 @@
 			      "species": "SPECIES_MANKEY"
 			    }
 			  ]
+			}
 			},
 			"fishing_mons": {
 			  "encounter_rate": 30,
@@ -61485,6 +61505,7 @@
 			      "species": "SPECIES_SQUIRTLE"
 			    }
 			  ]
+			}
 			},
         {
           "map": "MAP_NEW_BARK_TOWN_HNS",
@@ -61583,6 +61604,7 @@
 			      "species": "SPECIES_GOLDUCK"
 			    }
 			  ]
+	  }
 			},
 			"rock_smash_mons": {
 			  "encounter_rate": 20,
@@ -61613,6 +61635,7 @@
 			      "species": "SPECIES_MANKEY"
 			    }
 			  ]
+			}
 			},
 			"fishing_mons": {
 			  "encounter_rate": 30,
@@ -61668,6 +61691,7 @@
 			      "species": "SPECIES_SQUIRTLE"
 			    }
 			  ]
+			}
 			},
         {
           "map": "MAP_CHERRYGROVE_CITY_HNS",
@@ -61796,6 +61820,7 @@
 			      "species": "SPECIES_MANKEY"
 			    }
 			  ]
+			}
 			},
 		"fishing_mons": {
 			  "encounter_rate": 30,
@@ -61851,6 +61876,7 @@
 			      "species": "SPECIES_LUVDISK"
 			    }
 			  ]
+		}
 			},
         {
           "map": "MAP_CHERRYGROVE_CITY_HNS",
@@ -61949,6 +61975,7 @@
 			      "species": "SPECIES_GOLDUCK"
 			    }
 			  ]
+	  }
 			},
 			"rock_smash_mons": {
 			  "encounter_rate": 20,
@@ -61979,6 +62006,7 @@
 			      "species": "SPECIES_MANKEY"
 			    }
 			  ]
+			}
 			},
 			"fishing_mons": {
 			  "encounter_rate": 30,
@@ -62034,6 +62062,7 @@
 			      "species": "SPECIES_SQUIRTLE"
 			    }
 			  ]
+			}
 			},
         {
           "map": "MAP_CHERRYGROVE_CITY_HNS",
@@ -62162,6 +62191,7 @@
 			      "species": "SPECIES_MANKEY"
 			    }
 			  ]
+			}
 			},
 		"fishing_mons": {
 			  "encounter_rate": 30,
@@ -62217,6 +62247,7 @@
 			      "species": "SPECIES_LUVDISK"
 			    }
 			  ]
+		}
 			},
         {
           "map": "MAP_VIOLET_CITY_HNS",
@@ -62315,6 +62346,7 @@
 			      "species": "SPECIES_GOLDUCK"
 			    }
 			  ]
+			}
 			},
 			"rock_smash_mons": {
 			  "encounter_rate": 20,
@@ -62400,6 +62432,7 @@
 			      "species": "SPECIES_POLIWRATH"
 			    }
 			  ]
+			}
 			},
         {
           "map": "MAP_VIOLET_CITY_HNS",
@@ -62498,6 +62531,7 @@
 			      "species": "SPECIES_GOLDUCK"
 			    }
 			  ]
+			}
 			},
 			"rock_smash_mons": {
 			  "encounter_rate": 20,
@@ -62583,6 +62617,7 @@
 			      "species": "SPECIES_POLIWRATH"
 			    }
 			  ]
+			}
 			},
         {
           "map": "MAP_ECRUTEAK_CITY_HNS",
