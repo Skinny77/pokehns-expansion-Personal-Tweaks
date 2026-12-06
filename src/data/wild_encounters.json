@@ -61494,6 +61494,7 @@
 			      "species": "SPECIES_SQUIRTLE"
 			    }
 			  ]
+			}
 			},
         {
           "map": "MAP_NEW_BARK_TOWN_HNS",
@@ -61677,6 +61678,7 @@
 			      "species": "SPECIES_SQUIRTLE"
 			    }
 			  ]
+			}
 			},
         {
           "map": "MAP_CHERRYGROVE_CITY_HNS",
@@ -61860,6 +61862,7 @@
 			      "species": "SPECIES_LUVDISK"
 			    }
 			  ]
+		}
 			},
         {
           "map": "MAP_CHERRYGROVE_CITY_HNS",
@@ -62043,6 +62046,7 @@
 			      "species": "SPECIES_SQUIRTLE"
 			    }
 			  ]
+			}
 			},
         {
           "map": "MAP_CHERRYGROVE_CITY_HNS",
@@ -62226,6 +62230,7 @@
 			      "species": "SPECIES_LUVDISK"
 			    }
 			  ]
+		}
 			},
         {
           "map": "MAP_VIOLET_CITY_HNS",
@@ -62409,6 +62414,7 @@
 			      "species": "SPECIES_POLIWRATH"
 			    }
 			  ]
+			}
 			},
         {
           "map": "MAP_VIOLET_CITY_HNS",
@@ -62592,6 +62598,7 @@
 			      "species": "SPECIES_POLIWRATH"
 			    }
 			  ]
+			}
 			},
         {
           "map": "MAP_ECRUTEAK_CITY_HNS",
