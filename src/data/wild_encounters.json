@@ -38606,9 +38606,10 @@
               {
                 "min_level": 30,
                 "max_level": 35,
-                "species": "SPECIES_KABUTO"
+                "species": "SPECIES_RELICANTH"
               }
             ]
+		  }  
           },
         {
           "map": "MAP_RUINS_OF_ALPH_OUTSIDE_HNS",
