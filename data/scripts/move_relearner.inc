@@ -8,15 +8,7 @@ Common_EventScript_MoveRelearner::
 
 Common_EventScript_MoveRelearnerDynMultiChoice::
 	dynmultipush MoveRelearner_Text_LevelUpMoves, 0
-.if P_ENABLE_MOVE_RELEARNERS == TRUE
-	dynmultipush MoveRelearner_Text_EggMoves, 1
-	dynmultipush MoveRelearner_Text_TMMoves, 2
-	dynmultipush MoveRelearner_Text_TutormoveMoves, 3
-.else
-	call_if_set P_FLAG_EGG_MOVES, MoveRelearner_EventScript_PushEggMoves
-	istmrelearneractive MoveRelearner_EventScript_PushTMMoves
-	call_if_set P_FLAG_TUTOR_MOVES, MoveRelearner_EventScript_PushTutorMoves
-.endif @ P_ENABLE_MOVE_RELEARNERS
+	call MoveRelearner_EventScript_TryPushPost8BadgeMoves
 	dynmultipush MoveRelearner_Text_SeeYa, 4
 	dynmultistack 0, 0, FALSE, 5, 0, 0, DYN_MULTICHOICE_CB_NONE
 	closemessage
@@ -41,6 +33,25 @@ MoveRelearner_EventScript_PushTMMoves:
 
 MoveRelearner_EventScript_PushTutorMoves:
 	dynmultipush MoveRelearner_Text_TutormoveMoves, 3
+	return
+
+MoveRelearner_EventScript_TryPushPost8BadgeMoves:
+	goto_if_unset FLAG_BADGE01_GET, MoveRelearner_EventScript_BadgeCheckDone
+	goto_if_unset FLAG_BADGE02_GET, MoveRelearner_EventScript_BadgeCheckDone
+	goto_if_unset FLAG_BADGE03_GET, MoveRelearner_EventScript_BadgeCheckDone
+	goto_if_unset FLAG_BADGE04_GET, MoveRelearner_EventScript_BadgeCheckDone
+	goto_if_unset FLAG_BADGE05_GET, MoveRelearner_EventScript_BadgeCheckDone
+	goto_if_unset FLAG_BADGE06_GET, MoveRelearner_EventScript_BadgeCheckDone
+	goto_if_unset FLAG_BADGE07_GET, MoveRelearner_EventScript_BadgeCheckDone
+	goto_if_unset FLAG_BADGE08_GET, MoveRelearner_EventScript_BadgeCheckDone
+.if P_ENABLE_MOVE_RELEARNERS == TRUE
+	dynmultipush MoveRelearner_Text_EggMoves, 1
+	dynmultipush MoveRelearner_Text_TutormoveMoves, 3
+.else
+	call_if_set P_FLAG_EGG_MOVES, MoveRelearner_EventScript_PushEggMoves
+	call_if_set P_FLAG_TUTOR_MOVES, MoveRelearner_EventScript_PushTutorMoves
+.endif @ P_ENABLE_MOVE_RELEARNERS
+MoveRelearner_EventScript_BadgeCheckDone:
 	return
 
 MoveRelearner_EventScript_TeachLevelUpMoves:

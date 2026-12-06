@@ -8,7 +8,7 @@
           "type": "land_mons",
           "encounter_rates": [
             20,
-            20,
+            10,
             10,
             10,
             10,
@@ -36592,12 +36592,12 @@
               {
                 "min_level": 2,
                 "max_level": 3,
-                "species": "SPECIES_SENTRET"
+                "species": "SPECIES_PIDGEY"
               },
               {
                 "min_level": 2,
                 "max_level": 3,
-                "species": "SPECIES_PIDGEY"
+                "species": "SPECIES_SENTRET"
               },
               {
                 "min_level": 2,
@@ -36988,12 +36988,12 @@
               {
                 "min_level": 3,
                 "max_level": 4,
-                "species": "SPECIES_STARLY"
+                "species": "SPECIES_CATERPIE"
               },
               {
                 "min_level": 3,
                 "max_level": 4,
-                "species": "SPECIES_CATERPIE"
+                "species": "SPECIES_STARLY"
               },
               {
                 "min_level": 3,
@@ -37042,36 +37042,36 @@
               }
             ]
           },
-          "water_mons": {
-            "encounter_rate": 7,
-            "mons": [
-              {
-                "min_level": 15,
-                "max_level": 24,
-                "species": "SPECIES_POLIWAG"
-              },
-              {
-                "min_level": 15,
-                "max_level": 24,
-                "species": "SPECIES_POLIWAG"
-              },
-              {
-                "min_level": 15,
-                "max_level": 24,
-                "species": "SPECIES_POLIWAG"
-              },
-              {
-                "min_level": 20,
-                "max_level": 24,
-                "species": "SPECIES_POLIWHIRL"
-              },
-              {
-                "min_level": 20,
-                "max_level": 24,
-                "species": "SPECIES_POLIWAG"
-              }
-            ]
-          },
+			"water_mons": {
+			  "encounter_rate": 7,
+			  "mons": [
+			    {
+			      "min_level": 20,
+			      "max_level": 24,
+			      "species": "SPECIES_PSYDUCK"
+			    },
+			    {
+			      "min_level": 20,
+			      "max_level": 24,
+			      "species": "SPECIES_MARILL"
+			    },
+			    {
+			      "min_level": 21,
+			      "max_level": 25,
+			      "species": "SPECIES_LOMBRE"
+			    },
+			    {
+			      "min_level": 22,
+			      "max_level": 25,
+			      "species": "SPECIES_BIBAREL"
+			    },
+			    {
+			      "min_level": 24,
+			      "max_level": 26,
+			      "species": "SPECIES_GOLDUCK"
+			    }
+			  ]
+			},
           "rock_smash_mons": {
             "encounter_rate": 60,
             "mons": [
@@ -37182,17 +37182,17 @@
               {
                 "min_level": 3,
                 "max_level": 4,
-                "species": "SPECIES_SPINARAK"
-              },
-              {
-                "min_level": 3,
-                "max_level": 4,
                 "species": "SPECIES_HOOTHOOT"
               },
               {
                 "min_level": 3,
+                "max_level": 4,
+                "species": "SPECIES_ZUBAT"
+              },
+              {
+                "min_level": 3,
                 "max_level": 3,
-                "species": "SPECIES_SPINARAK"
+                "species": "SPECIES_ZUBAT"
               },
               {
                 "min_level": 3,
@@ -37217,12 +37217,12 @@
               {
                 "min_level": 4,
                 "max_level": 4,
-                "species": "SPECIES_ZUBAT"
+                "species": "SPECIES_SPINARAK"
               },
               {
                 "min_level": 4,
                 "max_level": 4,
-                "species": "SPECIES_ZUBAT"
+                "species": "SPECIES_SPINARAK"
               },
               {
                 "min_level": 3,
@@ -37376,12 +37376,12 @@
               {
                 "min_level": 4,
                 "max_level": 5,
-                "species": "SPECIES_BELLSPROUT"
+                "species": "SPECIES_LEDYBA"
               },
               {
                 "min_level": 4,
                 "max_level": 4,
-                "species": "SPECIES_LEDYBA"
+                "species": "SPECIES_BELLSPROUT"
               },
               {
                 "min_level": 4,
@@ -37430,122 +37430,121 @@
               }
             ]
           },
-          "water_mons": {
-            "encounter_rate": 7,
-            "mons": [
-              {
-                "min_level": 15,
-                "max_level": 24,
-                "species": "SPECIES_POLIWAG"
-              },
-              {
-                "min_level": 15,
-                "max_level": 24,
-                "species": "SPECIES_POLIWAG"
-              },
-              {
-                "min_level": 15,
-                "max_level": 24,
-                "species": "SPECIES_POLIWAG"
-              },
-              {
-                "min_level": 20,
-                "max_level": 24,
-                "species": "SPECIES_POLIWHIRL"
-              },
-              {
-                "min_level": 20,
-                "max_level": 24,
-                "species": "SPECIES_POLIWAG"
-              }
-            ]
-          },
-          "rock_smash_mons": {
-            "encounter_rate": 60,
-            "mons": [
-              {
-                "min_level": 10,
-                "max_level": 10,
-                "species": "SPECIES_PINECO"
-              },
-              {
-                "min_level": 10,
-                "max_level": 10,
-                "species": "SPECIES_EXEGGCUTE"
-              },
-              {
-                "min_level": 10,
-                "max_level": 10,
-                "species": "SPECIES_SPINARAK"
-              },
-              {
-                "min_level": 10,
-                "max_level": 10,
-                "species": "SPECIES_LEDYBA"
-              },
-              {
-                "min_level": 10,
-                "max_level": 10,
-                "species": "SPECIES_LEDYBA"
-              }
-            ]
-          },
-          "fishing_mons": {
-            "encounter_rate": 30,
-            "mons": [
-              {
-                "min_level": 10,
-                "max_level": 10,
-                "species": "SPECIES_MAGIKARP"
-              },
-              {
-                "min_level": 10,
-                "max_level": 10,
-                "species": "SPECIES_POLIWAG"
-              },
-              {
-                "min_level": 20,
-                "max_level": 20,
-                "species": "SPECIES_POLIWAG"
-              },
-              {
-                "min_level": 20,
-                "max_level": 20,
-                "species": "SPECIES_MAGIKARP"
-              },
-              {
-                "min_level": 40,
-                "max_level": 40,
-                "species": "SPECIES_POLIWAG"
-              },
-              {
-                "min_level": 40,
-                "max_level": 40,
-                "species": "SPECIES_MAGIKARP"
-              },
-              {
-                "min_level": 40,
-                "max_level": 40,
-                "species": "SPECIES_POLIWHIRL"
-              },
-              {
-                "min_level": 20,
-                "max_level": 20,
-                "species": "SPECIES_POLIWAG"
-              },
-              {
-                "min_level": 10,
-                "max_level": 10,
-                "species": "SPECIES_MAGIKARP"
-              },
-              {
-                "min_level": 40,
-                "max_level": 40,
-                "species": "SPECIES_POLIWAG"
-              }
-            ]
-          }
-        },
+			"water_mons": {
+			  "encounter_rate": 7,
+			  "mons": [
+			    {
+			      "min_level": 20,
+			      "max_level": 24,
+			      "species": "SPECIES_PSYDUCK"
+			    },
+			    {
+			      "min_level": 20,
+			      "max_level": 24,
+			      "species": "SPECIES_MARILL"
+			    },
+			    {
+			      "min_level": 21,
+			      "max_level": 25,
+			      "species": "SPECIES_LOMBRE"
+			    },
+			    {
+			      "min_level": 22,
+			      "max_level": 25,
+			      "species": "SPECIES_BIBAREL"
+			    },
+			    {
+			      "min_level": 24,
+			      "max_level": 26,
+			      "species": "SPECIES_GOLDUCK"
+			    }
+			  ]
+			},
+				"rock_smash_mons": {
+			  "encounter_rate": 20,
+			  "mons": [
+			    {
+			      "min_level": 10,
+			      "max_level": 13,
+			      "species": "SPECIES_AIPOM"
+			    },
+			    {
+			      "min_level": 10,
+			      "max_level": 13,
+			      "species": "SPECIES_PINECO"
+			    },
+			    {
+			      "min_level": 10,
+			      "max_level": 14,
+			      "species": "SPECIES_EXEGGCUTE"
+			    },
+			    {
+			      "min_level": 10,
+			      "max_level": 13,
+			      "species": "SPECIES_BURMY"
+			    },
+			    {
+			      "min_level": 11,
+			      "max_level": 14,
+			      "species": "SPECIES_MANKEY"
+			    }
+			  ]
+			},
+			"fishing_mons": {
+			  "encounter_rate": 30,
+			  "mons": [
+			    {
+			      "min_level": 5,
+			      "max_level": 8,
+			      "species": "SPECIES_POLIWAG"
+			    },
+			    {
+			      "min_level": 5,
+			      "max_level": 8,
+			      "species": "SPECIES_BUIZEL"
+			    },
+			    {
+			      "min_level": 16,
+			      "max_level": 20,
+			      "species": "SPECIES_POLIWHIRL"
+			    },
+			    {
+			      "min_level": 16,
+			      "max_level": 20,
+			      "species": "SPECIES_GOLDEEN"
+			    },
+			    {
+			      "min_level": 16,
+			      "max_level": 20,
+			      "species": "SPECIES_BARBOACH"
+			    },
+			    {
+			      "min_level": 32,
+			      "max_level": 36,
+			      "species": "SPECIES_FLOATZEL"
+			    },
+			    {
+			      "min_level": 32,
+			      "max_level": 36,
+			      "species": "SPECIES_WHISCASH"
+			    },
+			    {
+			      "min_level": 32,
+			      "max_level": 36,
+			      "species": "SPECIES_SEAKING"
+			    },
+			    {
+			      "min_level": 30,
+			      "max_level": 35,
+			      "species": "SPECIES_AZUMARILL"
+			    },
+			    {
+			      "min_level": 25,
+			      "max_level": 30,
+			      "species": "SPECIES_POLIWRATH"
+			    }
+			  ]
+			},
         {
           "map": "MAP_ROUTE31_HNS",
           "base_label": "gRoute31_hns_Night",
@@ -37560,12 +37559,12 @@
               {
                 "min_level": 4,
                 "max_level": 4,
-                "species": "SPECIES_POLIWAG"
+                "species": "SPECIES_SPINARAK"
               },
               {
                 "min_level": 4,
                 "max_level": 4,
-                "species": "SPECIES_SPINARAK"
+                "species": "SPECIES_POLIWAG"
               },
               {
                 "min_level": 5,
@@ -37614,122 +37613,121 @@
               }
             ]
           },
-          "water_mons": {
-            "encounter_rate": 7,
-            "mons": [
-              {
-                "min_level": 15,
-                "max_level": 24,
-                "species": "SPECIES_POLIWAG"
-              },
-              {
-                "min_level": 15,
-                "max_level": 24,
-                "species": "SPECIES_POLIWAG"
-              },
-              {
-                "min_level": 15,
-                "max_level": 24,
-                "species": "SPECIES_POLIWAG"
-              },
-              {
-                "min_level": 20,
-                "max_level": 24,
-                "species": "SPECIES_POLIWHIRL"
-              },
-              {
-                "min_level": 20,
-                "max_level": 24,
-                "species": "SPECIES_POLIWAG"
-              }
-            ]
-          },
-          "rock_smash_mons": {
-            "encounter_rate": 60,
-            "mons": [
-              {
-                "min_level": 10,
-                "max_level": 10,
-                "species": "SPECIES_PINECO"
-              },
-              {
-                "min_level": 10,
-                "max_level": 10,
-                "species": "SPECIES_EXEGGCUTE"
-              },
-              {
-                "min_level": 10,
-                "max_level": 10,
-                "species": "SPECIES_SPINARAK"
-              },
-              {
-                "min_level": 10,
-                "max_level": 10,
-                "species": "SPECIES_LEDYBA"
-              },
-              {
-                "min_level": 10,
-                "max_level": 10,
-                "species": "SPECIES_LEDYBA"
-              }
-            ]
-          },
-          "fishing_mons": {
-            "encounter_rate": 30,
-            "mons": [
-              {
-                "min_level": 10,
-                "max_level": 10,
-                "species": "SPECIES_WOOPER"
-              },
-              {
-                "min_level": 10,
-                "max_level": 10,
-                "species": "SPECIES_FEEBAS"
-              },
-              {
-                "min_level": 20,
-                "max_level": 20,
-                "species": "SPECIES_POLIWAG"
-              },
-              {
-                "min_level": 20,
-                "max_level": 20,
-                "species": "SPECIES_MAGIKARP"
-              },
-              {
-                "min_level": 40,
-                "max_level": 40,
-                "species": "SPECIES_POLIWAG"
-              },
-              {
-                "min_level": 40,
-                "max_level": 40,
-                "species": "SPECIES_MAGIKARP"
-              },
-              {
-                "min_level": 40,
-                "max_level": 40,
-                "species": "SPECIES_POLIWHIRL"
-              },
-              {
-                "min_level": 20,
-                "max_level": 20,
-                "species": "SPECIES_POLIWAG"
-              },
-              {
-                "min_level": 10,
-                "max_level": 10,
-                "species": "SPECIES_MAGIKARP"
-              },
-              {
-                "min_level": 40,
-                "max_level": 40,
-                "species": "SPECIES_POLIWAG"
-              }
-            ]
-          }
-        },
+			"water_mons": {
+			  "encounter_rate": 7,
+			  "mons": [
+			    {
+			      "min_level": 20,
+			      "max_level": 24,
+			      "species": "SPECIES_PSYDUCK"
+			    },
+			    {
+			      "min_level": 20,
+			      "max_level": 24,
+			      "species": "SPECIES_MARILL"
+			    },
+			    {
+			      "min_level": 21,
+			      "max_level": 25,
+			      "species": "SPECIES_LOMBRE"
+			    },
+			    {
+			      "min_level": 22,
+			      "max_level": 25,
+			      "species": "SPECIES_BIBAREL"
+			    },
+			    {
+			      "min_level": 24,
+			      "max_level": 26,
+			      "species": "SPECIES_GOLDUCK"
+			    }
+			  ]
+			},
+				"rock_smash_mons": {
+			  "encounter_rate": 20,
+			  "mons": [
+			    {
+			      "min_level": 10,
+			      "max_level": 13,
+			      "species": "SPECIES_AIPOM"
+			    },
+			    {
+			      "min_level": 10,
+			      "max_level": 13,
+			      "species": "SPECIES_PINECO"
+			    },
+			    {
+			      "min_level": 10,
+			      "max_level": 14,
+			      "species": "SPECIES_EXEGGCUTE"
+			    },
+			    {
+			      "min_level": 10,
+			      "max_level": 13,
+			      "species": "SPECIES_BURMY"
+			    },
+			    {
+			      "min_level": 11,
+			      "max_level": 14,
+			      "species": "SPECIES_MANKEY"
+			    }
+			  ]
+			},
+			"fishing_mons": {
+			  "encounter_rate": 30,
+			  "mons": [
+			    {
+			      "min_level": 5,
+			      "max_level": 8,
+			      "species": "SPECIES_POLIWAG"
+			    },
+			    {
+			      "min_level": 5,
+			      "max_level": 8,
+			      "species": "SPECIES_BUIZEL"
+			    },
+			    {
+			      "min_level": 16,
+			      "max_level": 20,
+			      "species": "SPECIES_POLIWHIRL"
+			    },
+			    {
+			      "min_level": 16,
+			      "max_level": 20,
+			      "species": "SPECIES_GOLDEEN"
+			    },
+			    {
+			      "min_level": 16,
+			      "max_level": 20,
+			      "species": "SPECIES_BARBOACH"
+			    },
+			    {
+			      "min_level": 32,
+			      "max_level": 36,
+			      "species": "SPECIES_FLOATZEL"
+			    },
+			    {
+			      "min_level": 32,
+			      "max_level": 36,
+			      "species": "SPECIES_WHISCASH"
+			    },
+			    {
+			      "min_level": 32,
+			      "max_level": 36,
+			      "species": "SPECIES_SEAKING"
+			    },
+			    {
+			      "min_level": 30,
+			      "max_level": 35,
+			      "species": "SPECIES_AZUMARILL"
+			    },
+			    {
+			      "min_level": 25,
+			      "max_level": 30,
+			      "species": "SPECIES_POLIWRATH"
+			    }
+			  ]
+			},
         {
           "map": "MAP_DARK_CAVE_SOUTH_SIDE_HNS",
           "base_label": "gDarkCave_SouthSide_hns_Day",
@@ -37744,12 +37742,12 @@
               {
                 "min_level": 2,
                 "max_level": 2,
-                "species": "SPECIES_GEODUDE"
+                "species": "SPECIES_ZUBAT"
               },
               {
                 "min_level": 2,
                 "max_level": 2,
-                "species": "SPECIES_ZUBAT"
+                "species": "SPECIES_GEODUDE"
               },
               {
                 "min_level": 3,
@@ -37804,27 +37802,27 @@
               {
                 "min_level": 5,
                 "max_level": 19,
-                "species": "SPECIES_MAGIKARP"
+                "species": "SPECIES_GOLDEEN"
               },
               {
                 "min_level": 5,
                 "max_level": 19,
-                "species": "SPECIES_MAGIKARP"
+                "species": "SPECIES_GOLDEEN"
               },
               {
                 "min_level": 5,
                 "max_level": 19,
-                "species": "SPECIES_MAGIKARP"
+                "species": "SPECIES_FEEBAS"
               },
               {
                 "min_level": 5,
                 "max_level": 19,
-                "species": "SPECIES_MAGIKARP"
+                "species": "SPECIES_FEEBAS"
               },
               {
                 "min_level": 5,
                 "max_level": 19,
-                "species": "SPECIES_MAGIKARP"
+                "species": "SPECIES_FEEBAS"
               }
             ]
           },
@@ -37832,58 +37830,57 @@
             "encounter_rate": 30,
             "mons": [
               {
-                "min_level": 10,
-                "max_level": 10,
-                "species": "SPECIES_CARVANHA"
-              },
-              {
-                "min_level": 10,
-                "max_level": 10,
+                "min_level": 6,
+                "max_level": 9,
                 "species": "SPECIES_GOLDEEN"
               },
               {
-                "min_level": 20,
+                "min_level": 6,
+                "max_level": 9,
+                "species": "SPECIES_CORPHISH"
+              },
+              {
+                "min_level": 16,
                 "max_level": 20,
-                "species": "SPECIES_GOLDEEN"
+                "species": "SPECIES_CHINCHOU"
               },
               {
-                "min_level": 20,
+                "min_level": 16,
                 "max_level": 20,
-                "species": "SPECIES_MAGIKARP"
+                "species": "SPECIES_CORPHISH"
               },
               {
-                "min_level": 40,
-                "max_level": 40,
-                "species": "SPECIES_GOLDEEN"
-              },
-              {
-                "min_level": 40,
-                "max_level": 40,
-                "species": "SPECIES_MAGIKARP"
-              },
-              {
-                "min_level": 40,
-                "max_level": 40,
-                "species": "SPECIES_SEAKING"
-              },
-              {
-                "min_level": 20,
+                "min_level": 16,
                 "max_level": 20,
-                "species": "SPECIES_MAGIKARP"
+                "species": "SPECIES_CHINCHOU"
               },
               {
-                "min_level": 10,
-                "max_level": 10,
-                "species": "SPECIES_MAGIKARP"
+                "min_level": 32,
+                "max_level": 36,
+                "species": "SPECIES_QUAGSIRE"
               },
               {
-                "min_level": 40,
-                "max_level": 40,
-                "species": "SPECIES_GOLDEEN"
+                "min_level": 32,
+                "max_level": 36,
+                "species": "SPECIES_CRAWDAUNT"
+              },
+              {
+                "min_level": 32,
+                "max_level": 36,
+                "species": "SPECIES_LUVDISK"
+              },
+              {
+                "min_level": 30,
+                "max_level": 35,
+                "species": "SPECIES_RELICANTH"
+              },
+              {
+                "min_level": 30,
+                "max_level": 35,
+                "species": "SPECIES_KABUTO"
               }
             ]
-          }
-        },
+          },
          {
           "map": "MAP_SPROUT_TOWER_2F_HNS",
           "base_label": "gSproutTower_2_hns_Day",
@@ -37898,12 +37895,12 @@
               {
                 "min_level": 3,
                 "max_level": 6,
-                "species": "SPECIES_BELLSPROUT"
+                "species": "SPECIES_MEDITITE"
               },
               {
                 "min_level": 3,
                 "max_level": 6,
-                "species": "SPECIES_MEDITITE"
+                "species": "SPECIES_BELLSPROUT"
               },
               {
                 "min_level": 3,
@@ -38228,37 +38225,36 @@
               }
             ]
           },
-          "rock_smash_mons": {
-            "encounter_rate": 60,
-            "mons": [
-              {
-                "min_level": 10,
-                "max_level": 10,
-                "species": "SPECIES_PINECO"
-              },
-              {
-                "min_level": 10,
-                "max_level": 10,
-                "species": "SPECIES_EXEGGCUTE"
-              },
-              {
-                "min_level": 10,
-                "max_level": 10,
-                "species": "SPECIES_SPINARAK"
-              },
-              {
-                "min_level": 10,
-                "max_level": 10,
-                "species": "SPECIES_LEDYBA"
-              },
-              {
-                "min_level": 10,
-                "max_level": 10,
-                "species": "SPECIES_LEDYBA"
-              }
-            ]
-          }
-        },
+			"rock_smash_mons": {
+			  "encounter_rate": 20,
+			  "mons": [
+			    {
+			      "min_level": 10,
+			      "max_level": 13,
+			      "species": "SPECIES_AIPOM"
+			    },
+			    {
+			      "min_level": 10,
+			      "max_level": 13,
+			      "species": "SPECIES_PINECO"
+			    },
+			    {
+			      "min_level": 10,
+			      "max_level": 14,
+			      "species": "SPECIES_EXEGGCUTE"
+			    },
+			    {
+			      "min_level": 10,
+			      "max_level": 13,
+			      "species": "SPECIES_BURMY"
+			    },
+			    {
+			      "min_level": 11,
+			      "max_level": 14,
+			      "species": "SPECIES_MANKEY"
+			    }
+			  ]
+			},
         {
           "map": "MAP_ROUTE36_HNS",
           "base_label": "gRoute36_hns_Night",
@@ -38328,6 +38324,36 @@
             ]
           }
         },
+			"rock_smash_mons": {
+			  "encounter_rate": 20,
+			  "mons": [
+			    {
+			      "min_level": 10,
+			      "max_level": 13,
+			      "species": "SPECIES_AIPOM"
+			    },
+			    {
+			      "min_level": 10,
+			      "max_level": 13,
+			      "species": "SPECIES_PINECO"
+			    },
+			    {
+			      "min_level": 10,
+			      "max_level": 14,
+			      "species": "SPECIES_EXEGGCUTE"
+			    },
+			    {
+			      "min_level": 10,
+			      "max_level": 13,
+			      "species": "SPECIES_BURMY"
+			    },
+			    {
+			      "min_level": 11,
+			      "max_level": 14,
+			      "species": "SPECIES_MANKEY"
+			    }
+			  ]
+			},
         {
           "map": "MAP_RUINS_OF_ALPH_B1F_HNS",
           "base_label": "gRuinsOfAlph_1_hns_Day",
@@ -38495,92 +38521,91 @@
               }
             ]
           },
-          "rock_smash_mons": {
-            "encounter_rate": 60,
-            "mons": [
-              {
-                "min_level": 30,
-                "max_level": 40,
-                "species": "SPECIES_SMEARGLE"
-              },
-              {
-                "min_level": 30,
-                "max_level": 40,
-                "species": "SPECIES_SMEARGLE"
-              },
-              {
-                "min_level": 30,
-                "max_level": 40,
-                "species": "SPECIES_SMEARGLE"
-              },
-              {
-                "min_level": 30,
-                "max_level": 40,
-                "species": "SPECIES_SMEARGLE"
-              },
-              {
-                "min_level": 30,
-                "max_level": 40,
-                "species": "SPECIES_SMEARGLE"
-              }
-            ]
-          },
+			"rock_smash_mons": {
+			  "encounter_rate": 20,
+			  "mons": [
+			    {
+			      "min_level": 10,
+			      "max_level": 13,
+			      "species": "SPECIES_SMEARGLE"
+			    },
+			    {
+			      "min_level": 10,
+			      "max_level": 13,
+			      "species": "SPECIES_PINECO"
+			    },
+			    {
+			      "min_level": 10,
+			      "max_level": 14,
+			      "species": "SPECIES_EXEGGCUTE"
+			    },
+			    {
+			      "min_level": 10,
+			      "max_level": 13,
+			      "species": "SPECIES_BURMY"
+			    },
+			    {
+			      "min_level": 11,
+			      "max_level": 14,
+			      "species": "SPECIES_MANKEY"
+			    }
+			  ]
+			},
           "fishing_mons": {
             "encounter_rate": 30,
             "mons": [
               {
-                "min_level": 10,
-                "max_level": 10,
-                "species": "SPECIES_MAGIKARP"
+                "min_level": 6,
+                "max_level": 9,
+                "species": "SPECIES_GOLDEEN"
               },
               {
-                "min_level": 10,
-                "max_level": 10,
-                "species": "SPECIES_POLIWAG"
+                "min_level": 6,
+                "max_level": 9,
+                "species": "SPECIES_WOOPER"
               },
               {
-                "min_level": 20,
+                "min_level": 16,
                 "max_level": 20,
-                "species": "SPECIES_POLIWAG"
+                "species": "SPECIES_CHINCHOU"
               },
               {
-                "min_level": 20,
+                "min_level": 16,
                 "max_level": 20,
-                "species": "SPECIES_MAGIKARP"
+                "species": "SPECIES_CORPHISH"
               },
               {
-                "min_level": 40,
-                "max_level": 40,
-                "species": "SPECIES_POLIWAG"
-              },
-              {
-                "min_level": 40,
-                "max_level": 40,
-                "species": "SPECIES_MAGIKARP"
-              },
-              {
-                "min_level": 40,
-                "max_level": 40,
-                "species": "SPECIES_POLIWHIRL"
-              },
-              {
-                "min_level": 20,
+                "min_level": 16,
                 "max_level": 20,
-                "species": "SPECIES_POLIWAG"
+                "species": "SPECIES_CHINCHOU"
               },
               {
-                "min_level": 10,
-                "max_level": 10,
-                "species": "SPECIES_MAGIKARP"
+                "min_level": 32,
+                "max_level": 36,
+                "species": "SPECIES_QUAGSIRE"
               },
               {
-                "min_level": 40,
-                "max_level": 40,
-                "species": "SPECIES_POLIWAG"
+                "min_level": 32,
+                "max_level": 36,
+                "species": "SPECIES_CRAWDAUNT"
+              },
+              {
+                "min_level": 32,
+                "max_level": 36,
+                "species": "SPECIES_LUVDISK"
+              },
+              {
+                "min_level": 30,
+                "max_level": 35,
+                "species": "SPECIES_RELICANTH"
+              },
+              {
+                "min_level": 30,
+                "max_level": 35,
+                "species": "SPECIES_KABUTO"
               }
             ]
-          }
-        },
+          },
         {
           "map": "MAP_RUINS_OF_ALPH_OUTSIDE_HNS",
           "base_label": "gRuinsOfAlph_hns_Night",
@@ -38679,62 +38704,91 @@
               }
             ]
           },
+			"rock_smash_mons": {
+			  "encounter_rate": 20,
+			  "mons": [
+			    {
+			      "min_level": 10,
+			      "max_level": 13,
+			      "species": "SPECIES_SMEARGLE"
+			    },
+			    {
+			      "min_level": 10,
+			      "max_level": 13,
+			      "species": "SPECIES_PINECO"
+			    },
+			    {
+			      "min_level": 10,
+			      "max_level": 14,
+			      "species": "SPECIES_EXEGGCUTE"
+			    },
+			    {
+			      "min_level": 10,
+			      "max_level": 13,
+			      "species": "SPECIES_BURMY"
+			    },
+			    {
+			      "min_level": 11,
+			      "max_level": 14,
+			      "species": "SPECIES_MANKEY"
+			    }
+			  ]
+			},
           "fishing_mons": {
             "encounter_rate": 30,
             "mons": [
               {
-                "min_level": 10,
-                "max_level": 10,
-                "species": "SPECIES_MAGIKARP"
+                "min_level": 6,
+                "max_level": 9,
+                "species": "SPECIES_GOLDEEN"
               },
               {
-                "min_level": 10,
-                "max_level": 10,
-                "species": "SPECIES_POLIWAG"
+                "min_level": 6,
+                "max_level": 9,
+                "species": "SPECIES_WOOPER"
               },
               {
-                "min_level": 20,
+                "min_level": 16,
                 "max_level": 20,
-                "species": "SPECIES_POLIWAG"
+                "species": "SPECIES_CHINCHOU"
               },
               {
-                "min_level": 20,
+                "min_level": 16,
                 "max_level": 20,
-                "species": "SPECIES_MAGIKARP"
+                "species": "SPECIES_CORPHISH"
               },
               {
-                "min_level": 40,
-                "max_level": 40,
-                "species": "SPECIES_POLIWAG"
-              },
-              {
-                "min_level": 40,
-                "max_level": 40,
-                "species": "SPECIES_MAGIKARP"
-              },
-              {
-                "min_level": 40,
-                "max_level": 40,
-                "species": "SPECIES_POLIWHIRL"
-              },
-              {
-                "min_level": 20,
+                "min_level": 16,
                 "max_level": 20,
-                "species": "SPECIES_POLIWAG"
+                "species": "SPECIES_CHINCHOU"
               },
               {
-                "min_level": 10,
-                "max_level": 10,
-                "species": "SPECIES_MAGIKARP"
+                "min_level": 32,
+                "max_level": 36,
+                "species": "SPECIES_QUAGSIRE"
               },
               {
-                "min_level": 40,
-                "max_level": 40,
-                "species": "SPECIES_POLIWAG"
+                "min_level": 32,
+                "max_level": 36,
+                "species": "SPECIES_CRAWDAUNT"
+              },
+              {
+                "min_level": 32,
+                "max_level": 36,
+                "species": "SPECIES_LUVDISK"
+              },
+              {
+                "min_level": 30,
+                "max_level": 35,
+                "species": "SPECIES_RELICANTH"
+              },
+              {
+                "min_level": 30,
+                "max_level": 35,
+                "species": "SPECIES_KABUTO"
               }
             ]
-          }
-        },
+          },
         {
           "map": "MAP_ROUTE32_HNS",
           "base_label": "gRoute32_hns_Day",
@@ -38754,7 +38808,7 @@
               {
                 "min_level": 5,
                 "max_level": 7,
-                "species": "SPECIES_MAREEP"
+                "species": "SPECIES_WOOPER"
               },
               {
                 "min_level": 7,
@@ -38803,122 +38857,121 @@
               }
             ]
           },
-          "water_mons": {
-            "encounter_rate": 7,
-            "mons": [
-              {
-                "min_level": 15,
-                "max_level": 19,
-                "species": "SPECIES_TENTACOOL"
-              },
-              {
-                "min_level": 15,
-                "max_level": 19,
-                "species": "SPECIES_TENTACOOL"
-              },
-              {
-                "min_level": 20,
-                "max_level": 24,
-                "species": "SPECIES_QUAGSIRE"
-              },
-              {
-                "min_level": 20,
-                "max_level": 24,
-                "species": "SPECIES_TENTACRUEL"
-              },
-              {
-                "min_level": 20,
-                "max_level": 24,
-                "species": "SPECIES_QUAGSIRE"
-              }
-            ]
-          },
-          "rock_smash_mons": {
-            "encounter_rate": 60,
-            "mons": [
-              {
-                "min_level": 10,
-                "max_level": 10,
-                "species": "SPECIES_PINECO"
-              },
-              {
-                "min_level": 10,
-                "max_level": 10,
-                "species": "SPECIES_EXEGGCUTE"
-              },
-              {
-                "min_level": 10,
-                "max_level": 10,
-                "species": "SPECIES_EKANS"
-              },
-              {
-                "min_level": 10,
-                "max_level": 10,
-                "species": "SPECIES_EKANS"
-              },
-              {
-                "min_level": 10,
-                "max_level": 10,
-                "species": "SPECIES_EKANS"
-              }
-            ]
-          },
-          "fishing_mons": {
-            "encounter_rate": 30,
-            "mons": [
-              {
-                "min_level": 10,
-                "max_level": 10,
-                "species": "SPECIES_MAGIKARP"
-              },
-              {
-                "min_level": 10,
-                "max_level": 15,
-                "species": "SPECIES_FINNEON"
-              },
-              {
-                "min_level": 20,
-                "max_level": 20,
-                "species": "SPECIES_TENTACOOL"
-              },
-              {
-                "min_level": 20,
-                "max_level": 20,
-                "species": "SPECIES_MAGIKARP"
-              },
-              {
-                "min_level": 20,
-                "max_level": 20,
-                "species": "SPECIES_QWILFISH"
-              },
-              {
-                "min_level": 40,
-                "max_level": 40,
-                "species": "SPECIES_MAGIKARP"
-              },
-              {
-                "min_level": 40,
-                "max_level": 40,
-                "species": "SPECIES_QWILFISH"
-              },
-              {
-                "min_level": 20,
-                "max_level": 20,
-                "species": "SPECIES_TENTACOOL"
-              },
-              {
-                "min_level": 10,
-                "max_level": 10,
-                "species": "SPECIES_MAGIKARP"
-              },
-              {
-                "min_level": 40,
-                "max_level": 40,
-                "species": "SPECIES_TENTACOOL"
-              }
-            ]
-          }
-        },
+			"water_mons": {
+			  "encounter_rate": 7,
+			  "mons": [
+			    {
+			      "min_level": 20,
+			      "max_level": 24,
+			      "species": "SPECIES_PSYDUCK"
+			    },
+			    {
+			      "min_level": 20,
+			      "max_level": 24,
+			      "species": "SPECIES_MARILL"
+			    },
+			    {
+			      "min_level": 21,
+			      "max_level": 25,
+			      "species": "SPECIES_LOMBRE"
+			    },
+			    {
+			      "min_level": 22,
+			      "max_level": 25,
+			      "species": "SPECIES_BIBAREL"
+			    },
+			    {
+			      "min_level": 24,
+			      "max_level": 26,
+			      "species": "SPECIES_GOLDUCK"
+			    }
+			  ]
+			},
+				"rock_smash_mons": {
+			  "encounter_rate": 20,
+			  "mons": [
+			    {
+			      "min_level": 10,
+			      "max_level": 13,
+			      "species": "SPECIES_AIPOM"
+			    },
+			    {
+			      "min_level": 10,
+			      "max_level": 13,
+			      "species": "SPECIES_PINECO"
+			    },
+			    {
+			      "min_level": 10,
+			      "max_level": 14,
+			      "species": "SPECIES_EXEGGCUTE"
+			    },
+			    {
+			      "min_level": 10,
+			      "max_level": 13,
+			      "species": "SPECIES_BURMY"
+			    },
+			    {
+			      "min_level": 11,
+			      "max_level": 14,
+			      "species": "SPECIES_MANKEY"
+			    }
+			  ]
+			},
+			"fishing_mons": {
+			  "encounter_rate": 30,
+			  "mons": [
+			    {
+			      "min_level": 5,
+			      "max_level": 8,
+			      "species": "SPECIES_POLIWAG"
+			    },
+			    {
+			      "min_level": 5,
+			      "max_level": 8,
+			      "species": "SPECIES_BUIZEL"
+			    },
+			    {
+			      "min_level": 16,
+			      "max_level": 20,
+			      "species": "SPECIES_POLIWHIRL"
+			    },
+			    {
+			      "min_level": 16,
+			      "max_level": 20,
+			      "species": "SPECIES_GOLDEEN"
+			    },
+			    {
+			      "min_level": 16,
+			      "max_level": 20,
+			      "species": "SPECIES_BARBOACH"
+			    },
+			    {
+			      "min_level": 32,
+			      "max_level": 36,
+			      "species": "SPECIES_FLOATZEL"
+			    },
+			    {
+			      "min_level": 32,
+			      "max_level": 36,
+			      "species": "SPECIES_WHISCASH"
+			    },
+			    {
+			      "min_level": 32,
+			      "max_level": 36,
+			      "species": "SPECIES_SEAKING"
+			    },
+			    {
+			      "min_level": 30,
+			      "max_level": 35,
+			      "species": "SPECIES_AZUMARILL"
+			    },
+			    {
+			      "min_level": 25,
+			      "max_level": 30,
+			      "species": "SPECIES_POLIWRATH"
+			    }
+			  ]
+			},
         {
           "map": "MAP_ROUTE32_HNS",
           "base_label": "gRoute32_hns_Night",
@@ -38938,7 +38991,7 @@
               {
                 "min_level": 5,
                 "max_level": 7,
-                "species": "SPECIES_WOOPER"
+                "species": "SPECIES_SPEAROW"
               },
               {
                 "min_level": 7,
@@ -38987,122 +39040,121 @@
               }
             ]
           },
-          "water_mons": {
-            "encounter_rate": 7,
-            "mons": [
-              {
-                "min_level": 15,
-                "max_level": 19,
-                "species": "SPECIES_TENTACOOL"
-              },
-              {
-                "min_level": 15,
-                "max_level": 19,
-                "species": "SPECIES_TENTACOOL"
-              },
-              {
-                "min_level": 20,
-                "max_level": 24,
-                "species": "SPECIES_QUAGSIRE"
-              },
-              {
-                "min_level": 20,
-                "max_level": 24,
-                "species": "SPECIES_TENTACRUEL"
-              },
-              {
-                "min_level": 20,
-                "max_level": 24,
-                "species": "SPECIES_QUAGSIRE"
-              }
-            ]
-          },
-          "rock_smash_mons": {
-            "encounter_rate": 60,
-            "mons": [
-              {
-                "min_level": 10,
-                "max_level": 10,
-                "species": "SPECIES_PINECO"
-              },
-              {
-                "min_level": 10,
-                "max_level": 10,
-                "species": "SPECIES_EXEGGCUTE"
-              },
-              {
-                "min_level": 10,
-                "max_level": 10,
-                "species": "SPECIES_EKANS"
-              },
-              {
-                "min_level": 10,
-                "max_level": 10,
-                "species": "SPECIES_EKANS"
-              },
-              {
-                "min_level": 10,
-                "max_level": 10,
-                "species": "SPECIES_EKANS"
-              }
-            ]
-          },
-          "fishing_mons": {
-            "encounter_rate": 30,
-            "mons": [
-              {
-                "min_level": 10,
-                "max_level": 10,
-                "species": "SPECIES_MAGIKARP"
-              },
-              {
-                "min_level": 10,
-                "max_level": 15,
-                "species": "SPECIES_FINNEON"
-              },
-              {
-                "min_level": 20,
-                "max_level": 20,
-                "species": "SPECIES_TENTACOOL"
-              },
-              {
-                "min_level": 20,
-                "max_level": 20,
-                "species": "SPECIES_MAGIKARP"
-              },
-              {
-                "min_level": 20,
-                "max_level": 20,
-                "species": "SPECIES_QWILFISH"
-              },
-              {
-                "min_level": 40,
-                "max_level": 40,
-                "species": "SPECIES_MAGIKARP"
-              },
-              {
-                "min_level": 40,
-                "max_level": 40,
-                "species": "SPECIES_QWILFISH"
-              },
-              {
-                "min_level": 20,
-                "max_level": 20,
-                "species": "SPECIES_TENTACOOL"
-              },
-              {
-                "min_level": 10,
-                "max_level": 10,
-                "species": "SPECIES_MAGIKARP"
-              },
-              {
-                "min_level": 40,
-                "max_level": 40,
-                "species": "SPECIES_TENTACOOL"
-              }
-            ]
-          }
-        },
+			"water_mons": {
+			  "encounter_rate": 7,
+			  "mons": [
+			    {
+			      "min_level": 20,
+			      "max_level": 24,
+			      "species": "SPECIES_PSYDUCK"
+			    },
+			    {
+			      "min_level": 20,
+			      "max_level": 24,
+			      "species": "SPECIES_MARILL"
+			    },
+			    {
+			      "min_level": 21,
+			      "max_level": 25,
+			      "species": "SPECIES_LOMBRE"
+			    },
+			    {
+			      "min_level": 22,
+			      "max_level": 25,
+			      "species": "SPECIES_BIBAREL"
+			    },
+			    {
+			      "min_level": 24,
+			      "max_level": 26,
+			      "species": "SPECIES_GOLDUCK"
+			    }
+			  ]
+			},
+				"rock_smash_mons": {
+			  "encounter_rate": 20,
+			  "mons": [
+			    {
+			      "min_level": 10,
+			      "max_level": 13,
+			      "species": "SPECIES_AIPOM"
+			    },
+			    {
+			      "min_level": 10,
+			      "max_level": 13,
+			      "species": "SPECIES_PINECO"
+			    },
+			    {
+			      "min_level": 10,
+			      "max_level": 14,
+			      "species": "SPECIES_EXEGGCUTE"
+			    },
+			    {
+			      "min_level": 10,
+			      "max_level": 13,
+			      "species": "SPECIES_BURMY"
+			    },
+			    {
+			      "min_level": 11,
+			      "max_level": 14,
+			      "species": "SPECIES_MANKEY"
+			    }
+			  ]
+			},
+			"fishing_mons": {
+			  "encounter_rate": 30,
+			  "mons": [
+			    {
+			      "min_level": 5,
+			      "max_level": 8,
+			      "species": "SPECIES_POLIWAG"
+			    },
+			    {
+			      "min_level": 5,
+			      "max_level": 8,
+			      "species": "SPECIES_BUIZEL"
+			    },
+			    {
+			      "min_level": 16,
+			      "max_level": 20,
+			      "species": "SPECIES_POLIWHIRL"
+			    },
+			    {
+			      "min_level": 16,
+			      "max_level": 20,
+			      "species": "SPECIES_GOLDEEN"
+			    },
+			    {
+			      "min_level": 16,
+			      "max_level": 20,
+			      "species": "SPECIES_BARBOACH"
+			    },
+			    {
+			      "min_level": 32,
+			      "max_level": 36,
+			      "species": "SPECIES_FLOATZEL"
+			    },
+			    {
+			      "min_level": 32,
+			      "max_level": 36,
+			      "species": "SPECIES_WHISCASH"
+			    },
+			    {
+			      "min_level": 32,
+			      "max_level": 36,
+			      "species": "SPECIES_SEAKING"
+			    },
+			    {
+			      "min_level": 30,
+			      "max_level": 35,
+			      "species": "SPECIES_AZUMARILL"
+			    },
+			    {
+			      "min_level": 25,
+			      "max_level": 30,
+			      "species": "SPECIES_POLIWRATH"
+			    }
+			  ]
+			},
         {
           "map": "MAP_UNION_CAVE_1F_HNS",
           "base_label": "gUnionCave_1F_hns_Day",
@@ -39132,17 +39184,17 @@
               {
                 "min_level": 8,
                 "max_level": 8,
-                "species": "SPECIES_SANDSHREW"
-              },
-              {
-                "min_level": 9,
-                "max_level": 9,
                 "species": "SPECIES_ZUBAT"
               },
               {
                 "min_level": 9,
                 "max_level": 9,
                 "species": "SPECIES_ZUBAT"
+              },
+              {
+                "min_level": 9,
+                "max_level": 9,
+                "species": "SPECIES_CUBONE"
               },
               {
                 "min_level": 8,
@@ -39152,7 +39204,7 @@
               {
                 "min_level": 8,
                 "max_level": 9,
-                "species": "SPECIES_SHIELDON"
+                "species": "SPECIES_ONIX"
               },
               {
                 "min_level": 8,
@@ -39162,101 +39214,100 @@
               {
                 "min_level": 8,
                 "max_level": 8,
-                "species": "SPECIES_CUBONE"
+                "species": "SPECIES_CRANIDOS"
               },
               {
                 "min_level": 9,
                 "max_level": 9,
-                "species": "SPECIES_ZUBAT"
+                "species": "SPECIES_CRANIDOS"
               }
             ]
-          },
-          "water_mons": {
-            "encounter_rate": 7,
-            "mons": [
-              {
-                "min_level": 15,
-                "max_level": 19,
-                "species": "SPECIES_WOOPER"
-              },
-              {
-                "min_level": 15,
-                "max_level": 19,
-                "species": "SPECIES_WOOPER"
-              },
-              {
-                "min_level": 15,
-                "max_level": 19,
-                "species": "SPECIES_WOOPER"
-              },
-              {
-                "min_level": 15,
-                "max_level": 24,
-                "species": "SPECIES_QUAGSIRE"
-              },
-              {
-                "min_level": 15,
-                "max_level": 24,
-                "species": "SPECIES_QUAGSIRE"
-              }
-            ]
-          },
-          "fishing_mons": {
-            "encounter_rate": 30,
-            "mons": [
-              {
-                "min_level": 10,
-                "max_level": 10,
-                "species": "SPECIES_MAGIKARP"
-              },
-              {
-                "min_level": 10,
-                "max_level": 10,
-                "species": "SPECIES_GOLDEEN"
-              },
-              {
-                "min_level": 20,
-                "max_level": 20,
-                "species": "SPECIES_GOLDEEN"
-              },
-              {
-                "min_level": 20,
-                "max_level": 20,
-                "species": "SPECIES_MAGIKARP"
-              },
-              {
-                "min_level": 40,
-                "max_level": 40,
-                "species": "SPECIES_GOLDEEN"
-              },
-              {
-                "min_level": 40,
-                "max_level": 40,
-                "species": "SPECIES_MAGIKARP"
-              },
-              {
-                "min_level": 40,
-                "max_level": 40,
-                "species": "SPECIES_SEAKING"
-              },
-              {
-                "min_level": 20,
-                "max_level": 20,
-                "species": "SPECIES_GOLDEEN"
-              },
-              {
-                "min_level": 10,
-                "max_level": 10,
-                "species": "SPECIES_MAGIKARP"
-              },
-              {
-                "min_level": 40,
-                "max_level": 40,
-                "species": "SPECIES_GOLDEEN"
-              }
-            ]
-          }
+                  },
+        "water_mons": {
+          "encounter_rate": 7,
+          "mons": [
+            {
+              "min_level": 20,
+              "max_level": 24,
+              "species": "SPECIES_WOOPER"
+            },
+            {
+              "min_level": 20,
+              "max_level": 24,
+              "species": "SPECIES_MARILL"
+            },
+            {
+              "min_level": 21,
+              "max_level": 25,
+              "species": "SPECIES_SEEL"
+            },
+            {
+              "min_level": 22,
+              "max_level": 25,
+              "species": "SPECIES_QUAGSIRE"
+            },
+            {
+              "min_level": 24,
+              "max_level": 26,
+              "species": "SPECIES_DEWGONG"
+            }
+          ]
         },
+			"fishing_mons": {
+			  "encounter_rate": 30,
+			  "mons": [
+			    {
+			      "min_level": 6,
+			      "max_level": 9,
+			      "species": "SPECIES_GOLDEEN"
+			    },
+			    {
+			      "min_level": 6,
+			      "max_level": 9,
+			      "species": "SPECIES_CORPHISH"
+			    },
+			    {
+			      "min_level": 16,
+			      "max_level": 20,
+			      "species": "SPECIES_CHINCHOU"
+			    },
+			    {
+			      "min_level": 16,
+			      "max_level": 20,
+			      "species": "SPECIES_CORPHISH"
+			    },
+			    {
+			      "min_level": 16,
+			      "max_level": 20,
+			      "species": "SPECIES_CHINCHOU"
+			    },
+			    {
+			      "min_level": 32,
+			      "max_level": 36,
+			      "species": "SPECIES_QUAGSIRE"
+			    },
+			    {
+			      "min_level": 32,
+			      "max_level": 36,
+			      "species": "SPECIES_CRAWDAUNT"
+			    },
+			    {
+			      "min_level": 32,
+			      "max_level": 36,
+			      "species": "SPECIES_LUVDISK"
+			    },
+			    {
+			      "min_level": 30,
+			      "max_level": 35,
+			      "species": "SPECIES_RELICANTH"
+			    },
+			    {
+			      "min_level": 30,
+			      "max_level": 35,
+			      "species": "SPECIES_KABUTO"
+			    }
+			  ]
+			},
         {
           "map": "MAP_UNION_CAVE_B1F_HNS",
           "base_label": "gUnionCave_B1F_hns_Day",
@@ -39266,151 +39317,150 @@
               {
                 "min_level": 8,
                 "max_level": 9,
-                "species": "SPECIES_ZUBAT"
+                "species": "SPECIES_GEODUDE"
               },
               {
                 "min_level": 8,
                 "max_level": 9,
-                "species": "SPECIES_ZUBAT"
+                "species": "SPECIES_GEODUDE"
               },
               {
                 "min_level": 8,
+                "max_level": 8,
+                "species": "SPECIES_SANDSHREW"
+              },
+              {
+                "min_level": 8,
+                "max_level": 8,
+                "species": "SPECIES_SANDSHREW"
+              },
+              {
+                "min_level": 8,
+                "max_level": 8,
+                "species": "SPECIES_ZUBAT"
+              },
+              {
+                "min_level": 9,
                 "max_level": 9,
                 "species": "SPECIES_ZUBAT"
               },
               {
-                "min_level": 8,
-                "max_level": 8,
-                "species": "SPECIES_GEODUDE"
+                "min_level": 9,
+                "max_level": 9,
+                "species": "SPECIES_CUBONE"
               },
               {
                 "min_level": 8,
                 "max_level": 8,
-                "species": "SPECIES_GEODUDE"
+                "species": "SPECIES_CUBONE"
               },
               {
                 "min_level": 8,
-                "max_level": 8,
-                "species": "SPECIES_GEODUDE"
+                "max_level": 9,
+                "species": "SPECIES_ONIX"
               },
               {
                 "min_level": 8,
-                "max_level": 8,
+                "max_level": 9,
                 "species": "SPECIES_ONIX"
               },
               {
                 "min_level": 8,
                 "max_level": 8,
-                "species": "SPECIES_ONIX"
+                "species": "SPECIES_CRANIDOS"
               },
               {
-                "min_level": 8,
+                "min_level": 9,
                 "max_level": 9,
-                "species": "SPECIES_SHIELDON"
-              },
-              {
-                "min_level": 8,
-                "max_level": 9,
-                "species": "SPECIES_MARILL"
-              },
-              {
-                "min_level": 8,
-                "max_level": 9,
-                "species": "SPECIES_MARILL"
-              },
-              {
-                "min_level": 8,
-                "max_level": 9,
-                "species": "SPECIES_MARILL"
+                "species": "SPECIES_CRANIDOS"
               }
             ]
-          },
-          "water_mons": {
-            "encounter_rate": 7,
-            "mons": [
-              {
-                "min_level": 15,
-                "max_level": 19,
-                "species": "SPECIES_WOOPER"
-              },
-              {
-                "min_level": 15,
-                "max_level": 19,
-                "species": "SPECIES_WOOPER"
-              },
-              {
-                "min_level": 15,
-                "max_level": 19,
-                "species": "SPECIES_WOOPER"
-              },
-              {
-                "min_level": 15,
-                "max_level": 24,
-                "species": "SPECIES_QUAGSIRE"
-              },
-              {
-                "min_level": 15,
-                "max_level": 24,
-                "species": "SPECIES_QUAGSIRE"
-              }
-            ]
-          },
-          "fishing_mons": {
-            "encounter_rate": 30,
-            "mons": [
-              {
-                "min_level": 10,
-                "max_level": 10,
-                "species": "SPECIES_MAGIKARP"
-              },
-              {
-                "min_level": 10,
-                "max_level": 10,
-                "species": "SPECIES_GOLDEEN"
-              },
-              {
-                "min_level": 20,
-                "max_level": 20,
-                "species": "SPECIES_GOLDEEN"
-              },
-              {
-                "min_level": 20,
-                "max_level": 20,
-                "species": "SPECIES_MAGIKARP"
-              },
-              {
-                "min_level": 40,
-                "max_level": 40,
-                "species": "SPECIES_GOLDEEN"
-              },
-              {
-                "min_level": 40,
-                "max_level": 40,
-                "species": "SPECIES_MAGIKARP"
-              },
-              {
-                "min_level": 40,
-                "max_level": 40,
-                "species": "SPECIES_SEAKING"
-              },
-              {
-                "min_level": 20,
-                "max_level": 20,
-                "species": "SPECIES_GOLDEEN"
-              },
-              {
-                "min_level": 10,
-                "max_level": 10,
-                "species": "SPECIES_MAGIKARP"
-              },
-              {
-                "min_level": 40,
-                "max_level": 40,
-                "species": "SPECIES_GOLDEEN"
-              }
-            ]
-          }
+                  },
+        "water_mons": {
+          "encounter_rate": 7,
+          "mons": [
+            {
+              "min_level": 20,
+              "max_level": 24,
+              "species": "SPECIES_WOOPER"
+            },
+            {
+              "min_level": 20,
+              "max_level": 24,
+              "species": "SPECIES_MARILL"
+            },
+            {
+              "min_level": 21,
+              "max_level": 25,
+              "species": "SPECIES_SEEL"
+            },
+            {
+              "min_level": 22,
+              "max_level": 25,
+              "species": "SPECIES_QUAGSIRE"
+            },
+            {
+              "min_level": 24,
+              "max_level": 26,
+              "species": "SPECIES_DEWGONG"
+            }
+          ]
         },
+			"fishing_mons": {
+			  "encounter_rate": 30,
+			  "mons": [
+			    {
+			      "min_level": 6,
+			      "max_level": 9,
+			      "species": "SPECIES_GOLDEEN"
+			    },
+			    {
+			      "min_level": 6,
+			      "max_level": 9,
+			      "species": "SPECIES_CORPHISH"
+			    },
+			    {
+			      "min_level": 16,
+			      "max_level": 20,
+			      "species": "SPECIES_CHINCHOU"
+			    },
+			    {
+			      "min_level": 16,
+			      "max_level": 20,
+			      "species": "SPECIES_CORPHISH"
+			    },
+			    {
+			      "min_level": 16,
+			      "max_level": 20,
+			      "species": "SPECIES_CHINCHOU"
+			    },
+			    {
+			      "min_level": 32,
+			      "max_level": 36,
+			      "species": "SPECIES_QUAGSIRE"
+			    },
+			    {
+			      "min_level": 32,
+			      "max_level": 36,
+			      "species": "SPECIES_CRAWDAUNT"
+			    },
+			    {
+			      "min_level": 32,
+			      "max_level": 36,
+			      "species": "SPECIES_LUVDISK"
+			    },
+			    {
+			      "min_level": 30,
+			      "max_level": 35,
+			      "species": "SPECIES_RELICANTH"
+			    },
+			    {
+			      "min_level": 30,
+			      "max_level": 35,
+			      "species": "SPECIES_KABUTO"
+			    }
+			  ]
+			},
         {
           "map": "MAP_UNION_CAVE_B2F_HNS",
           "base_label": "gUnionCave_B2F_hns_Day",
@@ -39574,62 +39624,62 @@
               {
                 "min_level": 8,
                 "max_level": 9,
-                "species": "SPECIES_MACHOP"
+                "species": "SPECIES_NIDORAN_M"
               },
               {
                 "min_level": 8,
                 "max_level": 9,
-                "species": "SPECIES_MACHOP"
+                "species": "SPECIES_NIDORAN_M"
               },
               {
                 "min_level": 8,
                 "max_level": 9,
-                "species": "SPECIES_EKANS"
+                "species": "SPECIES_NIDORAN_F"
               },
               {
                 "min_level": 8,
                 "max_level": 9,
-                "species": "SPECIES_EKANS"
-              },
-              {
-                "min_level": 8,
-                "max_level": 9,
-                "species": "SPECIES_EKANS"
-              },
-              {
-                "min_level": 8,
-                "max_level": 8,
-                "species": "SPECIES_RATTATA"
-              },
-              {
-                "min_level": 8,
-                "max_level": 8,
-                "species": "SPECIES_RATTATA"
+                "species": "SPECIES_NIDORAN_F"
               },
               {
                 "min_level": 8,
                 "max_level": 9,
                 "species": "SPECIES_SPEAROW"
+              },
+              {
+                "min_level": 8,
+                "max_level": 8,
+                "species": "SPECIES_SPEAROW"
+              },
+              {
+                "min_level": 8,
+                "max_level": 8,
+                "species": "SPECIES_MACHOP"
+              },
+              {
+                "min_level": 8,
+                "max_level": 9,
+                "species": "SPECIES_MACHOP"
               },
               {
                 "min_level": 9,
                 "max_level": 9,
-                "species": "SPECIES_EKANS"
+                "species": "SPECIES_MACHOP"
               },
               {
                 "min_level": 8,
                 "max_level": 8,
-                "species": "SPECIES_RATTATA"
+                "species": "SPECIES_MACHOP"
               },
               {
                 "min_level": 8,
                 "max_level": 8,
-                "species": "SPECIES_SPEAROW"
+                "species": "SPECIES_NOSEPASS"
               },
               {
                 "min_level": 8,
                 "max_level": 8,
-                "species": "SPECIES_SPEAROW"
+                "species": "SPECIES_NOSEPASS"
               }
             ]
           },
@@ -39693,11 +39743,6 @@
               {
                 "min_level": 9,
                 "max_level": 9,
-                "species": "SPECIES_EKANS"
-              },
-              {
-                "min_level": 8,
-                "max_level": 8,
                 "species": "SPECIES_RATTATA"
               },
               {
@@ -39707,8 +39752,13 @@
               },
               {
                 "min_level": 8,
+                "max_level": 8,
+                "species": "SPECIES_HOOTOOT"
+              },
+              {
+                "min_level": 8,
                 "max_level": 9,
-                "species": "SPECIES_ZUBAT"
+                "species": "SPECIES_HOOTOOT"
               },
               {
                 "min_level": 8,
@@ -39728,7 +39778,7 @@
               {
                 "min_level": 8,
                 "max_level": 8,
-                "species": "SPECIES_ZUBAT"
+                "species": "SPECIES_MACHOP"
               }
             ]
           },
@@ -39782,7 +39832,12 @@
               {
                 "min_level": 5,
                 "max_level": 8,
-                "species": "SPECIES_ZUBAT"
+                "species": "SPECIES_SLOWPOKE"
+              },
+              {
+                "min_level": 5,
+                "max_level": 8,
+                "species": "SPECIES_SLOWPOKE"
               },
               {
                 "min_level": 5,
@@ -39792,7 +39847,7 @@
               {
                 "min_level": 5,
                 "max_level": 8,
-                "species": "SPECIES_ZUBAT"
+                "species": "SPECIES_SLOWPOKE"
               },
               {
                 "min_level": 5,
@@ -39800,11 +39855,6 @@
                 "species": "SPECIES_ZUBAT"
               },
               {
-                "min_level": 5,
-                "max_level": 8,
-                "species": "SPECIES_ZUBAT"
-              },
-              {
                 "min_level": 6,
                 "max_level": 8,
                 "species": "SPECIES_SLOWPOKE"
@@ -39812,22 +39862,22 @@
               {
                 "min_level": 6,
                 "max_level": 8,
-                "species": "SPECIES_SLOWPOKE"
+                "species": "SPECIES_POLIWAG"
               },
               {
                 "min_level": 6,
                 "max_level": 8,
-                "species": "SPECIES_SLOWPOKE"
+                "species": "SPECIES_POLIWAG"
               },
               {
                 "min_level": 6,
                 "max_level": 8,
-                "species": "SPECIES_SLOWPOKE"
+                "species": "SPECIES_POLIWAG"
               },
               {
                 "min_level": 6,
                 "max_level": 8,
-                "species": "SPECIES_SLOWPOKE"
+                "species": "SPECIES_POLIWAG"
               }
             ]
           },
@@ -39855,9 +39905,9 @@
                 "species": "SPECIES_SLOWPOKE"
               },
               {
-                "min_level": 10,
-                "max_level": 24,
-                "species": "SPECIES_SLOWBRO"
+                "min_level": 5,
+                "max_level": 10,
+                "species": "SPECIES_MUDKIP"
               }
             ]
           },
@@ -39867,7 +39917,7 @@
               {
                 "min_level": 10,
                 "max_level": 10,
-                "species": "SPECIES_MAGIKARP"
+                "species": "SPECIES_SLOWPOKE"
               },
               {
                 "min_level": 10,
@@ -39910,9 +39960,9 @@
                 "species": "SPECIES_MAGIKARP"
               },
               {
-                "min_level": 40,
-                "max_level": 40,
-                "species": "SPECIES_GOLDEEN"
+                "min_level": 5,
+                "max_level": 10,
+                "species": "SPECIES_MUDKIP"
               }
             ]
           }
@@ -40021,7 +40071,7 @@
               {
                 "min_level": 10,
                 "max_level": 10,
-                "species": "SPECIES_MAGIKARP"
+                "species": "SPECIES_SLOWPOKE"
               },
               {
                 "min_level": 10,
@@ -61320,157 +61370,121 @@
               }
             ]
           },
-          "water_mons": {
-            "encounter_rate": 7,
-            "mons": [
-              {
-                "min_level": 25,
-                "max_level": 29,
-                "species": "SPECIES_TENTACOOL"
-              },
-              {
-                "min_level": 25,
-                "max_level": 29,
-                "species": "SPECIES_TENTACOOL"
-              },
-              {
-                "min_level": 25,
-                "max_level": 29,
-                "species": "SPECIES_TENTACOOL"
-              },
-              {
-                "min_level": 25,
-                "max_level": 29,
-                "species": "SPECIES_TENTACOOL"
-              },
-              {
-                "min_level": 25,
-                "max_level": 29,
-                "species": "SPECIES_TENTACOOL"
-              },
-              {
-                "min_level": 25,
-                "max_level": 29,
-                "species": "SPECIES_TENTACOOL"
-              },
-              {
-                "min_level": 25,
-                "max_level": 29,
-                "species": "SPECIES_TENTACOOL"
-              },
-              {
-                "min_level": 25,
-                "max_level": 29,
-                "species": "SPECIES_TENTACOOL"
-              },
-              {
-                "min_level": 25,
-                "max_level": 29,
-                "species": "SPECIES_TENTACOOL"
-              },
-              {
-                "min_level": 25,
-                "max_level": 29,
-                "species": "SPECIES_TENTACOOL"
-              },
-              {
-                "min_level": 25,
-                "max_level": 29,
-                "species": "SPECIES_TENTACOOL"
-              },
-              {
-                "min_level": 25,
-                "max_level": 29,
-                "species": "SPECIES_TENTACOOL"
-              }
-            ]
-          },
-          "rock_smash_mons": {
-            "encounter_rate": 60,
-            "mons": [
-              {
-                "min_level": 10,
-                "max_level": 10,
-                "species": "SPECIES_PINECO"
-              },
-              {
-                "min_level": 10,
-                "max_level": 10,
-                "species": "SPECIES_EXEGGCUTE"
-              },
-              {
-                "min_level": 10,
-                "max_level": 10,
-                "species": "SPECIES_SPINARAK"
-              },
-              {
-                "min_level": 10,
-                "max_level": 10,
-                "species": "SPECIES_LEDYBA"
-              },
-              {
-                "min_level": 10,
-                "max_level": 10,
-                "species": "SPECIES_LEDYBA"
-              }
-            ]
-          },
-          "fishing_mons": {
-            "encounter_rate": 30,
-            "mons": [
-              {
-                "min_level": 10,
-                "max_level": 10,
-                "species": "SPECIES_MAGIKARP"
-              },
-              {
-                "min_level": 10,
-                "max_level": 10,
-                "species": "SPECIES_TENTACOOL"
-              },
-              {
-                "min_level": 20,
-                "max_level": 20,
-                "species": "SPECIES_MAGIKARP"
-              },
-              {
-                "min_level": 20,
-                "max_level": 20,
-                "species": "SPECIES_TENTACOOL"
-              },
-              {
-                "min_level": 20,
-                "max_level": 20,
-                "species": "SPECIES_CHINCHOU"
-              },
-              {
-                "min_level": 20,
-                "max_level": 20,
-                "species": "SPECIES_SHELLDER"
-              },
-              {
-                "min_level": 40,
-                "max_level": 40,
-                "species": "SPECIES_CHINCHOU"
-              },
-              {
-                "min_level": 40,
-                "max_level": 40,
-                "species": "SPECIES_SHELLDER"
-              },
-              {
-                "min_level": 40,
-                "max_level": 40,
-                "species": "SPECIES_TENTACRUEL"
-              },
-              {
-                "min_level": 40,
-                "max_level": 40,
-                "species": "SPECIES_LANTURN"
-              }
-            ]
-          }
-        },
+      "water_mons": {
+			  "encounter_rate": 7,
+			  "mons": [
+			    {
+			      "min_level": 20,
+			      "max_level": 24,
+			      "species": "SPECIES_PSYDUCK"
+			    },
+			    {
+			      "min_level": 20,
+			      "max_level": 24,
+			      "species": "SPECIES_MARILL"
+			    },
+			    {
+			      "min_level": 21,
+			      "max_level": 25,
+			      "species": "SPECIES_LOMBRE"
+			    },
+			    {
+			      "min_level": 22,
+			      "max_level": 25,
+			      "species": "SPECIES_BIBAREL"
+			    },
+			    {
+			      "min_level": 24,
+			      "max_level": 26,
+			      "species": "SPECIES_GOLDUCK"
+			    }
+			  ]
+			},
+			"rock_smash_mons": {
+			  "encounter_rate": 20,
+			  "mons": [
+			    {
+			      "min_level": 10,
+			      "max_level": 13,
+			      "species": "SPECIES_SPINARAK"
+			    },
+			    {
+			      "min_level": 10,
+			      "max_level": 13,
+			      "species": "SPECIES_PINECO"
+			    },
+			    {
+			      "min_level": 10,
+			      "max_level": 14,
+			      "species": "SPECIES_EXEGGCUTE"
+			    },
+			    {
+			      "min_level": 10,
+			      "max_level": 13,
+			      "species": "SPECIES_BURMY"
+			    },
+			    {
+			      "min_level": 11,
+			      "max_level": 14,
+			      "species": "SPECIES_MANKEY"
+			    }
+			  ]
+			},
+			"fishing_mons": {
+			  "encounter_rate": 30,
+			  "mons": [
+			    {
+			      "min_level": 5,
+			      "max_level": 8,
+			      "species": "SPECIES_KRABBY"
+			    },
+			    {
+			      "min_level": 5,
+			      "max_level": 8,
+			      "species": "SPECIES_TENTACOOL"
+			    },
+			    {
+			      "min_level": 16,
+			      "max_level": 20,
+			      "species": "SPECIES_CHINCHOU"
+			    },
+			    {
+			      "min_level": 16,
+			      "max_level": 20,
+			      "species": "SPECIES_FINNEON"
+			    },
+			    {
+			      "min_level": 16,
+			      "max_level": 20,
+			      "species": "SPECIES_STARYU"
+			    },
+			    {
+			      "min_level": 32,
+			      "max_level": 36,
+			      "species": "SPECIES_GASTRODON"
+			    },
+			    {
+			      "min_level": 32,
+			      "max_level": 36,
+			      "species": "SPECIES_LANTURN"
+			    },
+			    {
+			      "min_level": 32,
+			      "max_level": 36,
+			      "species": "SPECIES_LUMINEON"
+			    },
+			    {
+			      "min_level": 30,
+			      "max_level": 35,
+			      "species": "SPECIES_CARVANHA"
+			    },
+			    {
+			      "min_level": 5,
+			      "max_level": 10,
+			      "species": "SPECIES_SQUIRTLE"
+			    }
+			  ]
+			},
         {
           "map": "MAP_NEW_BARK_TOWN_HNS",
           "base_label": "gNewBarkTown_hns_Night",
@@ -61539,311 +61553,304 @@
               }
             ]
           },
-          "water_mons": {
-            "encounter_rate": 7,
-            "mons": [
-              {
-                "min_level": 25,
-                "max_level": 29,
-                "species": "SPECIES_TENTACOOL"
-              },
-              {
-                "min_level": 25,
-                "max_level": 29,
-                "species": "SPECIES_TENTACOOL"
-              },
-              {
-                "min_level": 25,
-                "max_level": 29,
-                "species": "SPECIES_TENTACOOL"
-              },
-              {
-                "min_level": 25,
-                "max_level": 29,
-                "species": "SPECIES_TENTACOOL"
-              },
-              {
-                "min_level": 25,
-                "max_level": 29,
-                "species": "SPECIES_TENTACOOL"
-              },
-              {
-                "min_level": 25,
-                "max_level": 29,
-                "species": "SPECIES_TENTACOOL"
-              },
-              {
-                "min_level": 25,
-                "max_level": 29,
-                "species": "SPECIES_TENTACOOL"
-              },
-              {
-                "min_level": 25,
-                "max_level": 29,
-                "species": "SPECIES_TENTACOOL"
-              },
-              {
-                "min_level": 25,
-                "max_level": 29,
-                "species": "SPECIES_TENTACOOL"
-              },
-              {
-                "min_level": 25,
-                "max_level": 29,
-                "species": "SPECIES_TENTACOOL"
-              },
-              {
-                "min_level": 25,
-                "max_level": 29,
-                "species": "SPECIES_TENTACOOL"
-              },
-              {
-                "min_level": 25,
-                "max_level": 29,
-                "species": "SPECIES_TENTACOOL"
-              }
-            ]
-          },
-          "rock_smash_mons": {
-            "encounter_rate": 60,
-            "mons": [
-              {
-                "min_level": 10,
-                "max_level": 10,
-                "species": "SPECIES_PINECO"
-              },
-              {
-                "min_level": 10,
-                "max_level": 10,
-                "species": "SPECIES_EXEGGCUTE"
-              },
-              {
-                "min_level": 10,
-                "max_level": 10,
-                "species": "SPECIES_SPINARAK"
-              },
-              {
-                "min_level": 10,
-                "max_level": 10,
-                "species": "SPECIES_LEDYBA"
-              },
-              {
-                "min_level": 10,
-                "max_level": 10,
-                "species": "SPECIES_LEDYBA"
-              }
-            ]
-          },
-          "fishing_mons": {
-            "encounter_rate": 30,
-            "mons": [
-              {
-                "min_level": 10,
-                "max_level": 10,
-                "species": "SPECIES_MAGIKARP"
-              },
-              {
-                "min_level": 10,
-                "max_level": 10,
-                "species": "SPECIES_TENTACOOL"
-              },
-              {
-                "min_level": 20,
-                "max_level": 20,
-                "species": "SPECIES_MAGIKARP"
-              },
-              {
-                "min_level": 20,
-                "max_level": 20,
-                "species": "SPECIES_TENTACOOL"
-              },
-              {
-                "min_level": 20,
-                "max_level": 20,
-                "species": "SPECIES_CHINCHOU"
-              },
-              {
-                "min_level": 20,
-                "max_level": 20,
-                "species": "SPECIES_SHELLDER"
-              },
-              {
-                "min_level": 40,
-                "max_level": 40,
-                "species": "SPECIES_CHINCHOU"
-              },
-              {
-                "min_level": 40,
-                "max_level": 40,
-                "species": "SPECIES_SHELLDER"
-              },
-              {
-                "min_level": 40,
-                "max_level": 40,
-                "species": "SPECIES_TENTACRUEL"
-              },
-              {
-                "min_level": 40,
-                "max_level": 40,
-                "species": "SPECIES_LANTURN"
-              }
-            ]
-          }
-        },
+      "water_mons": {
+			  "encounter_rate": 7,
+			  "mons": [
+			    {
+			      "min_level": 20,
+			      "max_level": 24,
+			      "species": "SPECIES_PSYDUCK"
+			    },
+			    {
+			      "min_level": 20,
+			      "max_level": 24,
+			      "species": "SPECIES_MARILL"
+			    },
+			    {
+			      "min_level": 21,
+			      "max_level": 25,
+			      "species": "SPECIES_LOMBRE"
+			    },
+			    {
+			      "min_level": 22,
+			      "max_level": 25,
+			      "species": "SPECIES_BIBAREL"
+			    },
+			    {
+			      "min_level": 24,
+			      "max_level": 26,
+			      "species": "SPECIES_GOLDUCK"
+			    }
+			  ]
+			},
+			"rock_smash_mons": {
+			  "encounter_rate": 20,
+			  "mons": [
+			    {
+			      "min_level": 10,
+			      "max_level": 13,
+			      "species": "SPECIES_SPINARAK"
+			    },
+			    {
+			      "min_level": 10,
+			      "max_level": 13,
+			      "species": "SPECIES_PINECO"
+			    },
+			    {
+			      "min_level": 10,
+			      "max_level": 14,
+			      "species": "SPECIES_EXEGGCUTE"
+			    },
+			    {
+			      "min_level": 10,
+			      "max_level": 13,
+			      "species": "SPECIES_BURMY"
+			    },
+			    {
+			      "min_level": 11,
+			      "max_level": 14,
+			      "species": "SPECIES_MANKEY"
+			    }
+			  ]
+			},
+			"fishing_mons": {
+			  "encounter_rate": 30,
+			  "mons": [
+			    {
+			      "min_level": 5,
+			      "max_level": 8,
+			      "species": "SPECIES_KRABBY"
+			    },
+			    {
+			      "min_level": 5,
+			      "max_level": 8,
+			      "species": "SPECIES_TENTACOOL"
+			    },
+			    {
+			      "min_level": 16,
+			      "max_level": 20,
+			      "species": "SPECIES_CHINCHOU"
+			    },
+			    {
+			      "min_level": 16,
+			      "max_level": 20,
+			      "species": "SPECIES_FINNEON"
+			    },
+			    {
+			      "min_level": 16,
+			      "max_level": 20,
+			      "species": "SPECIES_STARYU"
+			    },
+			    {
+			      "min_level": 32,
+			      "max_level": 36,
+			      "species": "SPECIES_GASTRODON"
+			    },
+			    {
+			      "min_level": 32,
+			      "max_level": 36,
+			      "species": "SPECIES_LANTURN"
+			    },
+			    {
+			      "min_level": 32,
+			      "max_level": 36,
+			      "species": "SPECIES_LUMINEON"
+			    },
+			    {
+			      "min_level": 30,
+			      "max_level": 35,
+			      "species": "SPECIES_CARVANHA"
+			    },
+			    {
+			      "min_level": 5,
+			      "max_level": 10,
+			      "species": "SPECIES_SQUIRTLE"
+			    }
+			  ]
+			},
         {
           "map": "MAP_CHERRYGROVE_CITY_HNS",
           "base_label": "gCherrygroveCity_hns_Day",
-          "water_mons": {
-            "encounter_rate": 7,
+            "land_mons": {
+            "encounter_rate": 0,
             "mons": [
               {
-                "min_level": 15,
-                "max_level": 24,
-                "species": "SPECIES_TENTACOOL"
+                "min_level": 5,
+                "max_level": 5,
+                "species": "SPECIES_NONE"
               },
               {
-                "min_level": 15,
-                "max_level": 24,
-                "species": "SPECIES_TENTACOOL"
+                "min_level": 5,
+                "max_level": 5,
+                "species": "SPECIES_NONE"
               },
               {
-                "min_level": 15,
-                "max_level": 24,
-                "species": "SPECIES_TENTACOOL"
+                "min_level": 5,
+                "max_level": 5,
+                "species": "SPECIES_NONE"
               },
               {
-                "min_level": 20,
-                "max_level": 24,
-                "species": "SPECIES_TENTACRUEL"
+                "min_level": 5,
+                "max_level": 5,
+                "species": "SPECIES_NONE"
               },
               {
-                "min_level": 15,
-                "max_level": 24,
-                "species": "SPECIES_TENTACOOL"
+                "min_level": 5,
+                "max_level": 5,
+                "species": "SPECIES_NONE"
               },
               {
-                "min_level": 15,
-                "max_level": 24,
-                "species": "SPECIES_TENTACOOL"
+                "min_level": 5,
+                "max_level": 5,
+                "species": "SPECIES_NONE"
               },
               {
-                "min_level": 15,
-                "max_level": 24,
-                "species": "SPECIES_TENTACOOL"
+                "min_level": 5,
+                "max_level": 5,
+                "species": "SPECIES_NONE"
               },
               {
-                "min_level": 20,
-                "max_level": 24,
-                "species": "SPECIES_TENTACRUEL"
+                "min_level": 5,
+                "max_level": 5,
+                "species": "SPECIES_NONE"
               },
               {
-                "min_level": 15,
-                "max_level": 24,
-                "species": "SPECIES_TENTACOOL"
+                "min_level": 5,
+                "max_level": 5,
+                "species": "SPECIES_NONE"
               },
               {
-                "min_level": 20,
-                "max_level": 24,
-                "species": "SPECIES_TENTACRUEL"
+                "min_level": 5,
+                "max_level": 5,
+                "species": "SPECIES_NONE"
               },
               {
-                "min_level": 15,
-                "max_level": 24,
-                "species": "SPECIES_TENTACOOL"
+                "min_level": 5,
+                "max_level": 5,
+                "species": "SPECIES_NONE"
               },
               {
-                "min_level": 20,
-                "max_level": 24,
-                "species": "SPECIES_TENTACRUEL"
+                "min_level": 5,
+                "max_level": 5,
+                "species": "SPECIES_NONE"
               }
             ]
           },
-          "rock_smash_mons": {
-            "encounter_rate": 60,
-            "mons": [
-              {
-                "min_level": 10,
-                "max_level": 10,
-                "species": "SPECIES_PINECO"
-              },
-              {
-                "min_level": 10,
-                "max_level": 10,
-                "species": "SPECIES_EXEGGCUTE"
-              },
-              {
-                "min_level": 10,
-                "max_level": 10,
-                "species": "SPECIES_SPINARAK"
-              },
-              {
-                "min_level": 10,
-                "max_level": 10,
-                "species": "SPECIES_LEDYBA"
-              },
-              {
-                "min_level": 10,
-                "max_level": 10,
-                "species": "SPECIES_LEDYBA"
-              }
-            ]
-          },
-          "fishing_mons": {
-            "encounter_rate": 30,
-            "mons": [
-              {
-                "min_level": 10,
-                "max_level": 10,
-                "species": "SPECIES_MAGIKARP"
-              },
-              {
-                "min_level": 10,
-                "max_level": 15,
-                "species": "SPECIES_FINNEON"
-              },
-              {
-                "min_level": 20,
-                "max_level": 20,
-                "species": "SPECIES_KRABBY"
-              },
-              {
-                "min_level": 20,
-                "max_level": 20,
-                "species": "SPECIES_MAGIKARP"
-              },
-              {
-                "min_level": 20,
-                "max_level": 20,
-                "species": "SPECIES_CORSOLA"
-              },
-              {
-                "min_level": 40,
-                "max_level": 40,
-                "species": "SPECIES_KRABBY"
-              },
-              {
-                "min_level": 40,
-                "max_level": 40,
-                "species": "SPECIES_CORSOLA"
-              },
-              {
-                "min_level": 40,
-                "max_level": 40,
-                "species": "SPECIES_KINGLER"
-              },
-              {
-                "min_level": 40,
-                "max_level": 40,
-                "species": "SPECIES_CORSOLA"
-              },
-              {
-                "min_level": 40,
-                "max_level": 40,
-                "species": "SPECIES_KRABBY"
-              }
-            ]
-          }
-        },
+"water_mons": {
+  "encounter_rate": 7,
+  "mons": [
+    {
+      "min_level": 20,
+      "max_level": 24,
+      "species": "SPECIES_WINGULL"
+    },
+    {
+      "min_level": 20,
+      "max_level": 24,
+      "species": "SPECIES_TENTACOOL"
+    },
+    {
+      "min_level": 21,
+      "max_level": 25,
+      "species": "SPECIES_MANTYKE"
+    },
+    {
+      "min_level": 23,
+      "max_level": 26,
+      "species": "SPECIES_PELIPPER"
+    },
+    {
+      "min_level": 24,
+      "max_level": 26,
+      "species": "SPECIES_MANTINE"
+    }
+  ]
+},
+			"rock_smash_mons": {
+			  "encounter_rate": 20,
+			  "mons": [
+			    {
+			      "min_level": 10,
+			      "max_level": 13,
+			      "species": "SPECIES_AIPOM"
+			    },
+			    {
+			      "min_level": 10,
+			      "max_level": 13,
+			      "species": "SPECIES_PINECO"
+			    },
+			    {
+			      "min_level": 10,
+			      "max_level": 14,
+			      "species": "SPECIES_EXEGGCUTE"
+			    },
+			    {
+			      "min_level": 10,
+			      "max_level": 13,
+			      "species": "SPECIES_BURMY"
+			    },
+			    {
+			      "min_level": 11,
+			      "max_level": 14,
+			      "species": "SPECIES_MANKEY"
+			    }
+			  ]
+			},
+		"fishing_mons": {
+			  "encounter_rate": 30,
+			  "mons": [
+			    {
+			      "min_level": 5,
+			      "max_level": 8,
+			      "species": "SPECIES_KRABBY"
+			    },
+			    {
+			      "min_level": 5,
+			      "max_level": 8,
+			      "species": "SPECIES_TENTACOOL"
+			    },
+			    {
+			      "min_level": 16,
+			      "max_level": 20,
+			      "species": "SPECIES_CHINCHOU"
+			    },
+			    {
+			      "min_level": 16,
+			      "max_level": 20,
+			      "species": "SPECIES_FINNEON"
+			    },
+			    {
+			      "min_level": 16,
+			      "max_level": 20,
+			      "species": "SPECIES_STARYU"
+			    },
+			    {
+			      "min_level": 32,
+			      "max_level": 36,
+			      "species": "SPECIES_GASTRODON"
+			    },
+			    {
+			      "min_level": 32,
+			      "max_level": 36,
+			      "species": "SPECIES_LANTURN"
+			    },
+			    {
+			      "min_level": 32,
+			      "max_level": 36,
+			      "species": "SPECIES_LUMINEON"
+			    },
+			    {
+			      "min_level": 30,
+			      "max_level": 35,
+			      "species": "SPECIES_CARVANHA"
+			    },
+			    {
+			      "min_level": 30,
+			      "max_level": 35,
+			      "species": "SPECIES_LUVDISK"
+			    }
+			  ]
+			},
         {
           "map": "MAP_CHERRYGROVE_CITY_HNS",
           "base_label": "gCherrygroveCity_hns_Night",
@@ -61912,157 +61919,304 @@
               }
             ]
           },
-          "water_mons": {
-            "encounter_rate": 7,
+      "water_mons": {
+			  "encounter_rate": 7,
+			  "mons": [
+			    {
+			      "min_level": 20,
+			      "max_level": 24,
+			      "species": "SPECIES_PSYDUCK"
+			    },
+			    {
+			      "min_level": 20,
+			      "max_level": 24,
+			      "species": "SPECIES_MARILL"
+			    },
+			    {
+			      "min_level": 21,
+			      "max_level": 25,
+			      "species": "SPECIES_LOMBRE"
+			    },
+			    {
+			      "min_level": 22,
+			      "max_level": 25,
+			      "species": "SPECIES_BIBAREL"
+			    },
+			    {
+			      "min_level": 24,
+			      "max_level": 26,
+			      "species": "SPECIES_GOLDUCK"
+			    }
+			  ]
+			},
+			"rock_smash_mons": {
+			  "encounter_rate": 20,
+			  "mons": [
+			    {
+			      "min_level": 10,
+			      "max_level": 13,
+			      "species": "SPECIES_SPINARAK"
+			    },
+			    {
+			      "min_level": 10,
+			      "max_level": 13,
+			      "species": "SPECIES_PINECO"
+			    },
+			    {
+			      "min_level": 10,
+			      "max_level": 14,
+			      "species": "SPECIES_EXEGGCUTE"
+			    },
+			    {
+			      "min_level": 10,
+			      "max_level": 13,
+			      "species": "SPECIES_BURMY"
+			    },
+			    {
+			      "min_level": 11,
+			      "max_level": 14,
+			      "species": "SPECIES_MANKEY"
+			    }
+			  ]
+			},
+			"fishing_mons": {
+			  "encounter_rate": 30,
+			  "mons": [
+			    {
+			      "min_level": 5,
+			      "max_level": 8,
+			      "species": "SPECIES_KRABBY"
+			    },
+			    {
+			      "min_level": 5,
+			      "max_level": 8,
+			      "species": "SPECIES_TENTACOOL"
+			    },
+			    {
+			      "min_level": 16,
+			      "max_level": 20,
+			      "species": "SPECIES_CHINCHOU"
+			    },
+			    {
+			      "min_level": 16,
+			      "max_level": 20,
+			      "species": "SPECIES_FINNEON"
+			    },
+			    {
+			      "min_level": 16,
+			      "max_level": 20,
+			      "species": "SPECIES_STARYU"
+			    },
+			    {
+			      "min_level": 32,
+			      "max_level": 36,
+			      "species": "SPECIES_GASTRODON"
+			    },
+			    {
+			      "min_level": 32,
+			      "max_level": 36,
+			      "species": "SPECIES_LANTURN"
+			    },
+			    {
+			      "min_level": 32,
+			      "max_level": 36,
+			      "species": "SPECIES_LUMINEON"
+			    },
+			    {
+			      "min_level": 30,
+			      "max_level": 35,
+			      "species": "SPECIES_CARVANHA"
+			    },
+			    {
+			      "min_level": 5,
+			      "max_level": 10,
+			      "species": "SPECIES_SQUIRTLE"
+			    }
+			  ]
+			},
+        {
+          "map": "MAP_CHERRYGROVE_CITY_HNS",
+          "base_label": "gCherrygroveCity_hns_Day",
+            "land_mons": {
+            "encounter_rate": 0,
             "mons": [
               {
-                "min_level": 15,
-                "max_level": 24,
-                "species": "SPECIES_TENTACOOL"
+                "min_level": 5,
+                "max_level": 5,
+                "species": "SPECIES_NONE"
               },
               {
-                "min_level": 15,
-                "max_level": 24,
-                "species": "SPECIES_TENTACOOL"
+                "min_level": 5,
+                "max_level": 5,
+                "species": "SPECIES_NONE"
               },
               {
-                "min_level": 15,
-                "max_level": 24,
-                "species": "SPECIES_TENTACOOL"
+                "min_level": 5,
+                "max_level": 5,
+                "species": "SPECIES_NONE"
               },
               {
-                "min_level": 20,
-                "max_level": 24,
-                "species": "SPECIES_TENTACRUEL"
+                "min_level": 5,
+                "max_level": 5,
+                "species": "SPECIES_NONE"
               },
               {
-                "min_level": 15,
-                "max_level": 24,
-                "species": "SPECIES_TENTACOOL"
+                "min_level": 5,
+                "max_level": 5,
+                "species": "SPECIES_NONE"
               },
               {
-                "min_level": 15,
-                "max_level": 24,
-                "species": "SPECIES_TENTACOOL"
+                "min_level": 5,
+                "max_level": 5,
+                "species": "SPECIES_NONE"
               },
               {
-                "min_level": 15,
-                "max_level": 24,
-                "species": "SPECIES_TENTACOOL"
+                "min_level": 5,
+                "max_level": 5,
+                "species": "SPECIES_NONE"
               },
               {
-                "min_level": 20,
-                "max_level": 24,
-                "species": "SPECIES_TENTACRUEL"
+                "min_level": 5,
+                "max_level": 5,
+                "species": "SPECIES_NONE"
               },
               {
-                "min_level": 15,
-                "max_level": 24,
-                "species": "SPECIES_TENTACOOL"
+                "min_level": 5,
+                "max_level": 5,
+                "species": "SPECIES_NONE"
               },
               {
-                "min_level": 20,
-                "max_level": 24,
-                "species": "SPECIES_TENTACRUEL"
+                "min_level": 5,
+                "max_level": 5,
+                "species": "SPECIES_NONE"
               },
               {
-                "min_level": 15,
-                "max_level": 24,
-                "species": "SPECIES_TENTACOOL"
+                "min_level": 5,
+                "max_level": 5,
+                "species": "SPECIES_NONE"
               },
               {
-                "min_level": 20,
-                "max_level": 24,
-                "species": "SPECIES_TENTACRUEL"
+                "min_level": 5,
+                "max_level": 5,
+                "species": "SPECIES_NONE"
               }
             ]
           },
-          "rock_smash_mons": {
-            "encounter_rate": 60,
-            "mons": [
-              {
-                "min_level": 10,
-                "max_level": 10,
-                "species": "SPECIES_PINECO"
-              },
-              {
-                "min_level": 10,
-                "max_level": 10,
-                "species": "SPECIES_EXEGGCUTE"
-              },
-              {
-                "min_level": 10,
-                "max_level": 10,
-                "species": "SPECIES_SPINARAK"
-              },
-              {
-                "min_level": 10,
-                "max_level": 10,
-                "species": "SPECIES_LEDYBA"
-              },
-              {
-                "min_level": 10,
-                "max_level": 10,
-                "species": "SPECIES_LEDYBA"
-              }
-            ]
-          },
-          "fishing_mons": {
-            "encounter_rate": 30,
-            "mons": [
-              {
-                "min_level": 10,
-                "max_level": 10,
-                "species": "SPECIES_MAGIKARP"
-              },
-              {
-                "min_level": 10,
-                "max_level": 15,
-                "species": "SPECIES_FINNEON"
-              },
-              {
-                "min_level": 20,
-                "max_level": 20,
-                "species": "SPECIES_KRABBY"
-              },
-              {
-                "min_level": 20,
-                "max_level": 20,
-                "species": "SPECIES_MAGIKARP"
-              },
-              {
-                "min_level": 20,
-                "max_level": 20,
-                "species": "SPECIES_STARYU"
-              },
-              {
-                "min_level": 40,
-                "max_level": 40,
-                "species": "SPECIES_KRABBY"
-              },
-              {
-                "min_level": 40,
-                "max_level": 40,
-                "species": "SPECIES_STARYU"
-              },
-              {
-                "min_level": 40,
-                "max_level": 40,
-                "species": "SPECIES_KINGLER"
-              },
-              {
-                "min_level": 40,
-                "max_level": 40,
-                "species": "SPECIES_STARYU"
-              },
-              {
-                "min_level": 40,
-                "max_level": 40,
-                "species": "SPECIES_KRABBY"
-              }
-            ]
-          }
-        },
+"water_mons": {
+  "encounter_rate": 7,
+  "mons": [
+    {
+      "min_level": 20,
+      "max_level": 24,
+      "species": "SPECIES_WINGULL"
+    },
+    {
+      "min_level": 20,
+      "max_level": 24,
+      "species": "SPECIES_TENTACOOL"
+    },
+    {
+      "min_level": 21,
+      "max_level": 25,
+      "species": "SPECIES_MANTYKE"
+    },
+    {
+      "min_level": 23,
+      "max_level": 26,
+      "species": "SPECIES_PELIPPER"
+    },
+    {
+      "min_level": 24,
+      "max_level": 26,
+      "species": "SPECIES_MANTINE"
+    }
+  ]
+},
+			"rock_smash_mons": {
+			  "encounter_rate": 20,
+			  "mons": [
+			    {
+			      "min_level": 10,
+			      "max_level": 13,
+			      "species": "SPECIES_AIPOM"
+			    },
+			    {
+			      "min_level": 10,
+			      "max_level": 13,
+			      "species": "SPECIES_PINECO"
+			    },
+			    {
+			      "min_level": 10,
+			      "max_level": 14,
+			      "species": "SPECIES_EXEGGCUTE"
+			    },
+			    {
+			      "min_level": 10,
+			      "max_level": 13,
+			      "species": "SPECIES_BURMY"
+			    },
+			    {
+			      "min_level": 11,
+			      "max_level": 14,
+			      "species": "SPECIES_MANKEY"
+			    }
+			  ]
+			},
+		"fishing_mons": {
+			  "encounter_rate": 30,
+			  "mons": [
+			    {
+			      "min_level": 5,
+			      "max_level": 8,
+			      "species": "SPECIES_KRABBY"
+			    },
+			    {
+			      "min_level": 5,
+			      "max_level": 8,
+			      "species": "SPECIES_TENTACOOL"
+			    },
+			    {
+			      "min_level": 16,
+			      "max_level": 20,
+			      "species": "SPECIES_CHINCHOU"
+			    },
+			    {
+			      "min_level": 16,
+			      "max_level": 20,
+			      "species": "SPECIES_FINNEON"
+			    },
+			    {
+			      "min_level": 16,
+			      "max_level": 20,
+			      "species": "SPECIES_STARYU"
+			    },
+			    {
+			      "min_level": 32,
+			      "max_level": 36,
+			      "species": "SPECIES_GASTRODON"
+			    },
+			    {
+			      "min_level": 32,
+			      "max_level": 36,
+			      "species": "SPECIES_LANTURN"
+			    },
+			    {
+			      "min_level": 32,
+			      "max_level": 36,
+			      "species": "SPECIES_LUMINEON"
+			    },
+			    {
+			      "min_level": 30,
+			      "max_level": 35,
+			      "species": "SPECIES_CARVANHA"
+			    },
+			    {
+			      "min_level": 30,
+			      "max_level": 35,
+			      "species": "SPECIES_LUVDISK"
+			    }
+			  ]
+			},
         {
           "map": "MAP_VIOLET_CITY_HNS",
           "base_label": "gVioletCity_hns_Day",
@@ -62131,157 +62285,121 @@
               }
             ]
           },
-          "water_mons": {
-            "encounter_rate": 7,
-            "mons": [
-              {
-                "min_level": 15,
-                "max_level": 24,
-                "species": "SPECIES_POLIWAG"
-              },
-              {
-                "min_level": 15,
-                "max_level": 24,
-                "species": "SPECIES_POLIWAG"
-              },
-              {
-                "min_level": 15,
-                "max_level": 24,
-                "species": "SPECIES_POLIWAG"
-              },
-              {
-                "min_level": 20,
-                "max_level": 24,
-                "species": "SPECIES_POLIWHIRL"
-              },
-              {
-                "min_level": 15,
-                "max_level": 24,
-                "species": "SPECIES_POLIWAG"
-              },
-              {
-                "min_level": 15,
-                "max_level": 24,
-                "species": "SPECIES_POLIWAG"
-              },
-              {
-                "min_level": 15,
-                "max_level": 24,
-                "species": "SPECIES_POLIWAG"
-              },
-              {
-                "min_level": 20,
-                "max_level": 24,
-                "species": "SPECIES_POLIWHIRL"
-              },
-              {
-                "min_level": 15,
-                "max_level": 24,
-                "species": "SPECIES_POLIWAG"
-              },
-              {
-                "min_level": 20,
-                "max_level": 24,
-                "species": "SPECIES_POLIWHIRL"
-              },
-              {
-                "min_level": 15,
-                "max_level": 24,
-                "species": "SPECIES_POLIWAG"
-              },
-              {
-                "min_level": 20,
-                "max_level": 24,
-                "species": "SPECIES_POLIWHIRL"
-              }
-            ]
-          },
-          "rock_smash_mons": {
-            "encounter_rate": 60,
-            "mons": [
-              {
-                "min_level": 10,
-                "max_level": 10,
-                "species": "SPECIES_BELLSPROUT"
-              },
-              {
-                "min_level": 10,
-                "max_level": 10,
-                "species": "SPECIES_RATTATA"
-              },
-              {
-                "min_level": 10,
-                "max_level": 10,
-                "species": "SPECIES_SPINARAK"
-              },
-              {
-                "min_level": 10,
-                "max_level": 10,
-                "species": "SPECIES_LEDYBA"
-              },
-              {
-                "min_level": 10,
-                "max_level": 10,
-                "species": "SPECIES_LEDYBA"
-              }
-            ]
-          },
-          "fishing_mons": {
-            "encounter_rate": 30,
-            "mons": [
-              {
-                "min_level": 10,
-                "max_level": 10,
-                "species": "SPECIES_MAGIKARP"
-              },
-              {
-                "min_level": 10,
-                "max_level": 15,
-                "species": "SPECIES_FINNEON"
-              },
-              {
-                "min_level": 20,
-                "max_level": 20,
-                "species": "SPECIES_POLIWAG"
-              },
-              {
-                "min_level": 20,
-                "max_level": 20,
-                "species": "SPECIES_MAGIKARP"
-              },
-              {
-                "min_level": 20,
-                "max_level": 20,
-                "species": "SPECIES_POLIWAG"
-              },
-              {
-                "min_level": 40,
-                "max_level": 40,
-                "species": "SPECIES_POLIWAG"
-              },
-              {
-                "min_level": 40,
-                "max_level": 40,
-                "species": "SPECIES_POLIWAG"
-              },
-              {
-                "min_level": 40,
-                "max_level": 40,
-                "species": "SPECIES_MAGIKARP"
-              },
-              {
-                "min_level": 40,
-                "max_level": 40,
-                "species": "SPECIES_POLIWHIRL"
-              },
-              {
-                "min_level": 40,
-                "max_level": 40,
-                "species": "SPECIES_POLIWAG"
-              }
-            ]
-          }
-        },
+			"water_mons": {
+			  "encounter_rate": 7,
+			  "mons": [
+			    {
+			      "min_level": 20,
+			      "max_level": 24,
+			      "species": "SPECIES_PSYDUCK"
+			    },
+			    {
+			      "min_level": 20,
+			      "max_level": 24,
+			      "species": "SPECIES_MARILL"
+			    },
+			    {
+			      "min_level": 21,
+			      "max_level": 25,
+			      "species": "SPECIES_LOMBRE"
+			    },
+			    {
+			      "min_level": 22,
+			      "max_level": 25,
+			      "species": "SPECIES_BIBAREL"
+			    },
+			    {
+			      "min_level": 24,
+			      "max_level": 26,
+			      "species": "SPECIES_GOLDUCK"
+			    }
+			  ]
+			},
+			"rock_smash_mons": {
+			  "encounter_rate": 20,
+			  "mons": [
+			    {
+			      "min_level": 10,
+			      "max_level": 13,
+			      "species": "SPECIES_AIPOM"
+			    },
+			    {
+			      "min_level": 10,
+			      "max_level": 13,
+			      "species": "SPECIES_PINECO"
+			    },
+			    {
+			      "min_level": 10,
+			      "max_level": 14,
+			      "species": "SPECIES_EXEGGCUTE"
+			    },
+			    {
+			      "min_level": 10,
+			      "max_level": 13,
+			      "species": "SPECIES_BURMY"
+			    },
+			    {
+			      "min_level": 11,
+			      "max_level": 14,
+			      "species": "SPECIES_MANKEY"
+			    }
+			  ]
+      },	
+			"fishing_mons": {
+			  "encounter_rate": 30,
+			  "mons": [
+			    {
+			      "min_level": 5,
+			      "max_level": 8,
+			      "species": "SPECIES_POLIWAG"
+			    },
+			    {
+			      "min_level": 5,
+			      "max_level": 8,
+			      "species": "SPECIES_BUIZEL"
+			    },
+			    {
+			      "min_level": 16,
+			      "max_level": 20,
+			      "species": "SPECIES_POLIWHIRL"
+			    },
+			    {
+			      "min_level": 16,
+			      "max_level": 20,
+			      "species": "SPECIES_GOLDEEN"
+			    },
+			    {
+			      "min_level": 16,
+			      "max_level": 20,
+			      "species": "SPECIES_BARBOACH"
+			    },
+			    {
+			      "min_level": 32,
+			      "max_level": 36,
+			      "species": "SPECIES_FLOATZEL"
+			    },
+			    {
+			      "min_level": 32,
+			      "max_level": 36,
+			      "species": "SPECIES_WHISCASH"
+			    },
+			    {
+			      "min_level": 32,
+			      "max_level": 36,
+			      "species": "SPECIES_SEAKING"
+			    },
+			    {
+			      "min_level": 30,
+			      "max_level": 35,
+			      "species": "SPECIES_AZUMARILL"
+			    },
+			    {
+			      "min_level": 25,
+			      "max_level": 30,
+			      "species": "SPECIES_POLIWRATH"
+			    }
+			  ]
+			},
         {
           "map": "MAP_VIOLET_CITY_HNS",
           "base_label": "gVioletCity_hns_Night",
@@ -62350,157 +62468,121 @@
               }
             ]
           },
-          "water_mons": {
-            "encounter_rate": 7,
-            "mons": [
-              {
-                "min_level": 15,
-                "max_level": 24,
-                "species": "SPECIES_POLIWAG"
-              },
-              {
-                "min_level": 15,
-                "max_level": 24,
-                "species": "SPECIES_POLIWAG"
-              },
-              {
-                "min_level": 15,
-                "max_level": 24,
-                "species": "SPECIES_POLIWAG"
-              },
-              {
-                "min_level": 20,
-                "max_level": 24,
-                "species": "SPECIES_POLIWHIRL"
-              },
-              {
-                "min_level": 15,
-                "max_level": 24,
-                "species": "SPECIES_POLIWAG"
-              },
-              {
-                "min_level": 15,
-                "max_level": 24,
-                "species": "SPECIES_POLIWAG"
-              },
-              {
-                "min_level": 15,
-                "max_level": 24,
-                "species": "SPECIES_POLIWAG"
-              },
-              {
-                "min_level": 20,
-                "max_level": 24,
-                "species": "SPECIES_POLIWHIRL"
-              },
-              {
-                "min_level": 15,
-                "max_level": 24,
-                "species": "SPECIES_POLIWAG"
-              },
-              {
-                "min_level": 20,
-                "max_level": 24,
-                "species": "SPECIES_POLIWHIRL"
-              },
-              {
-                "min_level": 15,
-                "max_level": 24,
-                "species": "SPECIES_POLIWAG"
-              },
-              {
-                "min_level": 20,
-                "max_level": 24,
-                "species": "SPECIES_POLIWHIRL"
-              }
-            ]
-          },
-          "rock_smash_mons": {
-            "encounter_rate": 60,
-            "mons": [
-              {
-                "min_level": 10,
-                "max_level": 10,
-                "species": "SPECIES_BELLSPROUT"
-              },
-              {
-                "min_level": 10,
-                "max_level": 10,
-                "species": "SPECIES_RATTATA"
-              },
-              {
-                "min_level": 10,
-                "max_level": 10,
-                "species": "SPECIES_SPINARAK"
-              },
-              {
-                "min_level": 10,
-                "max_level": 10,
-                "species": "SPECIES_LEDYBA"
-              },
-              {
-                "min_level": 10,
-                "max_level": 10,
-                "species": "SPECIES_LEDYBA"
-              }
-            ]
-          },
-          "fishing_mons": {
-            "encounter_rate": 30,
-            "mons": [
-              {
-                "min_level": 10,
-                "max_level": 10,
-                "species": "SPECIES_MAGIKARP"
-              },
-              {
-                "min_level": 10,
-                "max_level": 15,
-                "species": "SPECIES_FINNEON"
-              },
-              {
-                "min_level": 20,
-                "max_level": 20,
-                "species": "SPECIES_POLIWAG"
-              },
-              {
-                "min_level": 20,
-                "max_level": 20,
-                "species": "SPECIES_MAGIKARP"
-              },
-              {
-                "min_level": 20,
-                "max_level": 20,
-                "species": "SPECIES_POLIWAG"
-              },
-              {
-                "min_level": 40,
-                "max_level": 40,
-                "species": "SPECIES_POLIWAG"
-              },
-              {
-                "min_level": 40,
-                "max_level": 40,
-                "species": "SPECIES_POLIWAG"
-              },
-              {
-                "min_level": 40,
-                "max_level": 40,
-                "species": "SPECIES_MAGIKARP"
-              },
-              {
-                "min_level": 40,
-                "max_level": 40,
-                "species": "SPECIES_POLIWHIRL"
-              },
-              {
-                "min_level": 40,
-                "max_level": 40,
-                "species": "SPECIES_POLIWAG"
-              }
-            ]
-          }
-        },
+			"water_mons": {
+			  "encounter_rate": 7,
+			  "mons": [
+			    {
+			      "min_level": 20,
+			      "max_level": 24,
+			      "species": "SPECIES_PSYDUCK"
+			    },
+			    {
+			      "min_level": 20,
+			      "max_level": 24,
+			      "species": "SPECIES_MARILL"
+			    },
+			    {
+			      "min_level": 21,
+			      "max_level": 25,
+			      "species": "SPECIES_LOMBRE"
+			    },
+			    {
+			      "min_level": 22,
+			      "max_level": 25,
+			      "species": "SPECIES_BIBAREL"
+			    },
+			    {
+			      "min_level": 24,
+			      "max_level": 26,
+			      "species": "SPECIES_GOLDUCK"
+			    }
+			  ]
+			},
+			"rock_smash_mons": {
+			  "encounter_rate": 20,
+			  "mons": [
+			    {
+			      "min_level": 10,
+			      "max_level": 13,
+			      "species": "SPECIES_AIPOM"
+			    },
+			    {
+			      "min_level": 10,
+			      "max_level": 13,
+			      "species": "SPECIES_PINECO"
+			    },
+			    {
+			      "min_level": 10,
+			      "max_level": 14,
+			      "species": "SPECIES_EXEGGCUTE"
+			    },
+			    {
+			      "min_level": 10,
+			      "max_level": 13,
+			      "species": "SPECIES_BURMY"
+			    },
+			    {
+			      "min_level": 11,
+			      "max_level": 14,
+			      "species": "SPECIES_MANKEY"
+			    }
+			  ]
+      },	
+			"fishing_mons": {
+			  "encounter_rate": 30,
+			  "mons": [
+			    {
+			      "min_level": 5,
+			      "max_level": 8,
+			      "species": "SPECIES_POLIWAG"
+			    },
+			    {
+			      "min_level": 5,
+			      "max_level": 8,
+			      "species": "SPECIES_BUIZEL"
+			    },
+			    {
+			      "min_level": 16,
+			      "max_level": 20,
+			      "species": "SPECIES_POLIWHIRL"
+			    },
+			    {
+			      "min_level": 16,
+			      "max_level": 20,
+			      "species": "SPECIES_GOLDEEN"
+			    },
+			    {
+			      "min_level": 16,
+			      "max_level": 20,
+			      "species": "SPECIES_BARBOACH"
+			    },
+			    {
+			      "min_level": 32,
+			      "max_level": 36,
+			      "species": "SPECIES_FLOATZEL"
+			    },
+			    {
+			      "min_level": 32,
+			      "max_level": 36,
+			      "species": "SPECIES_WHISCASH"
+			    },
+			    {
+			      "min_level": 32,
+			      "max_level": 36,
+			      "species": "SPECIES_SEAKING"
+			    },
+			    {
+			      "min_level": 30,
+			      "max_level": 35,
+			      "species": "SPECIES_AZUMARILL"
+			    },
+			    {
+			      "min_level": 25,
+			      "max_level": 30,
+			      "species": "SPECIES_POLIWRATH"
+			    }
+			  ]
+			},
         {
           "map": "MAP_ECRUTEAK_CITY_HNS",
           "base_label": "gEcruteakCity_hns_Day",
