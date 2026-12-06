@@ -38790,9 +38790,10 @@
               {
                 "min_level": 30,
                 "max_level": 35,
-                "species": "SPECIES_KABUTO"
+                "species": "SPECIES_RELICANTH"
               }
             ]
+		  }
           },
         {
           "map": "MAP_ROUTE32_HNS",
@@ -38976,6 +38977,7 @@
 			      "species": "SPECIES_POLIWRATH"
 			    }
 			  ]
+			}
 			},
         {
           "map": "MAP_ROUTE32_HNS",
@@ -39159,6 +39161,7 @@
 			      "species": "SPECIES_POLIWRATH"
 			    }
 			  ]
+			}
 			},
         {
           "map": "MAP_UNION_CAVE_1F_HNS",
@@ -39309,9 +39312,10 @@
 			    {
 			      "min_level": 30,
 			      "max_level": 35,
-			      "species": "SPECIES_KABUTO"
+			      "species": "SPECIES_OMANYTE"
 			    }
 			  ]
+			}
 			},
         {
           "map": "MAP_UNION_CAVE_B1F_HNS",
@@ -39465,6 +39469,7 @@
 			      "species": "SPECIES_KABUTO"
 			    }
 			  ]
+			}
 			},
         {
           "map": "MAP_UNION_CAVE_B2F_HNS",
