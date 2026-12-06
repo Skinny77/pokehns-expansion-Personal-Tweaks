@@ -37869,7 +37869,7 @@
               {
                 "min_level": 32,
                 "max_level": 36,
-                "species": "SPECIES_LUVDISK"
+                "species": "SPECIES_LUVDISC"
               },
               {
                 "min_level": 30,
@@ -38596,7 +38596,7 @@
               {
                 "min_level": 32,
                 "max_level": 36,
-                "species": "SPECIES_LUVDISK"
+                "species": "SPECIES_LUVDISC"
               },
               {
                 "min_level": 30,
@@ -38780,7 +38780,7 @@
               {
                 "min_level": 32,
                 "max_level": 36,
-                "species": "SPECIES_LUVDISK"
+                "species": "SPECIES_LUVDISC"
               },
               {
                 "min_level": 30,
@@ -39302,7 +39302,7 @@
 			    {
 			      "min_level": 32,
 			      "max_level": 36,
-			      "species": "SPECIES_LUVDISK"
+			      "species": "SPECIES_LUVDISC"
 			    },
 			    {
 			      "min_level": 30,
@@ -39456,7 +39456,7 @@
 			    {
 			      "min_level": 32,
 			      "max_level": 36,
-			      "species": "SPECIES_LUVDISK"
+			      "species": "SPECIES_LUVDISC"
 			    },
 			    {
 			      "min_level": 30,
@@ -61859,7 +61859,7 @@
 			    {
 			      "min_level": 30,
 			      "max_level": 35,
-			      "species": "SPECIES_LUVDISK"
+			      "species": "SPECIES_LUVDISC"
 			    }
 			  ]
 		}
@@ -62227,7 +62227,7 @@
 			    {
 			      "min_level": 30,
 			      "max_level": 35,
-			      "species": "SPECIES_LUVDISK"
+			      "species": "SPECIES_LUVDISC"
 			    }
 			  ]
 		}
