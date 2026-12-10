@@ -84,7 +84,7 @@ VioletGym_Text_Falkner_NeedTower:
 	.string "talk.$"
 
 VioletGym_Text_Falkner_TowerCleared:
-	.string "Word travels fast—I heard you\n"
+	.string "Word travels fast--I heard you\n"
 	.string "bested ELDER LI at SPROUT TOWER.\p"
 	.string "You've earned your shot at the\n"
 	.string "ZEPHYRBADGE.$"
