@@ -29,6 +29,18 @@ VioletCity_Gym_EventScript_Falkner::
 	lock
 	faceplayer
 	goto_if_set FLAG_DEFEATED_VIOLET_GYM, VioletCity_Gym_EventScript_Falkner_Defeated
+	goto_if_eq VAR_TEMP_0, 0, VioletCity_Gym_EventScript_Falkner_FirstGreeting
+	goto VioletCity_Gym_EventScript_Falkner_CheckTower
+
+VioletCity_Gym_EventScript_Falkner_FirstGreeting::
+	setvar VAR_TEMP_0, 1
+	msgbox VioletGym_Text_Falkner_Greeting, MSGBOX_DEFAULT
+	goto VioletCity_Gym_EventScript_Falkner_CheckTower
+
+VioletCity_Gym_EventScript_Falkner_CheckTower::
+	checkitem ITEM_HM05
+	goto_if_eq VAR_RESULT, FALSE, VioletCity_Gym_EventScript_Falkner_NeedTower
+	msgbox VioletGym_Text_Falkner_TowerCleared, MSGBOX_DEFAULT
 	msgbox VioletGym_Text_Falkner_Intro, MSGBOX_DEFAULT
 	trainerbattle_no_intro TRAINER_FALKNER_1_HNS, VioletGym_Text_Falkner_WinLoss
 	message VioletGym_Text_ReceivedZephyrBadge
@@ -48,15 +60,36 @@ VioletCity_Gym_EventScript_Falkner::
 	release
 	end
 
+VioletCity_Gym_EventScript_Falkner_NeedTower::
+	msgbox VioletGym_Text_Falkner_NeedTower, MSGBOX_DEFAULT
+	closemessage
+	release
+	end
+
 VioletCity_Gym_EventScript_Falkner_Defeated::
 	msgbox VioletGym_Text_Falkner_AfterFight, MSGBOX_DEFAULT
 	closemessage
 	release
 	end
 
-VioletGym_Text_Falkner_Intro:
+VioletGym_Text_Falkner_Greeting:
 	.string "I'm FALKNER, the VIOLET POKéMON\n"
-	.string "GYM leader!\p"
+	.string "GYM leader!$"
+
+VioletGym_Text_Falkner_NeedTower:
+	.string "Before you face my bird POKéMON,\n"
+	.string "you must respect our city's ways.\p"
+	.string "Climb SPROUT TOWER and prove\n"
+	.string "yourself to ELDER LI, then we'll\l"
+	.string "talk.$"
+
+VioletGym_Text_Falkner_TowerCleared:
+	.string "Word travels fast—I heard you\n"
+	.string "bested ELDER LI at SPROUT TOWER.\p"
+	.string "You've earned your shot at the\n"
+	.string "ZEPHYRBADGE.$"
+
+VioletGym_Text_Falkner_Intro:
 	.string "People say you can clip\n"
 	.string "FLYING-type POKéMON's wings\p"
 	.string "with a jolt of electricity…\n"
