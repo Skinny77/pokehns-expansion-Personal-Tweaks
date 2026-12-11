@@ -3,6 +3,7 @@ Route30_MrPokemonsHouse_hns_MapScripts::
 	.byte 0
 
 MrPokemonHouse_OnFrame::
+	map_script_2 VAR_CHERRYGROVE_CITY_STATE, 0, MrPokemonHouse_EventScript_GiveEgg
 	map_script_2 VAR_CHERRYGROVE_CITY_STATE, 1, MrPokemonHouse_EventScript_GiveEgg
 	.2byte 0
 
