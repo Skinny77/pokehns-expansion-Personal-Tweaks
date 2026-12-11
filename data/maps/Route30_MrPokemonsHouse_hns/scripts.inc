@@ -37,7 +37,13 @@ MrPokemonHouse_EventScript_GiveEgg::
 	message MrPokemonHouse_Text_GetDex
 	waitfanfare
 
-	
+	msgbox MrPokemonHouse_Text_OakDexNav, MSGBOX_DEFAULT
+	playfanfare MUS_REGISTER_MATCH_CALL
+	message MrPokemonHouse_Text_GotDexNav
+	waitfanfare
+	setflag 0x305 @ DN_FLAG_DEXNAV_GET
+	setflag 0x306 @ DN_FLAG_DETECTOR_MODE
+
 	msgbox MrPokemonHouse_Text_OakParting, MSGBOX_DEFAULT
 	closemessage
 	applymovement LOCALID_ROUTE30_OAK, MrPokemonHouse_Movement_OakLeave
@@ -220,6 +226,16 @@ MrPokemonHouse_Text_OakIntro:
 
 MrPokemonHouse_Text_GetDex:
 	.string "{PLAYER} received POKéDEX!$"
+
+MrPokemonHouse_Text_OakDexNav:
+	.string "Oh, and let me install a special\n"
+	.string "SEARCH app on your POKéGEAR.\p"
+	.string "It will help you track down wild\n"
+	.string "POKéMON in any area!$"
+
+MrPokemonHouse_Text_GotDexNav:
+	.string "{PLAYER}'s POKéGEAR was upgraded\n"
+	.string "with the DEXNAV!$"
 
 MrPokemonHouse_Text_OakParting:
 	.string "Go meet many kinds of POKéMON and\n"
