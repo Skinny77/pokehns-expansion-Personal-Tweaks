@@ -298,12 +298,6 @@ void NewGameInitData(void)
     ResetDexNav();
     ClearFollowerNPCData();
 
-#if DEXNAV_ENABLED == TRUE
-    if (DN_FLAG_DEXNAV_GET != 0)
-        FlagSet(DN_FLAG_DEXNAV_GET);
-    if (DN_FLAG_DETECTOR_MODE != 0)
-        FlagSet(DN_FLAG_DETECTOR_MODE);
-#endif
 
     // Sync engine flags from restored challenge settings
     if (!gSaveBlock3Ptr->challengeSettings.tx_Mode_Mints)

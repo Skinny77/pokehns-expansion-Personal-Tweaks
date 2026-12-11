@@ -7,6 +7,9 @@
 #include "palette.h"
 #include "pokemon_storage_system.h"
 #include "pokenav.h"
+#if IS_HNS
+#include "dexnav.h"
+#endif
 
 #define LOOPED_TASK_DECODE_STATE(action) (action - 5)
 
@@ -452,6 +455,7 @@ static void VBlankCB_Pokenav(void)
 }
 
 #define tState data[0]
+#define tOpenDexNav data[1]
 
 static void Task_Pokenav(u8 taskId)
 {
@@ -461,6 +465,7 @@ static void Task_Pokenav(u8 taskId)
     switch (tState)
     {
     case 0:
+        tOpenDexNav = FALSE;
         InitPokenavMainMenu();
         tState = 1;
         break;
@@ -482,6 +487,14 @@ static void Task_Pokenav(u8 taskId)
             ShutdownPokenav();
             tState = 5;
         }
+#if IS_HNS
+        else if (menuId == (u32)POKENAV_MENU_FUNC_EXIT_TO_DEXNAV)
+        {
+            tOpenDexNav = TRUE;
+            ShutdownPokenav();
+            tState = 5;
+        }
+#endif
         else if (menuId >= POKENAV_MENU_IDS_START)
         {
             PokenavMenuCallbacks[gPokenavResources->currentMenuIndex].free2();
@@ -514,6 +527,11 @@ static void Task_Pokenav(u8 taskId)
 
             FreeMenuHandlerSubstruct1();
             FreePokenavResources();
+#if IS_HNS
+            if (tOpenDexNav)
+                OpenDexNavGui(CB2_InitPokeNav);
+            else
+#endif
             if (calledFromScript)
                 SetMainCallback2(CB2_ReturnToFieldContinueScriptPlayMapMusic);
             else
@@ -524,6 +542,7 @@ static void Task_Pokenav(u8 taskId)
 }
 
 #undef tState
+#undef tOpenDexNav
 
 static bool32 SetActivePokenavMenu(u32 menuId)
 {

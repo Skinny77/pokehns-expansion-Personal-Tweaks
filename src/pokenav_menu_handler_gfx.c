@@ -62,6 +62,10 @@ static u32 LoopedTask_ReturnToConditionMenu(s32);
 static u32 LoopedTask_SelectRibbonsNoWinners(s32);
 static u32 LoopedTask_ReShowDescription(s32);
 static u32 LoopedTask_OpenPokenavFeature(s32);
+#if IS_HNS
+static u32 LoopedTask_SelectDexNavNoEncounters(s32);
+static void PrintNoWildEncounters(void);
+#endif
 static void LoadPokenavOptionPalettes(void);
 static void FreeAndDestroyMainMenuSprites(void);
 static void CreateMenuOptionSprites(void);
@@ -122,6 +126,9 @@ static const u16 sMatchCallBlueLightPal[] = INCBIN_U16("graphics/pokenav/blue_li
 static const u32 sMatchCallBlueLightTiles[] = INCBIN_U32("graphics/pokenav/blue_light.4bpp.smol");
 
 static const u8 gText_NoRibbonWinners[] = _("There are no RIBBON winners.");
+#if IS_HNS
+static const u8 gText_NoWildEncounters[] = _("No wild POKéMON in this area.");
+#endif
 
 static const struct BgTemplate sPokenavMainMenuBgTemplates[] = {
     {
@@ -161,7 +168,10 @@ static const LoopedTask sMenuHandlerLoopTaskFuncs[] =
     [POKENAV_MENU_FUNC_RETURN_TO_CONDITION]   = LoopedTask_ReturnToConditionMenu,
     [POKENAV_MENU_FUNC_NO_RIBBON_WINNERS]     = LoopedTask_SelectRibbonsNoWinners,
     [POKENAV_MENU_FUNC_RESHOW_DESCRIPTION]    = LoopedTask_ReShowDescription,
-    [POKENAV_MENU_FUNC_OPEN_FEATURE]          = LoopedTask_OpenPokenavFeature
+    [POKENAV_MENU_FUNC_OPEN_FEATURE]          = LoopedTask_OpenPokenavFeature,
+#if IS_HNS
+    [POKENAV_MENU_FUNC_NO_ENCOUNTERS]         = LoopedTask_SelectDexNavNoEncounters,
+#endif
 };
 
 static const struct CompressedSpriteSheet sPokenavOptionsSpriteSheets[] =
@@ -346,6 +356,7 @@ static const u8 *const sPageDescriptions[] =
     [POKENAV_MENUITEM_RIBBONS]                 = COMPOUND_STRING("Check obtained RIBBONS."),
 #if IS_HNS
     [POKENAV_MENUITEM_RADIO]                   = COMPOUND_STRING("Listen to the radio."),
+    [POKENAV_MENUITEM_DEXNAV]                  = COMPOUND_STRING("Search the area for wild POKéMON."),
     [POKENAV_MENUITEM_SWITCH_OFF]              = COMPOUND_STRING("Put away the POKéGEAR."),
     [POKENAV_MENUITEM_CONDITION_CANCEL]        = COMPOUND_STRING("Return to the POKéGEAR menu."),
 #else
@@ -805,6 +816,24 @@ static u32 LoopedTask_SelectRibbonsNoWinners(s32 state)
     return LT_FINISH;
 }
 
+#if IS_HNS
+static u32 LoopedTask_SelectDexNavNoEncounters(s32 state)
+{
+    switch (state)
+    {
+    case 0:
+        PlaySE(SE_FAILURE);
+        PrintNoWildEncounters();
+        return LT_INC_AND_PAUSE;
+    case 1:
+        if (IsDma3ManagerBusyWithBgCopy())
+            return LT_PAUSE;
+        break;
+    }
+    return LT_FINISH;
+}
+#endif
+
 // For redisplaying the Ribbons description to replace the No Ribbon Winners message
 static u32 LoopedTask_ReShowDescription(s32 state)
 {
@@ -919,9 +948,61 @@ static void DestroyMenuOptionSprites(void)
     }
 }
 
+#if IS_HNS
+static const u16 *GetOptionLabelGfxForMenuItem(u8 menuItem)
+{
+    switch (menuItem)
+    {
+    case POKENAV_MENUITEM_MAP:        return sOptionsLabelGfx_RegionMap;
+    case POKENAV_MENUITEM_CONDITION:  return sOptionsLabelGfx_Condition;
+    case POKENAV_MENUITEM_MATCH_CALL: return sOptionsLabelGfx_MatchCall;
+    case POKENAV_MENUITEM_RADIO:      return sOptionsLabelGfx_Radio;
+    case POKENAV_MENUITEM_DEXNAV:     return sOptionsLabelGfx_Search;
+    case POKENAV_MENUITEM_RIBBONS:    return sOptionsLabelGfx_Ribbons;
+    case POKENAV_MENUITEM_SWITCH_OFF: return sOptionsLabelGfx_SwitchOff;
+    default:                          return NULL;
+    }
+}
+
+static void GetDynamicMainMenuLayout(s32 *yStart, s32 *deltaY)
+{
+    int count = GetPokenavMainMenuCount();
+    if (count >= 6)
+    {
+        *yStart = 40;
+        *deltaY = 16;
+    }
+    else if (count <= 2)
+    {
+        *yStart = 56;
+        *deltaY = 20;
+    }
+    else
+    {
+        *yStart = 42;
+        *deltaY = 20;
+    }
+}
+#endif
+
 static void DrawCurrentMenuOptionLabels(void)
 {
     s32 menuType = GetPokenavMenuType();
+#if IS_HNS
+    if (menuType != POKENAV_MENU_TYPE_CONDITION && menuType != POKENAV_MENU_TYPE_CONDITION_SEARCH)
+    {
+        const u16 *optionGfx[MAX_POKENAV_MENUITEMS];
+        s32 yStart, deltaY, i;
+        int count = GetPokenavMainMenuCount();
+
+        for (i = 0; i < MAX_POKENAV_MENUITEMS; i++)
+            optionGfx[i] = (i < count) ? GetOptionLabelGfxForMenuItem(GetPokenavMainMenuItemAt(i)) : NULL;
+
+        GetDynamicMainMenuLayout(&yStart, &deltaY);
+        DrawOptionLabelGfx(optionGfx, yStart, deltaY);
+        return;
+    }
+#endif
     DrawOptionLabelGfx(sPokenavMenuOptionLabelGfx[menuType].gfx, sPokenavMenuOptionLabelGfx[menuType].yStart, sPokenavMenuOptionLabelGfx[menuType].deltaY);
 }
 
@@ -1325,6 +1406,17 @@ static void PrintNoRibbonWinners(void)
     AddTextPrinterParameterized3(gfx->optionDescWindowId, FONT_NORMAL, (192 - width) / 2, 1, sOptionDescTextColors2, 0, s);
 }
 
+#if IS_HNS
+static void PrintNoWildEncounters(void)
+{
+    struct Pokenav_MenuGfx *gfx = GetSubstructPtr(POKENAV_SUBSTRUCT_MENU_GFX);
+    const u8 *s = gText_NoWildEncounters;
+    u32 width = GetStringWidth(FONT_NORMAL, s, -1);
+    FillWindowPixelBuffer(gfx->optionDescWindowId, PIXEL_FILL(6));
+    AddTextPrinterParameterized3(gfx->optionDescWindowId, FONT_NORMAL, (192 - width) / 2, 1, sOptionDescTextColors2, 0, s);
+}
+#endif
+
 static bool32 IsDma3ManagerBusyWithBgCopy_(void)
 {
     return IsDma3ManagerBusyWithBgCopy();
@@ -1451,7 +1543,13 @@ static void SetMenuOptionGlow(void)
 {
     int menuType = GetPokenavMenuType();
     int cursorPos = GetPokenavCursorPos();
-    int r4 = sPokenavMenuOptionLabelGfx[menuType].deltaY * cursorPos + sPokenavMenuOptionLabelGfx[menuType].yStart - 8;
+    s32 yStart = sPokenavMenuOptionLabelGfx[menuType].yStart;
+    s32 deltaY = sPokenavMenuOptionLabelGfx[menuType].deltaY;
+#if IS_HNS
+    if (menuType != POKENAV_MENU_TYPE_CONDITION && menuType != POKENAV_MENU_TYPE_CONDITION_SEARCH)
+        GetDynamicMainMenuLayout(&yStart, &deltaY);
+#endif
+    int r4 = deltaY * cursorPos + yStart - 8;
     CpuFill16(0, gScanlineEffectRegBuffers[0], DISPLAY_HEIGHT * 2);
     CpuFill16(0, gScanlineEffectRegBuffers[1], DISPLAY_HEIGHT * 2);
     CpuFill16(RGB(16, 23, 28), &gScanlineEffectRegBuffers[0][r4], 0x20);

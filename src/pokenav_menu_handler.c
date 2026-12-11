@@ -4,6 +4,10 @@
 #include "main.h"
 #include "sound.h"
 #include "constants/songs.h"
+#if IS_HNS
+#include "config/dexnav.h"
+#include "wild_encounter.h"
+#endif
 
 struct Pokenav_Menu
 {
@@ -118,15 +122,78 @@ static const u8 sMenuItems[][MAX_POKENAV_MENUITEMS] =
     },
 };
 
+#if IS_HNS
+static EWRAM_DATA u8 sDynamicMainMenuItems[MAX_POKENAV_MENUITEMS] = {0};
+static EWRAM_DATA u8 sDynamicMainMenuCount = 0;
+
+static bool32 IsMainMenuType(u8 menuType)
+{
+    return menuType != POKENAV_MENU_TYPE_CONDITION
+        && menuType != POKENAV_MENU_TYPE_CONDITION_SEARCH;
+}
+
+static void RebuildDynamicMainMenu(void)
+{
+    u8 count = 0;
+
+    sDynamicMainMenuItems[count++] = POKENAV_MENUITEM_MAP;
+    if (FlagGet(FLAG_ENABLE_CONDITION) && count < MAX_POKENAV_MENUITEMS - 1)
+        sDynamicMainMenuItems[count++] = POKENAV_MENUITEM_CONDITION;
+    if (FlagGet(FLAG_ADDED_MATCH_CALL_TO_POKENAV) && count < MAX_POKENAV_MENUITEMS - 1)
+        sDynamicMainMenuItems[count++] = POKENAV_MENUITEM_MATCH_CALL;
+    if (FlagGet(FLAG_ENABLE_RADIO) && count < MAX_POKENAV_MENUITEMS - 1)
+        sDynamicMainMenuItems[count++] = POKENAV_MENUITEM_RADIO;
+#if DEXNAV_ENABLED == TRUE
+    if (DN_FLAG_DEXNAV_GET != 0 && FlagGet(DN_FLAG_DEXNAV_GET) && count < MAX_POKENAV_MENUITEMS - 1)
+        sDynamicMainMenuItems[count++] = POKENAV_MENUITEM_DEXNAV;
+#endif
+    if (FlagGet(FLAG_SYS_RIBBON_GET) && count < MAX_POKENAV_MENUITEMS - 1)
+        sDynamicMainMenuItems[count++] = POKENAV_MENUITEM_RIBBONS;
+    sDynamicMainMenuItems[count++] = POKENAV_MENUITEM_SWITCH_OFF;
+    sDynamicMainMenuCount = count;
+}
+
+int GetPokenavMainMenuCount(void)
+{
+    return sDynamicMainMenuCount;
+}
+
+u8 GetPokenavMainMenuItemAt(int index)
+{
+    if (index < 0 || index >= sDynamicMainMenuCount)
+        return POKENAV_MENUITEM_SWITCH_OFF;
+    return sDynamicMainMenuItems[index];
+}
+#endif
+
+static u8 GetMenuLastCursorPos(u8 menuType)
+{
+#if IS_HNS
+    if (IsMainMenuType(menuType) && sDynamicMainMenuCount > 0)
+        return sDynamicMainMenuCount - 1;
+#endif
+    return sLastCursorPositions[menuType];
+}
+
+static u8 GetMenuItemAt(u8 menuType, u8 cursorPos)
+{
+#if IS_HNS
+    if (IsMainMenuType(menuType) && sDynamicMainMenuCount > 0)
+        return GetPokenavMainMenuItemAt(cursorPos);
+#endif
+    return sMenuItems[menuType][cursorPos];
+}
+
 // The cursor position is a row index into sMenuItems, which is not the same as
-// the menu item ID once optional entries (Radio, no-Condition) shift the rows.
+// the menu item ID once optional entries (Radio, DexNav, no-Condition) shift the rows.
 static s16 GetCursorPosOfMenuItem(u8 menuType, u8 menuItem)
 {
     u32 i;
+    u32 lastPos = GetMenuLastCursorPos(menuType);
 
-    for (i = 0; i <= sLastCursorPositions[menuType]; i++)
+    for (i = 0; i <= lastPos; i++)
     {
-        if (sMenuItems[menuType][i] == menuItem)
+        if (GetMenuItemAt(menuType, i) == menuItem)
             return i;
     }
 
@@ -161,6 +228,8 @@ static u8 GetPokenavMainMenuType(void)
         else if (menuType == POKENAV_MENU_TYPE_UNLOCK_MC)
             menuType = POKENAV_MENU_TYPE_UNLOCK_MC_NO_COND;
     }
+
+    RebuildDynamicMainMenu();
 #endif
 
     return menuType;
@@ -309,7 +378,7 @@ static u32 HandleMainMenuInput(struct Pokenav_Menu *menu)
 
     if (JOY_NEW(A_BUTTON))
     {
-        switch (sMenuItems[menu->menuType][menu->cursorPos])
+        switch (GetMenuItemAt(menu->menuType, menu->cursorPos))
         {
         case POKENAV_MENUITEM_MAP:
             menu->helpBarIndex = gSaveBlock2Ptr->regionMapZoom ? HELPBAR_MAP_ZOOMED_IN : HELPBAR_MAP_ZOOMED_OUT;
@@ -342,6 +411,13 @@ static u32 HandleMainMenuInput(struct Pokenav_Menu *menu)
             menu->helpBarIndex = HELPBAR_NONE;
             SetMenuIdAndCB(menu, POKENAV_RADIO);
             return POKENAV_MENU_FUNC_OPEN_FEATURE;
+        case POKENAV_MENUITEM_DEXNAV:
+            if (MapHasNoEncounterData())
+            {
+                menu->callback = HandleCantOpenRibbonsInput;
+                return POKENAV_MENU_FUNC_NO_ENCOUNTERS;
+            }
+            return POKENAV_MENU_FUNC_EXIT_TO_DEXNAV;
 #endif
         case POKENAV_MENUITEM_SWITCH_OFF:
             return POKENAV_MENU_FUNC_EXIT;
@@ -362,7 +438,7 @@ static u32 HandleMainMenuInputTutorial(struct Pokenav_Menu *menu)
 
     if (JOY_NEW(A_BUTTON))
     {
-        if (sMenuItems[menu->menuType][menu->cursorPos] == POKENAV_MENUITEM_MATCH_CALL)
+        if (GetMenuItemAt(menu->menuType, menu->cursorPos) == POKENAV_MENUITEM_MATCH_CALL)
         {
             menu->helpBarIndex = HELPBAR_MC_TRAINER_LIST;
             SetMenuIdAndCB(menu, POKENAV_MATCH_CALL);
@@ -392,7 +468,7 @@ static u32 HandleMainMenuInputEndTutorial(struct Pokenav_Menu *menu)
 
     if (JOY_NEW(A_BUTTON))
     {
-        u32 menuItem = sMenuItems[menu->menuType][menu->cursorPos];
+        u32 menuItem = GetMenuItemAt(menu->menuType, menu->cursorPos);
         if (menuItem != POKENAV_MENUITEM_MATCH_CALL && menuItem != POKENAV_MENUITEM_SWITCH_OFF)
         {
             PlaySE(SE_FAILURE);
@@ -546,7 +622,7 @@ static void ReturnToMainMenu(struct Pokenav_Menu *menu)
 {
     menu->menuType = GetPokenavMainMenuType();
     menu->cursorPos = GetCursorPosOfMenuItem(menu->menuType, POKENAV_MENUITEM_CONDITION);
-    menu->currMenuItem = sMenuItems[menu->menuType][menu->cursorPos];
+    menu->currMenuItem = GetMenuItemAt(menu->menuType, menu->cursorPos);
     menu->callback = HandleMainMenuInput;
 }
 
@@ -563,18 +639,18 @@ static bool32 UpdateMenuCursorPos(struct Pokenav_Menu *menu)
     if (JOY_NEW(DPAD_UP))
     {
         if (--menu->cursorPos < 0)
-            menu->cursorPos = sLastCursorPositions[menu->menuType];
+            menu->cursorPos = GetMenuLastCursorPos(menu->menuType);
 
-        menu->currMenuItem = sMenuItems[menu->menuType][menu->cursorPos];
+        menu->currMenuItem = GetMenuItemAt(menu->menuType, menu->cursorPos);
         return TRUE;
     }
     else if (JOY_NEW(DPAD_DOWN))
     {
         menu->cursorPos++;
-        if (menu->cursorPos > sLastCursorPositions[menu->menuType])
+        if (menu->cursorPos > GetMenuLastCursorPos(menu->menuType))
             menu->cursorPos = 0;
 
-        menu->currMenuItem = sMenuItems[menu->menuType][menu->cursorPos];
+        menu->currMenuItem = GetMenuItemAt(menu->menuType, menu->cursorPos);
         return TRUE;
     }
     else
