@@ -26,6 +26,7 @@
 #include "sound.h"
 #include "constants/event_object_movement.h"
 #include "constants/event_objects.h"
+#include "constants/flags.h"
 #include "constants/items.h"
 #include "constants/maps.h"
 #include "constants/songs.h"
@@ -454,6 +455,7 @@ static u8 GetVsSeekerResponseInArea(void)
 #if FREE_MATCH_CALL == FALSE
     u32 trainerIdx, rematchTrainerIdx;
     s32 vsSeekerIdx = 0;
+    s32 tableId;
     bool32 trainerHasNotYetBeenFought = FALSE;
     bool32 trainerWantsRematch = FALSE;
     for (vsSeekerIdx = 0; sVsSeeker->trainerInfo[vsSeekerIdx].localId != END_TRAINER_INFO; vsSeekerIdx++)
@@ -482,7 +484,12 @@ static u8 GetVsSeekerResponseInArea(void)
             continue;
         }
 
-        gSaveBlock1Ptr->trainerRematches[VsSeekerConvertLocalIdToTableId(sVsSeeker->trainerInfo[vsSeekerIdx].localId)] = rematchTrainerIdx;
+        tableId = FirstBattleTrainerIdToRematchTableId(gRematchTable, trainerIdx);
+        if (tableId != -1)
+            gSaveBlock1Ptr->trainerRematches[tableId] = rematchTrainerIdx;
+        else
+            ClearTrainerFlag(trainerIdx);
+
         ShiftStillObjectEventCoords(&gObjectEvents[sVsSeeker->trainerInfo[vsSeekerIdx].objectEventId]);
         StartTrainerObjectMovementScript(&sVsSeeker->trainerInfo[vsSeekerIdx], sMovementScript_TrainerRematch);
         sVsSeeker->trainerIdxArray[sVsSeeker->numRematchableTrainers] = vsSeekerIdx;
@@ -524,14 +531,21 @@ void ClearRematchMovementByTrainerId(void)
 
     if (!I_VS_SEEKER_CHARGING) return;
 
-    if (vsSeekerDataIdx == -1)
-        return;
-
     for (i = 0; i < gMapHeader.events->objectEventCount; i++)
     {
-        if (!ShouldChangeMovementForTrainerType(objectEventTemplates[i].trainerType)
-        || vsSeekerDataIdx != TrainerIdToRematchTableId(gRematchTable, GetTrainerFlagFromScript(objectEventTemplates[i].script)))
+        u16 scriptTrainerId = GetTrainerFlagFromScript(objectEventTemplates[i].script);
+        if (!ShouldChangeMovementForTrainerType(objectEventTemplates[i].trainerType))
             continue;
+
+        if (vsSeekerDataIdx != -1)
+        {
+            if (vsSeekerDataIdx != TrainerIdToRematchTableId(gRematchTable, scriptTrainerId))
+                continue;
+        }
+        else if (scriptTrainerId != TRAINER_BATTLE_PARAM.opponentA)
+        {
+            continue;
+        }
 
         TryGetObjectEventIdByLocalIdAndMap(objectEventTemplates[i].localId, gSaveBlock1Ptr->location.mapNum, gSaveBlock1Ptr->location.mapGroup, &objEventId);
         objectEvent = &gObjectEvents[objEventId];
@@ -547,10 +561,10 @@ void ClearRematchMovementByTrainerId(void)
 static u32 GetGameProgressFlags()
 {
     const u32 gameProgressFlags[] = {
-        FLAG_VISITED_LAVARIDGE_TOWN,
-        FLAG_VISITED_FORTREE_CITY,
-        FLAG_SYS_GAME_CLEAR,
-        FLAG_DEFEATED_METEOR_FALLS_STEVEN
+        FLAG_BADGE03_GET,
+        FLAG_BADGE05_GET,
+        FLAG_BADGE07_GET,
+        FLAG_IS_CHAMPION
     };
     u32 i = 0, numGameProgressFlags = 0;
     u32 maxGameProgressFlags = ARRAY_COUNT(gameProgressFlags);
@@ -566,23 +580,20 @@ static u32 GetGameProgressFlags()
 
 u16 GetRematchTrainerIdVSSeeker(u16 trainerId)
 {
-    u32 tableId = FirstBattleTrainerIdToRematchTableId(gRematchTable, trainerId);
+    s32 tableId = FirstBattleTrainerIdToRematchTableId(gRematchTable, trainerId);
     u32 rematchTrainerIdx = GetGameProgressFlags();
 
     if (!I_VS_SEEKER_CHARGING)
         return 0;
     if (tableId == -1)
-        return 0;
+        return trainerId;
     if (tableId >= REMATCH_ELITE_FOUR_ENTRIES)
         return 0;
     if (tableId >= REMATCH_SPECIAL_TRAINER_START)
         return GetCurrentGymLeaderRematchLevel();
 
-    while (!HasTrainerBeenFought(gRematchTable[tableId].trainerIds[rematchTrainerIdx-1]))
+    while (rematchTrainerIdx > 0 && !HasTrainerBeenFought(gRematchTable[tableId].trainerIds[rematchTrainerIdx-1]))
     {
-        if (rematchTrainerIdx== 0)
-            break;
-
         rematchTrainerIdx--;
     }
 
@@ -626,83 +637,6 @@ static u8 GetRandomFaceDirectionMovementType()
 }
 
 #if FREE_MATCH_CALL == FALSE
-static bool32 IsRegularLandTrainer(u8 graphicsId)
-{
-    u32 i;
-    u16 regularTrainersOnLand[] =
-    {
-        OBJ_EVENT_GFX_AQUA_MEMBER_F,
-        OBJ_EVENT_GFX_AQUA_MEMBER_M,
-        OBJ_EVENT_GFX_BEAUTY,
-        OBJ_EVENT_GFX_BLACK_BELT,
-        OBJ_EVENT_GFX_BOY_1,
-        OBJ_EVENT_GFX_BOY_2,
-        OBJ_EVENT_GFX_BOY_3,
-        OBJ_EVENT_GFX_BUG_CATCHER,
-        OBJ_EVENT_GFX_CAMPER,
-        OBJ_EVENT_GFX_CYCLING_TRIATHLETE_F,
-        OBJ_EVENT_GFX_CYCLING_TRIATHLETE_M,
-        OBJ_EVENT_GFX_EXPERT_F,
-        OBJ_EVENT_GFX_EXPERT_M,
-        OBJ_EVENT_GFX_FAT_MAN,
-        OBJ_EVENT_GFX_FISHERMAN,
-        OBJ_EVENT_GFX_GENTLEMAN,
-        OBJ_EVENT_GFX_GIRL_1,
-        OBJ_EVENT_GFX_GIRL_2,
-        OBJ_EVENT_GFX_GIRL_3,
-        OBJ_EVENT_GFX_HEX_MANIAC,
-        OBJ_EVENT_GFX_HIKER,
-        OBJ_EVENT_GFX_LASS,
-        OBJ_EVENT_GFX_LITTLE_BOY,
-        OBJ_EVENT_GFX_LITTLE_GIRL,
-        OBJ_EVENT_GFX_MAGMA_MEMBER_F,
-        OBJ_EVENT_GFX_MAGMA_MEMBER_M,
-        OBJ_EVENT_GFX_MAN_3,
-        OBJ_EVENT_GFX_MAN_4,
-        OBJ_EVENT_GFX_MAN_5,
-        OBJ_EVENT_GFX_MANIAC,
-        OBJ_EVENT_GFX_NINJA_BOY,
-        OBJ_EVENT_GFX_PICNICKER,
-        OBJ_EVENT_GFX_POKEFAN_F,
-        OBJ_EVENT_GFX_POKEFAN_M,
-        OBJ_EVENT_GFX_PSYCHIC_M,
-        OBJ_EVENT_GFX_RICH_BOY,
-        OBJ_EVENT_GFX_RUNNING_TRIATHLETE_F,
-        OBJ_EVENT_GFX_RUNNING_TRIATHLETE_M,
-        OBJ_EVENT_GFX_SAILOR,
-        OBJ_EVENT_GFX_SCHOOL_KID_M,
-        OBJ_EVENT_GFX_TUBER_F,
-        OBJ_EVENT_GFX_TUBER_M,
-        OBJ_EVENT_GFX_TWIN,
-        OBJ_EVENT_GFX_WOMAN_1,
-        OBJ_EVENT_GFX_WOMAN_2,
-        OBJ_EVENT_GFX_WOMAN_4,
-        OBJ_EVENT_GFX_WOMAN_5,
-        OBJ_EVENT_GFX_YOUNGSTER,
-        OBJ_EVENT_GFX_TUBER_F_FRLG,
-        OBJ_EVENT_GFX_SAILOR_FRLG,
-        OBJ_EVENT_GFX_HIKER_FRLG,
-        OBJ_EVENT_GFX_PICNICKER_FRLG,
-        OBJ_EVENT_GFX_CAMPER_FRLG,
-        OBJ_EVENT_GFX_BEAUTY_FRLG,
-        OBJ_EVENT_GFX_WOMAN_2_FRLG,
-        OBJ_EVENT_GFX_FAT_MAN_FRLG,
-        OBJ_EVENT_GFX_BUG_CATCHER_FRLG,
-        OBJ_EVENT_GFX_WOMAN_1_FRLG,
-        OBJ_EVENT_GFX_YOUNGSTER_FRLG,
-        OBJ_EVENT_GFX_LASS_FRLG,
-        OBJ_EVENT_GFX_LITTLE_GIRL_FRLG,
-        OBJ_EVENT_GFX_LITTLE_BOY_FRLG,
-    };
-
-    for (i = 0; i < ARRAY_COUNT(regularTrainersOnLand); i++)
-    {
-        if (graphicsId == regularTrainersOnLand[i])
-            return TRUE;
-    }
-    return FALSE;
-}
-
 static bool32 IsRegularWaterTrainer(u8 graphicsId)
 {
     u32 i;
@@ -723,10 +657,10 @@ static bool32 IsRegularWaterTrainer(u8 graphicsId)
 
 static u8 GetResponseMovementTypeFromTrainerGraphicsId(u8 graphicsId)
 {
-    if (IsRegularLandTrainer(graphicsId) || IsRegularWaterTrainer(graphicsId))
+    if (IsRegularWaterTrainer(graphicsId))
         return MOVEMENT_TYPE_ROTATE_CLOCKWISE;
 
-    return MOVEMENT_TYPE_FACE_DOWN;
+    return MOVEMENT_TYPE_ROTATE_CLOCKWISE;
 }
 #endif //FREE_MATCH_CALL
 
@@ -819,6 +753,7 @@ static void StartAllRespondantIdleMovements(void)
 #if FREE_MATCH_CALL == FALSE
     s32 i;
     s32 j;
+    s32 tableId;
 
     for (i = 0; i < sVsSeeker->numRematchableTrainers; i++)
     {
@@ -831,7 +766,9 @@ static void StartAllRespondantIdleMovements(void)
                 SetTrainerMovementType(objectEvent, sVsSeeker->runningBehaviourEtcArray[i]);
             TryOverrideTemplateCoordsForObjectEvent(objectEvent, sVsSeeker->runningBehaviourEtcArray[i]);
         }
-        gSaveBlock1Ptr->trainerRematches[VsSeekerConvertLocalIdToTableId(sVsSeeker->trainerInfo[j].localId)] = GetRematchTrainerIdVSSeeker(sVsSeeker->trainerInfo[j].trainerIdx);
+        tableId = VsSeekerConvertLocalIdToTableId(sVsSeeker->trainerInfo[j].localId);
+        if (tableId != -1)
+            gSaveBlock1Ptr->trainerRematches[tableId] = GetRematchTrainerIdVSSeeker(sVsSeeker->trainerInfo[j].trainerIdx);
     }
 #endif //FREE_MATCH_CALL
 }
