@@ -2333,6 +2333,11 @@ void Task_OpenDexNavFromStartMenu(u8 taskId)
     }
 }
 
+void OpenDexNavGui(MainCallback callback)
+{
+    DexNavGuiInit(callback);
+}
+
 static void Task_DexNavWaitFadeIn(u8 taskId)
 {
     if (!gPaletteFade.active)
