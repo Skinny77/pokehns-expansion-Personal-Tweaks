@@ -2070,7 +2070,7 @@ const struct ItemInfo gItemsInfo[] =
     {
         .name = ITEM_NAME("RARE CANDY"),
         .pluralName = ITEM_PLURAL_NAME("Rare Candies"),
-        .price = (I_PRICE >= GEN_7) ? 10000 : 4800,
+        .price = 0,
         .description = COMPOUND_STRING(
             "Raises the level\n"
             "of a Pokémon by\n"
