@@ -7,75 +7,43 @@ CherryGroveCity_OnTransition::
 	callnative SetTimeBasedEncounters
 	end
 
-CherryGroveCity_EventScript_TriggerGent_Top::
+CherryGroveCity_EventScript_GuideGent::
 	lock
+	faceplayer
 	setflag FLAG_VISITED_CHERRYGROVE_CITY
 	setflag FLAG_HIDE_CHERRYGROVE_GUIDE_GENT_HOUSE
-	playse SE_PIN
-	applymovement LOCALID_GUIDE_GENT, Common_Movement_ExclamationMark
-	delay 55
-	waitmovement LOCALID_GUIDE_GENT
-	turnobject OBJ_EVENT_ID_PLAYER, DIR_NORTH
 	msgbox CherrygroveCity_Text_GuideGentIntro, MSGBOX_YESNO
 	waitmessage
 	goto_if_eq VAR_RESULT, NO, CherryGroveCity_EventScript_TriggerGent_Cancel
 	msgbox CherrygroveCity_Text_GuideGentTourStart, MSGBOX_DEFAULT
 	closemessage
+	getplayerxy VAR_TEMP_0, VAR_TEMP_1
+	call_if_eq VAR_TEMP_0, 56, CherryGroveCity_EventScript_AlignPlayer_Left
+	call_if_eq VAR_TEMP_0, 58, CherryGroveCity_EventScript_AlignPlayer_Right
+	call_if_eq VAR_TEMP_0, 57, CherryGroveCity_EventScript_AlignPlayer_South
+	applymovement LOCALID_GUIDE_GENT, CherryGroveCity_Movement_Trigger_Gent
+	waitmovement 0
+	goto CherryGroveCity_EventScript_GentTour
+	end
+
+CherryGroveCity_EventScript_AlignPlayer_Left::
+	applymovement OBJ_EVENT_ID_PLAYER, CherryGroveCity_Movement_Align_Left
+	waitmovement 0
+	return
+
+CherryGroveCity_EventScript_AlignPlayer_Right::
+	applymovement OBJ_EVENT_ID_PLAYER, CherryGroveCity_Movement_Align_Right
+	waitmovement 0
+	return
+
+CherryGroveCity_EventScript_AlignPlayer_South::
 	applymovement OBJ_EVENT_ID_PLAYER, CherryGroveCity_Movement_Trigger_Top
-	waitmovement 0 
-	applymovement LOCALID_GUIDE_GENT, CherryGroveCity_Movement_Trigger_Gent
-	waitmovement 0 
-	goto CherryGroveCity_EventScript_GentTour
-	release
-	end
-
-CherryGroveCity_EventScript_TriggerGent_Mid::
-	lock
-	setflag FLAG_VISITED_CHERRYGROVE_CITY
-	setflag FLAG_HIDE_CHERRYGROVE_GUIDE_GENT_HOUSE
-	playse SE_PIN
-	applymovement LOCALID_GUIDE_GENT, Common_Movement_ExclamationMark
-	delay 55
-	waitmovement LOCALID_GUIDE_GENT
-	turnobject OBJ_EVENT_ID_PLAYER, DIR_NORTH
-	msgbox CherrygroveCity_Text_GuideGentIntro, MSGBOX_YESNO
-	waitmessage
-	goto_if_eq VAR_RESULT, NO, CherryGroveCity_EventScript_TriggerGent_Cancel
-	msgbox CherrygroveCity_Text_GuideGentTourStart, MSGBOX_DEFAULT
-	closemessage
-	applymovement LOCALID_GUIDE_GENT, CherryGroveCity_Movement_Trigger_Gent
-	waitmovement 0 
-	turnobject OBJ_EVENT_ID_PLAYER, DIR_WEST
-	goto CherryGroveCity_EventScript_GentTour
-	release
-	end
-
-CherryGroveCity_EventScript_TriggerGent_Bottom::
-	lock
-	setflag FLAG_VISITED_CHERRYGROVE_CITY
-	setflag FLAG_HIDE_CHERRYGROVE_GUIDE_GENT_HOUSE
-	playse SE_PIN
-	applymovement LOCALID_GUIDE_GENT, Common_Movement_ExclamationMark
-	delay 55
-	waitmovement LOCALID_GUIDE_GENT
-	turnobject OBJ_EVENT_ID_PLAYER, DIR_NORTH
-	msgbox CherrygroveCity_Text_GuideGentIntro, MSGBOX_YESNO
-	waitmessage
-	goto_if_eq VAR_RESULT, NO, CherryGroveCity_EventScript_TriggerGent_Cancel
-	msgbox CherrygroveCity_Text_GuideGentTourStart, MSGBOX_DEFAULT
-	closemessage
-	applymovement LOCALID_GUIDE_GENT, CherryGroveCity_Movement_Trigger_Gent
-	waitmovement 0 
-	applymovement OBJ_EVENT_ID_PLAYER, CherryGroveCity_Movement_Trigger_Bottom
-	waitmovement 0 
-	goto CherryGroveCity_EventScript_GentTour
-	release
-	end
+	waitmovement 0
+	return
 
 CherryGroveCity_EventScript_TriggerGent_Cancel::
 	msgbox CherrygroveCity_Text_GuideGentDecline, MSGBOX_DEFAULT
 	closemessage
-	setvar VAR_CHERRYGROVE_CITY_STATE, 1 @ CHANGE THIS TO 1 LATER
 	release
 	end
 
@@ -111,6 +79,7 @@ CherryGroveCity_EventScript_GentTour::
 	waitmovement 0
 	delay 20
 	msgbox CherrygroveCity_Text_GuideGentMap, MSGBOX_DEFAULT
+	giveitem ITEM_SITRUS_BERRY
 	closemessage
 
 	applymovement LOCALID_GUIDE_GENT, CherryGroveCity_Movement_Gent_Leave
@@ -125,7 +94,6 @@ CherryGroveCity_EventScript_GentTour::
 	
 	clearflag FLAG_HIDE_CHERRYGROVE_GUIDE_GENT_HOUSE
 	setflag FLAG_HIDE_GUIDE_GENT_CHERRYGROVE
-	setvar VAR_CHERRYGROVE_CITY_STATE, 1
 	fadedefaultbgm
 	release
 	end
@@ -309,15 +277,14 @@ CherrygroveCity_Text_GuideGentRoute30:
 CherrygroveCity_Text_GuideGentSea:
 	.string "This is the sea, as you can see.\p"
 	.string "Some POKéMON are found only in\n"
-	.string "in water.$"
+	.string "water.$"
 
 CherrygroveCity_Text_GuideGentMap:
 	.string "Here…\p"
 	.string "It's my house! Thanks for\n"
 	.string "your company.\p"
-	.string "Oh, and if you're ever lost, check\n"
-	.string "the MAP on your POKéGEAR!\p"
-	.string "I wish you luck on your journey!$"
+	.string "Here, take this for your\n"
+	.string "POKéMON on the road ahead!$"
 
 CherrygroveCity_Text_GuideGentDecline:
 	.string "Oh… It's something I enjoy\n"
@@ -404,8 +371,17 @@ CherryGroveCity_Movement_Trigger_Top:
 	face_up
 	step_end
 
-CherryGroveCity_Movement_Trigger_Bottom:
-	walk_up
+CherryGroveCity_Movement_Align_Left:
+	walk_down
+	walk_down
+	walk_right
+	face_up
+	step_end
+
+CherryGroveCity_Movement_Align_Right:
+	walk_down
+	walk_down
+	walk_left
 	face_up
 	step_end
 

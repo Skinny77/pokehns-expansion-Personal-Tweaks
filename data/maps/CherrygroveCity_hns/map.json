@@ -36,7 +36,7 @@
       "movement_range_y": 0,
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
-      "script": "CherryGroveCity_EventScript_TriggerGent_Top",
+      "script": "CherryGroveCity_EventScript_GuideGent",
       "flag": "FLAG_HIDE_GUIDE_GENT_CHERRYGROVE"
     },
     {
@@ -248,33 +248,6 @@
     }
   ],
   "coord_events": [
-    {
-      "type": "trigger",
-      "x": 57,
-      "y": 9,
-      "elevation": 0,
-      "var": "VAR_CHERRYGROVE_CITY_STATE",
-      "var_value": "0",
-      "script": "CherryGroveCity_EventScript_TriggerGent_Top"
-    },
-    {
-      "type": "trigger",
-      "x": 57,
-      "y": 10,
-      "elevation": 0,
-      "var": "VAR_CHERRYGROVE_CITY_STATE",
-      "var_value": "0",
-      "script": "CherryGroveCity_EventScript_TriggerGent_Mid"
-    },
-    {
-      "type": "trigger",
-      "x": 57,
-      "y": 11,
-      "elevation": 0,
-      "var": "VAR_CHERRYGROVE_CITY_STATE",
-      "var_value": "0",
-      "script": "CherryGroveCity_EventScript_TriggerGent_Bottom"
-    },
     {
       "type": "trigger",
       "x": 56,
