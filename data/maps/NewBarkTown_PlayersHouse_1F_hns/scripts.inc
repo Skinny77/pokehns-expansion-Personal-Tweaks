@@ -40,6 +40,10 @@ NewBarkTown_PlayersHouse_1F_EventScript_MomsFriend::
 NewBarkTown_PlayersHouse_1F_MomEventScript_GoodLuck::
 	playbgm MUS_HG_FOLLOW_ME_1, FALSE
 	msgbox NewBarkTown_PlayersHouse_1F_Text_MomLeaving, MSGBOX_DEFAULT
+	playfanfare MUS_RG_OBTAIN_KEY_ITEM
+	message NewBarkTown_PlayersHouse_1F_Text_ObtainedMapCard
+	waitfanfare
+	closemessage
 	setflag FLAG_MOM_VISITED
 	clearflag FLAG_HIDE_ROUTE_30_NPCS
 	setvar VAR_NEWBARK_TOWN_STATE, 5
@@ -247,6 +251,7 @@ NewBarkTown_PlayersHouse_1F_EventScript_GivePokeGear::
 	setflag FLAG_RECEIVED_POKENAV
 	setflag FLAG_ADDED_MATCH_CALL_TO_POKENAV
 	setflag FLAG_REGISTER_RIVAL_POKENAV
+	setflag FLAG_ENABLE_RADIO
 	msgbox NewBarkTown_PlayersHouse_1F_Text_ExplainPokeGear, MSGBOX_DEFAULT
 	closemessage
 	delay 30
@@ -319,7 +324,8 @@ NewBarkTown_PlayersHouse_1F_Text_ExplainPokeGear:
 	.string "in memory.\p"
 	.string "Just choose a name you want to call.\n"
 	.string "I've already registered my number.\p"
-	.string "Gee, isn't that convenient?$"
+	.string "I also paid a little extra to have\n"
+	.string "a RADIO CARD installed for you!$"
 
 NewBarkTown_PlayersHouse_1F_Text_WearTheseRunningShoes:
 	.string "Oh, and don't forget your\n"
@@ -355,4 +361,11 @@ NewBarkTown_PlayersHouse_1F_Text_MomLeaving:
 	.string "POKéMON are your friends.\n"
 	.string "You need to work as a team.\p"
 	.string "Now, go on!\n"
-	.string "I'm behind you all the way!$"
+	.string "I'm behind you all the way!\p"
+	.string "Oh--and take this MAP CARD for\n"
+	.string "your POKéGEAR so you don't get\l"
+	.string "lost!$"
+
+NewBarkTown_PlayersHouse_1F_Text_ObtainedMapCard:
+	.string "{PLAYER}'s POKéGEAR was upgraded\n"
+	.string "with the MAP CARD!$"
