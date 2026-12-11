@@ -164,6 +164,7 @@ enum
     POKENAV_MENUITEM_RIBBONS,
 #if IS_HNS
     POKENAV_MENUITEM_RADIO,
+    POKENAV_MENUITEM_DEXNAV,
 #endif
     POKENAV_MENUITEM_SWITCH_OFF,
     POKENAV_MENUITEM_CONDITION_PARTY,
@@ -291,6 +292,9 @@ enum RegionMapFuncIds
     POKENAV_MENU_FUNC_NO_RIBBON_WINNERS,
     POKENAV_MENU_FUNC_RESHOW_DESCRIPTION,
     POKENAV_MENU_FUNC_OPEN_FEATURE,
+#if IS_HNS
+    POKENAV_MENU_FUNC_NO_ENCOUNTERS,
+#endif
 };
 
 enum
@@ -312,6 +316,9 @@ enum
 };
 
 #define POKENAV_MENU_FUNC_EXIT  -1
+#if IS_HNS
+#define POKENAV_MENU_FUNC_EXIT_TO_DEXNAV  -2
+#endif
 
 enum
 {
@@ -443,6 +450,10 @@ int GetPokenavMenuType(void);
 int GetPokenavCursorPos(void);
 int GetCurrentMenuItemId(void);
 u16 GetHelpBarTextId(void);
+#if IS_HNS
+int GetPokenavMainMenuCount(void);
+u8 GetPokenavMainMenuItemAt(int index);
+#endif
 
 // pokenav_menu_handler_gfx.c
 bool32 OpenPokenavMenuInitial(void);
