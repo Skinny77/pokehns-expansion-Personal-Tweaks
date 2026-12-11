@@ -106,7 +106,7 @@ static void InitPlayerTrainerId(void)
 // L=A isnt set here for some reason.
 static void SetDefaultOptions(void)
 {
-    gSaveBlock2Ptr->optionsTextSpeed = OPTIONS_TEXT_SPEED_FAST;
+    gSaveBlock2Ptr->optionsTextSpeed = OPTIONS_TEXT_SPEED_FASTER;
     gSaveBlock2Ptr->optionsWindowFrameType = 0;
     gSaveBlock2Ptr->optionsSound = OPTIONS_SOUND_MONO;
     gSaveBlock2Ptr->optionsBattleStyle = OPTIONS_BATTLE_STYLE_SET;
@@ -118,23 +118,23 @@ void SetDefaultChallengeSettings(void)
 {
     gSaveblock3.challengeSettings.followerEnable = 0;
     gSaveblock3.challengeSettings.followerLargeEnable = 0;
-    gSaveblock3.challengeSettings.autoRun = 1;
-    gSaveblock3.challengeSettings.autorunSurf = 1;
+    gSaveblock3.challengeSettings.autoRun = 0;
+    gSaveblock3.challengeSettings.autorunSurf = 0;
     gSaveblock3.challengeSettings.autorunDive = 1;
     gSaveblock3.challengeSettings.fishing = 0;
-    gSaveblock3.challengeSettings.evenFasterJoy = 1;
-    gSaveblock3.challengeSettings.fastIntro = 1;
+    gSaveblock3.challengeSettings.evenFasterJoy = 0;
+    gSaveblock3.challengeSettings.fastIntro = 0;
     gSaveblock3.challengeSettings.fastBattle = 0;
     gSaveblock3.challengeSettings.optionStyle = 0;
     gSaveblock3.challengeSettings.genOneRecharge = 0;
     gSaveblock3.challengeSettings.unitSystem = 0;
-    gSaveblock3.challengeSettings.disableMatchCall = 0;
+    gSaveblock3.challengeSettings.disableMatchCall = 1;
     gSaveblock3.challengeSettings.bikeMusic = 0;
     gSaveblock3.challengeSettings.surfMusic = 0;
     gSaveblock3.challengeSettings.lrToRun = 0;
     gSaveblock3.challengeSettings.ballPrompt = 0;
     gSaveblock3.challengeSettings.newBackgrounds = 1;
-    gSaveblock3.challengeSettings.newBattleUI = 0;
+    gSaveblock3.challengeSettings.newBattleUI = 1;
     gSaveblock3.challengeSettings.musicOnOff = 0;
     gSaveblock3.challengeSettings.runType = 0;
 
@@ -157,7 +157,7 @@ void SetDefaultChallengeSettings(void)
     // Nuzlocke clause defaults (shown when Nuzlocke is NORMAL/HARD)
     gSaveblock3.challengeSettings.tx_Nuzlocke_SpeciesClause  = 1;
     gSaveblock3.challengeSettings.tx_Nuzlocke_ShinyClause    = 0;
-    gSaveblock3.challengeSettings.tx_Nuzlocke_Nicknaming     = 1;
+    gSaveblock3.challengeSettings.tx_Nuzlocke_Nicknaming     = 0;
 }
 
 static void ClearPokedexFlags(void)
