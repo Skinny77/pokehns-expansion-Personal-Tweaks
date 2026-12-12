@@ -27,6 +27,7 @@
 #include "menu_helpers.h"
 #include "metatile_behavior.h"
 #include "move.h"
+#include "nuzlocke.h"
 #include "overworld.h"
 #include "palette.h"
 #include "party_menu.h"
@@ -73,6 +74,7 @@ enum WindowIds
 {
     WINDOW_INFO,
     WINDOW_REGISTERED,
+    WINDOW_NUZLOCKE_MSG,
     WINDOW_COUNT,
 };
 
@@ -137,6 +139,7 @@ EWRAM_DATA static struct DexNavSearch *sDexNavSearchDataPtr = NULL;
 EWRAM_DATA static struct DexNavGUI *sDexNavUiDataPtr = NULL;
 EWRAM_DATA static u8 *sBg1TilemapBuffer = NULL;
 EWRAM_DATA u16 gDexNavSpecies = SPECIES_NONE;
+EWRAM_DATA static u8 sHiddenSpritesForPopup[MAX_SPRITES] = {0};
 
 //// Function Declarations
 //GUI
@@ -186,6 +189,7 @@ static const u8 sText_DexNav_CaptureToSee[] = _("Capture first!");
 static const u8 sText_DexNav_PressRToRegister[] = _("R TO REGISTER!");
 static const u8 sText_DexNav_SearchForRegisteredSpecies[] = _("Search {STR_VAR_1}");
 static const u8 sText_DexNav_NotFoundHere[] = _("This Pokémon cannot be found here!");
+static const u8 sText_DexNav_NuzlockeDisabled[] = _("Search is disabled in NUZLOCKE\nmode.");
 static const u8 sText_ThreeQmarks[] = _("???");
 static const u8 sText_SearchLevel[] = _("SEARCH {LV}. {STR_VAR_1}");
 static const u8 sText_MonLevel[] = _("{LV}. {STR_VAR_1}");
@@ -221,6 +225,16 @@ static const struct WindowTemplate sDexNavGuiWindowTemplates[] =
         .height = 2,
         .paletteNum = 15,
         .baseBlock = 200,
+    },
+    [WINDOW_NUZLOCKE_MSG] =
+    {
+        .bg = 0,
+        .tilemapLeft = 2,
+        .tilemapTop = 15,
+        .width = 26,
+        .height = 4,
+        .paletteNum = 15,
+        .baseBlock = 0x120,
     },
     DUMMY_WIN_TEMPLATE
 };
@@ -951,6 +965,9 @@ static void RevealHiddenSearch(void)
 bool32 TryStartDexNavSearch(void)
 {
     u16 val = VarGet(DN_VAR_SPECIES);
+
+    if (IsNuzlockeActive())
+        return FALSE;
 
     if (FlagGet(DN_FLAG_SEARCHING) && sDexNavSearchDataPtr->hiddenSearch)
     {
@@ -1827,6 +1844,8 @@ static void DexNav_InitWindows(void)
 {
     InitWindows(sDexNavGuiWindowTemplates);
     DeactivateAllTextPrinters();
+    LoadUserWindowBorderGfx_(0, 0x110, BG_PLTT_ID(14));
+    Menu_LoadStdPalAt(BG_PLTT_ID(15));
     ScheduleBgCopyTilemapToVram(0);
 }
 
@@ -2338,6 +2357,61 @@ void OpenDexNavGui(MainCallback callback)
     DexNavGuiInit(callback);
 }
 
+static void Task_DexNavWaitNuzlockeMessage(u8 taskId)
+{
+    u32 i;
+
+    if (JOY_NEW(A_BUTTON | B_BUTTON))
+    {
+        PlaySE(SE_SELECT);
+        ClearStdWindowAndFrameToTransparent(WINDOW_NUZLOCKE_MSG, TRUE);
+        PrintCurrentSpeciesInfo();
+        ScheduleBgCopyTilemapToVram(0);
+        for (i = 0; i < MAX_SPRITES; i++)
+        {
+            if (sHiddenSpritesForPopup[i])
+            {
+                gSprites[i].invisible = FALSE;
+                sHiddenSpritesForPopup[i] = FALSE;
+            }
+        }
+        gTasks[taskId].func = Task_DexNavMain;
+    }
+}
+
+static void ShowDexNavNuzlockePopup(u8 taskId)
+{
+    u32 i;
+
+    PlaySE(SE_FAILURE);
+    for (i = 0; i < MAX_SPRITES; i++)
+    {
+        if (gSprites[i].inUse && !gSprites[i].invisible && gSprites[i].y > 96)
+        {
+            gSprites[i].invisible = TRUE;
+            sHiddenSpritesForPopup[i] = TRUE;
+        }
+        else
+        {
+            sHiddenSpritesForPopup[i] = FALSE;
+        }
+    }
+
+    FillWindowPixelBuffer(WINDOW_NUZLOCKE_MSG, PIXEL_FILL(1));
+    AddTextPrinterParameterized2(WINDOW_NUZLOCKE_MSG,
+                                 FONT_NORMAL,
+                                 sText_DexNav_NuzlockeDisabled,
+                                 TEXT_SKIP_DRAW,
+                                 NULL,
+                                 TEXT_COLOR_DARK_GRAY,
+                                 TEXT_COLOR_WHITE,
+                                 TEXT_COLOR_LIGHT_GRAY);
+    DrawTextBorderOuter(WINDOW_NUZLOCKE_MSG, 0x110, 14);
+    PutWindowTilemap(WINDOW_NUZLOCKE_MSG);
+    CopyWindowToVram(WINDOW_NUZLOCKE_MSG, COPYWIN_FULL);
+    gTasks[taskId].func = Task_DexNavWaitNuzlockeMessage;
+}
+
 static void Task_DexNavWaitFadeIn(u8 taskId)
 {
     if (!gPaletteFade.active)
@@ -2452,6 +2526,12 @@ static void Task_DexNavMain(u8 taskId)
     }
     else if (JOY_NEW(R_BUTTON))
     {
+        if (IsNuzlockeActive())
+        {
+            ShowDexNavNuzlockePopup(taskId);
+            return;
+        }
+
         // check selection is valid. Play sound if invalid
         species = DexNavGetSpecies();
 
@@ -2471,6 +2551,12 @@ static void Task_DexNavMain(u8 taskId)
     }
     else if (JOY_NEW(A_BUTTON))
     {
+        if (IsNuzlockeActive())
+        {
+            ShowDexNavNuzlockePopup(taskId);
+            return;
+        }
+
         species = DexNavGetSpecies();
         if (species == SPECIES_NONE)
         {
@@ -2498,7 +2584,8 @@ bool32 TryFindHiddenPokemon(void)
     if (DEXNAV_ENABLED == 0
             || !FlagGet(DN_FLAG_DETECTOR_MODE)
             || FlagGet(DN_FLAG_SEARCHING)
-            || GetFlashLevel() > 0)
+            || GetFlashLevel() > 0
+            || IsNuzlockeActive())
     {
         if (stepPtr != NULL)
             (*stepPtr) = 0;
