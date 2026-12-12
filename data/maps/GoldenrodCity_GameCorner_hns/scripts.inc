@@ -1,29 +1,336 @@
-GoldenrodCity_GameCorner_hns_MapScripts::
-	.byte 0
-
 GoldenrodCity_GameCorner_PrizeRoom_EventScript_PrizeClerkMons::
 	lock
 	faceplayer
 	checkitem ITEM_COIN_CASE
 	goto_if_eq VAR_RESULT, FALSE, MauvilleCity_GameCorner_EventScript_NeedCoinCase
 	msgbox MauvilleCity_GameCorner_Text_ExchangeCoinsForPrizes, MSGBOX_DEFAULT
-	goto GoldenrodCity_GameCorner_PrizeRoom_EventScript_ChoosePrizeMon
-	end
-
-GoldenrodCity_GameCorner_PrizeRoom_EventScript_ChoosePrizeMon::
 	@callnative DisableStaticRandomizer
 	showcoinsbox 1, 1
+	goto GoldenrodCity_GameCorner_PrizeRoom_EventScript_ChoosePrizeCategory
+	end
+
+GoldenrodCity_GameCorner_PrizeRoom_EventScript_ChoosePrizeCategory::
 	message MauvilleCity_GameCorner_Text_WhichPrize
 	waitmessage
-	multichoice 20, 0, MULTI_PRIZE_MONS, FALSE
+	dynmultichoice 18, 0, FALSE, 6, 0, DYN_MULTICHOICE_CB_NONE, GoldenrodCity_GameCorner_Text_CatKanto, GoldenrodCity_GameCorner_Text_CatJohto, GoldenrodCity_GameCorner_Text_CatHoenn, GoldenrodCity_GameCorner_Text_CatSinnoh, GoldenrodCity_GameCorner_Text_CatStarters, GoldenrodCity_GameCorner_PrizeRoom_Text_Cancel
+	switch VAR_RESULT
+	case 0, GoldenrodCity_GameCorner_PrizeRoom_EventScript_MenuKanto
+	case 1, GoldenrodCity_GameCorner_PrizeRoom_EventScript_MenuJohto
+	case 2, GoldenrodCity_GameCorner_PrizeRoom_EventScript_MenuHoenn
+	case 3, GoldenrodCity_GameCorner_PrizeRoom_EventScript_MenuSinnoh
+	case 4, GoldenrodCity_GameCorner_PrizeRoom_EventScript_MenuStarters
+	goto GoldenrodCity_GameCorner_PrizeRoom_EventScript_EndPrizeExchange
+	end
+
+@ ========================================
+@ KANTO MENU
+@ ========================================
+GoldenrodCity_GameCorner_PrizeRoom_EventScript_MenuKanto::
+	message MauvilleCity_GameCorner_Text_WhichPrize
+	waitmessage
+	dynmultichoice 12, 0, FALSE, 6, 0, DYN_MULTICHOICE_CB_NONE, GoldenrodCity_GameCorner_Text_PrizeAbra, GoldenrodCity_GameCorner_Text_PrizeCubone, GoldenrodCity_GameCorner_Text_PrizeStaryu, GoldenrodCity_GameCorner_Text_PrizeEevee, GoldenrodCity_GameCorner_Text_PrizeScyther, GoldenrodCity_GameCorner_Text_PrizeDratini, GoldenrodCity_GameCorner_Text_PrizePorygon, GoldenrodCity_GameCorner_Text_CatBack
 	switch VAR_RESULT
 	case 0, GoldenrodCity_GameCorner_PrizeRoom_EventScript_Abra
-	case 1, GoldenrodCity_GameCorner_PrizeRoom_EventScript_Clefairy
-	case 2, GoldenrodCity_GameCorner_PrizeRoom_EventScript_Munchlax
-	case 3, GoldenrodCity_GameCorner_PrizeRoom_EventScript_Dratini
-	case 4, GoldenrodCity_GameCorner_PrizeRoom_EventScript_Porygon
-	case 5, GoldenrodCity_GameCorner_PrizeRoom_EventScript_EndPrizeExchange
-	case 127, GoldenrodCity_GameCorner_PrizeRoom_EventScript_EndPrizeExchange
+	case 1, GoldenrodCity_GameCorner_PrizeRoom_EventScript_Cubone
+	case 2, GoldenrodCity_GameCorner_PrizeRoom_EventScript_Staryu
+	case 3, GoldenrodCity_GameCorner_PrizeRoom_EventScript_Eevee
+	case 4, GoldenrodCity_GameCorner_PrizeRoom_EventScript_Scyther
+	case 5, GoldenrodCity_GameCorner_PrizeRoom_EventScript_Dratini
+	case 6, GoldenrodCity_GameCorner_PrizeRoom_EventScript_Porygon
+	goto GoldenrodCity_GameCorner_PrizeRoom_EventScript_ChoosePrizeCategory
+	end
+
+GoldenrodCity_GameCorner_PrizeRoom_EventScript_Abra::
+	setvar VAR_TEMP_1, SPECIES_ABRA
+	setvar VAR_TEMP_2, 1500
+	goto GoldenrodCity_GameCorner_PrizeRoom_EventScript_ConfirmPrizeMon
+
+GoldenrodCity_GameCorner_PrizeRoom_EventScript_Cubone::
+	setvar VAR_TEMP_1, SPECIES_CUBONE
+	setvar VAR_TEMP_2, 1500
+	goto GoldenrodCity_GameCorner_PrizeRoom_EventScript_ConfirmPrizeMon
+
+GoldenrodCity_GameCorner_PrizeRoom_EventScript_Staryu::
+	setvar VAR_TEMP_1, SPECIES_STARYU
+	setvar VAR_TEMP_2, 3500
+	goto GoldenrodCity_GameCorner_PrizeRoom_EventScript_ConfirmPrizeMon
+
+GoldenrodCity_GameCorner_PrizeRoom_EventScript_Eevee::
+	setvar VAR_TEMP_1, SPECIES_EEVEE
+	setvar VAR_TEMP_2, 4000
+	goto GoldenrodCity_GameCorner_PrizeRoom_EventScript_ConfirmPrizeMon
+
+GoldenrodCity_GameCorner_PrizeRoom_EventScript_Scyther::
+	setvar VAR_TEMP_1, SPECIES_SCYTHER
+	setvar VAR_TEMP_2, 4500
+	goto GoldenrodCity_GameCorner_PrizeRoom_EventScript_ConfirmPrizeMon
+
+GoldenrodCity_GameCorner_PrizeRoom_EventScript_Dratini::
+	setvar VAR_TEMP_1, SPECIES_DRATINI
+	setvar VAR_TEMP_2, 6000
+	goto GoldenrodCity_GameCorner_PrizeRoom_EventScript_ConfirmPrizeMon
+
+GoldenrodCity_GameCorner_PrizeRoom_EventScript_Porygon::
+	setvar VAR_TEMP_1, SPECIES_PORYGON
+	setvar VAR_TEMP_2, 9999
+	goto GoldenrodCity_GameCorner_PrizeRoom_EventScript_ConfirmPrizeMon
+
+@ ========================================
+@ JOHTO MENU
+@ ========================================
+GoldenrodCity_GameCorner_PrizeRoom_EventScript_MenuJohto::
+	message MauvilleCity_GameCorner_Text_WhichPrize
+	waitmessage
+	dynmultichoice 12, 0, FALSE, 6, 0, DYN_MULTICHOICE_CB_NONE, GoldenrodCity_GameCorner_Text_PrizeChinchou, GoldenrodCity_GameCorner_Text_PrizeYanma, GoldenrodCity_GameCorner_Text_PrizeMurkrow, GoldenrodCity_GameCorner_Text_PrizeMisdreavus, GoldenrodCity_GameCorner_Text_PrizeGligar, GoldenrodCity_GameCorner_Text_PrizeTeddiursa, GoldenrodCity_GameCorner_Text_PrizeLarvitar, GoldenrodCity_GameCorner_Text_CatBack
+	switch VAR_RESULT
+	case 0, GoldenrodCity_GameCorner_PrizeRoom_EventScript_Chinchou
+	case 1, GoldenrodCity_GameCorner_PrizeRoom_EventScript_Yanma
+	case 2, GoldenrodCity_GameCorner_PrizeRoom_EventScript_Murkrow
+	case 3, GoldenrodCity_GameCorner_PrizeRoom_EventScript_Misdreavus
+	case 4, GoldenrodCity_GameCorner_PrizeRoom_EventScript_Gligar
+	case 5, GoldenrodCity_GameCorner_PrizeRoom_EventScript_Teddiursa
+	case 6, GoldenrodCity_GameCorner_PrizeRoom_EventScript_Larvitar
+	goto GoldenrodCity_GameCorner_PrizeRoom_EventScript_ChoosePrizeCategory
+	end
+
+GoldenrodCity_GameCorner_PrizeRoom_EventScript_Chinchou::
+	setvar VAR_TEMP_1, SPECIES_CHINCHOU
+	setvar VAR_TEMP_2, 1200
+	goto GoldenrodCity_GameCorner_PrizeRoom_EventScript_ConfirmPrizeMon
+
+GoldenrodCity_GameCorner_PrizeRoom_EventScript_Yanma::
+	setvar VAR_TEMP_1, SPECIES_YANMA
+	setvar VAR_TEMP_2, 2500
+	goto GoldenrodCity_GameCorner_PrizeRoom_EventScript_ConfirmPrizeMon
+
+GoldenrodCity_GameCorner_PrizeRoom_EventScript_Murkrow::
+	setvar VAR_TEMP_1, SPECIES_MURKROW
+	setvar VAR_TEMP_2, 3000
+	goto GoldenrodCity_GameCorner_PrizeRoom_EventScript_ConfirmPrizeMon
+
+GoldenrodCity_GameCorner_PrizeRoom_EventScript_Misdreavus::
+	setvar VAR_TEMP_1, SPECIES_MISDREAVUS
+	setvar VAR_TEMP_2, 3500
+	goto GoldenrodCity_GameCorner_PrizeRoom_EventScript_ConfirmPrizeMon
+
+GoldenrodCity_GameCorner_PrizeRoom_EventScript_Gligar::
+	setvar VAR_TEMP_1, SPECIES_GLIGAR
+	setvar VAR_TEMP_2, 4500
+	goto GoldenrodCity_GameCorner_PrizeRoom_EventScript_ConfirmPrizeMon
+
+GoldenrodCity_GameCorner_PrizeRoom_EventScript_Teddiursa::
+	setvar VAR_TEMP_1, SPECIES_TEDDIURSA
+	setvar VAR_TEMP_2, 5500
+	goto GoldenrodCity_GameCorner_PrizeRoom_EventScript_ConfirmPrizeMon
+
+GoldenrodCity_GameCorner_PrizeRoom_EventScript_Larvitar::
+	setvar VAR_TEMP_1, SPECIES_LARVITAR
+	setvar VAR_TEMP_2, 6500
+	goto GoldenrodCity_GameCorner_PrizeRoom_EventScript_ConfirmPrizeMon
+
+@ ========================================
+@ HOENN MENU
+@ ========================================
+GoldenrodCity_GameCorner_PrizeRoom_EventScript_MenuHoenn::
+	message MauvilleCity_GameCorner_Text_WhichPrize
+	waitmessage
+	dynmultichoice 12, 0, FALSE, 6, 0, DYN_MULTICHOICE_CB_NONE, GoldenrodCity_GameCorner_Text_PrizeSableye, GoldenrodCity_GameCorner_Text_PrizeRalts, GoldenrodCity_GameCorner_Text_PrizeSwablu, GoldenrodCity_GameCorner_Text_PrizeAbsol, GoldenrodCity_GameCorner_Text_PrizeFeebas, GoldenrodCity_GameCorner_Text_PrizeTrapinch, GoldenrodCity_GameCorner_Text_PrizeBagon, GoldenrodCity_GameCorner_Text_CatBack
+	switch VAR_RESULT
+	case 0, GoldenrodCity_GameCorner_PrizeRoom_EventScript_Sableye
+	case 1, GoldenrodCity_GameCorner_PrizeRoom_EventScript_Ralts
+	case 2, GoldenrodCity_GameCorner_PrizeRoom_EventScript_Swablu
+	case 3, GoldenrodCity_GameCorner_PrizeRoom_EventScript_Absol
+	case 4, GoldenrodCity_GameCorner_PrizeRoom_EventScript_Feebas
+	case 5, GoldenrodCity_GameCorner_PrizeRoom_EventScript_Trapinch
+	case 6, GoldenrodCity_GameCorner_PrizeRoom_EventScript_Bagon
+	goto GoldenrodCity_GameCorner_PrizeRoom_EventScript_ChoosePrizeCategory
+	end
+
+GoldenrodCity_GameCorner_PrizeRoom_EventScript_Sableye::
+	setvar VAR_TEMP_1, SPECIES_SABLEYE
+	setvar VAR_TEMP_2, 1500
+	goto GoldenrodCity_GameCorner_PrizeRoom_EventScript_ConfirmPrizeMon
+
+GoldenrodCity_GameCorner_PrizeRoom_EventScript_Ralts::
+	setvar VAR_TEMP_1, SPECIES_RALTS
+	setvar VAR_TEMP_2, 1800
+	goto GoldenrodCity_GameCorner_PrizeRoom_EventScript_ConfirmPrizeMon
+
+GoldenrodCity_GameCorner_PrizeRoom_EventScript_Swablu::
+	setvar VAR_TEMP_1, SPECIES_SWABLU
+	setvar VAR_TEMP_2, 2200
+	goto GoldenrodCity_GameCorner_PrizeRoom_EventScript_ConfirmPrizeMon
+
+GoldenrodCity_GameCorner_PrizeRoom_EventScript_Absol::
+	setvar VAR_TEMP_1, SPECIES_ABSOL
+	setvar VAR_TEMP_2, 3500
+	goto GoldenrodCity_GameCorner_PrizeRoom_EventScript_ConfirmPrizeMon
+
+GoldenrodCity_GameCorner_PrizeRoom_EventScript_Feebas::
+	setvar VAR_TEMP_1, SPECIES_FEEBAS
+	setvar VAR_TEMP_2, 5000
+	goto GoldenrodCity_GameCorner_PrizeRoom_EventScript_ConfirmPrizeMon
+
+GoldenrodCity_GameCorner_PrizeRoom_EventScript_Trapinch::
+	setvar VAR_TEMP_1, SPECIES_TRAPINCH
+	setvar VAR_TEMP_2, 6500
+	goto GoldenrodCity_GameCorner_PrizeRoom_EventScript_ConfirmPrizeMon
+
+GoldenrodCity_GameCorner_PrizeRoom_EventScript_Bagon::
+	setvar VAR_TEMP_1, SPECIES_BAGON
+	setvar VAR_TEMP_2, 7000
+	goto GoldenrodCity_GameCorner_PrizeRoom_EventScript_ConfirmPrizeMon
+
+@ ========================================
+@ SINNOH MENU
+@ ========================================
+GoldenrodCity_GameCorner_PrizeRoom_EventScript_MenuSinnoh::
+	message MauvilleCity_GameCorner_Text_WhichPrize
+	waitmessage
+	dynmultichoice 12, 0, FALSE, 6, 0, DYN_MULTICHOICE_CB_NONE, GoldenrodCity_GameCorner_Text_PrizeFinneon, GoldenrodCity_GameCorner_Text_PrizeMimeJr, GoldenrodCity_GameCorner_Text_PrizeSkorupi, GoldenrodCity_GameCorner_Text_PrizeMunchlax, GoldenrodCity_GameCorner_Text_PrizeRiolu, GoldenrodCity_GameCorner_Text_PrizeRotom, GoldenrodCity_GameCorner_Text_PrizeGible, GoldenrodCity_GameCorner_Text_CatBack
+	switch VAR_RESULT
+	case 0, GoldenrodCity_GameCorner_PrizeRoom_EventScript_Finneon
+	case 1, GoldenrodCity_GameCorner_PrizeRoom_EventScript_MimeJr
+	case 2, GoldenrodCity_GameCorner_PrizeRoom_EventScript_Skorupi
+	case 3, GoldenrodCity_GameCorner_PrizeRoom_EventScript_Munchlax
+	case 4, GoldenrodCity_GameCorner_PrizeRoom_EventScript_Riolu
+	case 5, GoldenrodCity_GameCorner_PrizeRoom_EventScript_Rotom
+	case 6, GoldenrodCity_GameCorner_PrizeRoom_EventScript_Gible
+	goto GoldenrodCity_GameCorner_PrizeRoom_EventScript_ChoosePrizeCategory
+	end
+
+GoldenrodCity_GameCorner_PrizeRoom_EventScript_Finneon::
+	setvar VAR_TEMP_1, SPECIES_FINNEON
+	setvar VAR_TEMP_2, 1200
+	goto GoldenrodCity_GameCorner_PrizeRoom_EventScript_ConfirmPrizeMon
+
+GoldenrodCity_GameCorner_PrizeRoom_EventScript_MimeJr::
+	setvar VAR_TEMP_1, SPECIES_MIME_JR
+	setvar VAR_TEMP_2, 1500
+	goto GoldenrodCity_GameCorner_PrizeRoom_EventScript_ConfirmPrizeMon
+
+GoldenrodCity_GameCorner_PrizeRoom_EventScript_Skorupi::
+	setvar VAR_TEMP_1, SPECIES_SKORUPI
+	setvar VAR_TEMP_2, 3000
+	goto GoldenrodCity_GameCorner_PrizeRoom_EventScript_ConfirmPrizeMon
+
+GoldenrodCity_GameCorner_PrizeRoom_EventScript_Munchlax::
+	setvar VAR_TEMP_1, SPECIES_MUNCHLAX
+	setvar VAR_TEMP_2, 4000
+	goto GoldenrodCity_GameCorner_PrizeRoom_EventScript_ConfirmPrizeMon
+
+GoldenrodCity_GameCorner_PrizeRoom_EventScript_Riolu::
+	setvar VAR_TEMP_1, SPECIES_RIOLU
+	setvar VAR_TEMP_2, 4000
+	goto GoldenrodCity_GameCorner_PrizeRoom_EventScript_ConfirmPrizeMon
+
+GoldenrodCity_GameCorner_PrizeRoom_EventScript_Rotom::
+	setvar VAR_TEMP_1, SPECIES_ROTOM
+	setvar VAR_TEMP_2, 5000
+	goto GoldenrodCity_GameCorner_PrizeRoom_EventScript_ConfirmPrizeMon
+
+GoldenrodCity_GameCorner_PrizeRoom_EventScript_Gible::
+	setvar VAR_TEMP_1, SPECIES_GIBLE
+	setvar VAR_TEMP_2, 7000
+	goto GoldenrodCity_GameCorner_PrizeRoom_EventScript_ConfirmPrizeMon
+
+@ ========================================
+@ STARTERS MENU (GENS 1-4)
+@ ========================================
+GoldenrodCity_GameCorner_PrizeRoom_EventScript_MenuStarters::
+	message MauvilleCity_GameCorner_Text_WhichPrize
+	waitmessage
+	dynmultichoice 12, 0, FALSE, 6, 0, DYN_MULTICHOICE_CB_NONE, GoldenrodCity_GameCorner_Text_PrizeBulbasaur, GoldenrodCity_GameCorner_Text_PrizeCharmander, GoldenrodCity_GameCorner_Text_PrizeSquirtle, GoldenrodCity_GameCorner_Text_PrizeChikorita, GoldenrodCity_GameCorner_Text_PrizeCyndaquil, GoldenrodCity_GameCorner_Text_PrizeTotodile, GoldenrodCity_GameCorner_Text_PrizeTreecko, GoldenrodCity_GameCorner_Text_PrizeTorchic, GoldenrodCity_GameCorner_Text_PrizeMudkip, GoldenrodCity_GameCorner_Text_PrizeTurtwig, GoldenrodCity_GameCorner_Text_PrizeChimchar, GoldenrodCity_GameCorner_Text_PrizePiplup, GoldenrodCity_GameCorner_Text_CatBack
+	switch VAR_RESULT
+	case 0, GoldenrodCity_GameCorner_PrizeRoom_EventScript_Bulbasaur
+	case 1, GoldenrodCity_GameCorner_PrizeRoom_EventScript_Charmander
+	case 2, GoldenrodCity_GameCorner_PrizeRoom_EventScript_Squirtle
+	case 3, GoldenrodCity_GameCorner_PrizeRoom_EventScript_Chikorita
+	case 4, GoldenrodCity_GameCorner_PrizeRoom_EventScript_Cyndaquil
+	case 5, GoldenrodCity_GameCorner_PrizeRoom_EventScript_Totodile
+	case 6, GoldenrodCity_GameCorner_PrizeRoom_EventScript_Treecko
+	case 7, GoldenrodCity_GameCorner_PrizeRoom_EventScript_Torchic
+	case 8, GoldenrodCity_GameCorner_PrizeRoom_EventScript_Mudkip
+	case 9, GoldenrodCity_GameCorner_PrizeRoom_EventScript_Turtwig
+	case 10, GoldenrodCity_GameCorner_PrizeRoom_EventScript_Chimchar
+	case 11, GoldenrodCity_GameCorner_PrizeRoom_EventScript_Piplup
+	goto GoldenrodCity_GameCorner_PrizeRoom_EventScript_ChoosePrizeCategory
+	end
+
+GoldenrodCity_GameCorner_PrizeRoom_EventScript_Bulbasaur::
+	setvar VAR_TEMP_1, SPECIES_BULBASAUR
+	setvar VAR_TEMP_2, 5000
+	goto GoldenrodCity_GameCorner_PrizeRoom_EventScript_ConfirmPrizeMon
+
+GoldenrodCity_GameCorner_PrizeRoom_EventScript_Charmander::
+	setvar VAR_TEMP_1, SPECIES_CHARMANDER
+	setvar VAR_TEMP_2, 5000
+	goto GoldenrodCity_GameCorner_PrizeRoom_EventScript_ConfirmPrizeMon
+
+GoldenrodCity_GameCorner_PrizeRoom_EventScript_Squirtle::
+	setvar VAR_TEMP_1, SPECIES_SQUIRTLE
+	setvar VAR_TEMP_2, 5000
+	goto GoldenrodCity_GameCorner_PrizeRoom_EventScript_ConfirmPrizeMon
+
+GoldenrodCity_GameCorner_PrizeRoom_EventScript_Chikorita::
+	setvar VAR_TEMP_1, SPECIES_CHIKORITA
+	setvar VAR_TEMP_2, 5000
+	goto GoldenrodCity_GameCorner_PrizeRoom_EventScript_ConfirmPrizeMon
+
+GoldenrodCity_GameCorner_PrizeRoom_EventScript_Cyndaquil::
+	setvar VAR_TEMP_1, SPECIES_CYNDAQUIL
+	setvar VAR_TEMP_2, 5000
+	goto GoldenrodCity_GameCorner_PrizeRoom_EventScript_ConfirmPrizeMon
+
+GoldenrodCity_GameCorner_PrizeRoom_EventScript_Totodile::
+	setvar VAR_TEMP_1, SPECIES_TOTODILE
+	setvar VAR_TEMP_2, 5000
+	goto GoldenrodCity_GameCorner_PrizeRoom_EventScript_ConfirmPrizeMon
+
+GoldenrodCity_GameCorner_PrizeRoom_EventScript_Treecko::
+	setvar VAR_TEMP_1, SPECIES_TREECKO
+	setvar VAR_TEMP_2, 5000
+	goto GoldenrodCity_GameCorner_PrizeRoom_EventScript_ConfirmPrizeMon
+
+GoldenrodCity_GameCorner_PrizeRoom_EventScript_Torchic::
+	setvar VAR_TEMP_1, SPECIES_TORCHIC
+	setvar VAR_TEMP_2, 5000
+	goto GoldenrodCity_GameCorner_PrizeRoom_EventScript_ConfirmPrizeMon
+
+GoldenrodCity_GameCorner_PrizeRoom_EventScript_Mudkip::
+	setvar VAR_TEMP_1, SPECIES_MUDKIP
+	setvar VAR_TEMP_2, 9999
+	goto GoldenrodCity_GameCorner_PrizeRoom_EventScript_ConfirmPrizeMon
+
+GoldenrodCity_GameCorner_PrizeRoom_EventScript_Turtwig::
+	setvar VAR_TEMP_1, SPECIES_TURTWIG
+	setvar VAR_TEMP_2, 5000
+	goto GoldenrodCity_GameCorner_PrizeRoom_EventScript_ConfirmPrizeMon
+
+GoldenrodCity_GameCorner_PrizeRoom_EventScript_Chimchar::
+	setvar VAR_TEMP_1, SPECIES_CHIMCHAR
+	setvar VAR_TEMP_2, 5000
+	goto GoldenrodCity_GameCorner_PrizeRoom_EventScript_ConfirmPrizeMon
+
+GoldenrodCity_GameCorner_PrizeRoom_EventScript_Piplup::
+	setvar VAR_TEMP_1, SPECIES_PIPLUP
+	setvar VAR_TEMP_2, 5000
+	goto GoldenrodCity_GameCorner_PrizeRoom_EventScript_ConfirmPrizeMon
+
+@ ========================================
+@ SHARED CONFIRMATION & DELIVERY ROUTINE
+@ ========================================
+GoldenrodCity_GameCorner_PrizeRoom_EventScript_ConfirmPrizeMon::
+	bufferspeciesname STR_VAR_1, VAR_TEMP_1
+	msgbox GoldenrodCity_GameCorner_PrizeRoom_Text_YouWantPrize, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, GoldenrodCity_GameCorner_PrizeRoom_EventScript_ChoosePrizeCategory
+	checkcoins VAR_RESULT
+	goto_if_lt VAR_RESULT, VAR_TEMP_2, GoldenrodCity_GameCorner_PrizeRoom_EventScript_NotEnoughCoins
+	givemon VAR_TEMP_1, 15
+	bufferspeciesname STR_VAR_1, VAR_TEMP_1
+	goto_if_eq VAR_RESULT, 0, GoldenrodCity_GameCorner_PrizeRoom_EventScript_ReceivedMonParty
+	goto_if_eq VAR_RESULT, 1, GoldenrodCity_GameCorner_PrizeRoom_EventScript_ReceivedMonPC
+	goto_if_eq VAR_RESULT, 2, GoldenrodCity_GameCorner_PrizeRoom_EventScript_PartyFull
 	end
 
 GoldenrodCity_GameCorner_PrizeRoom_EventScript_EndPrizeExchange::
@@ -33,96 +340,9 @@ GoldenrodCity_GameCorner_PrizeRoom_EventScript_EndPrizeExchange::
 	release
 	end
 
-GoldenrodCity_GameCorner_PrizeRoom_EventScript_Abra::
-	setvar VAR_TEMP_1, SPECIES_ABRA
-	setvar VAR_TEMP_2, 120
-	goto GoldenrodCity_GameCorner_PrizeRoom_EventScript_ConfirmPrizeMon
-	end
-
-GoldenrodCity_GameCorner_PrizeRoom_EventScript_Clefairy::
-	setvar VAR_TEMP_1, SPECIES_CLEFAIRY
-	setvar VAR_TEMP_2, 500
-	goto GoldenrodCity_GameCorner_PrizeRoom_EventScript_ConfirmPrizeMon
-	end
-
-GoldenrodCity_GameCorner_PrizeRoom_EventScript_Munchlax::
-	setvar VAR_TEMP_1, SPECIES_MUNCHLAX
-	setvar VAR_TEMP_2, 2800
-	goto GoldenrodCity_GameCorner_PrizeRoom_EventScript_ConfirmPrizeMon
-	end
-
-GoldenrodCity_GameCorner_PrizeRoom_EventScript_Dratini::
-	setvar VAR_TEMP_1, SPECIES_DRATINI
-	setvar VAR_TEMP_2, 5500
-	goto GoldenrodCity_GameCorner_PrizeRoom_EventScript_ConfirmPrizeMon
-	end
-
-GoldenrodCity_GameCorner_PrizeRoom_EventScript_Porygon::
-	setvar VAR_TEMP_1, SPECIES_PORYGON
-	setvar VAR_TEMP_2, 6500
-	goto GoldenrodCity_GameCorner_PrizeRoom_EventScript_ConfirmPrizeMon
-	end
-
-GoldenrodCity_GameCorner_PrizeRoom_EventScript_ConfirmPrizeMon::
-	bufferspeciesname STR_VAR_1, VAR_TEMP_1
-	msgbox GoldenrodCity_GameCorner_PrizeRoom_Text_YouWantPrize, MSGBOX_YESNO
-	goto_if_eq VAR_RESULT, NO, GoldenrodCity_GameCorner_PrizeRoom_EventScript_EndPrizeExchange
-	checkcoins VAR_RESULT
-	goto_if_lt VAR_RESULT, VAR_TEMP_2, GoldenrodCity_GameCorner_PrizeRoom_EventScript_NotEnoughCoins
-	switch VAR_TEMP_1
-	updatecoinsbox 1, 1
-	playse SE_SHOP
-	case SPECIES_ABRA,     GoldenrodCity_GameCorner_PrizeRoom_EventScript_GiveAbra
-	case SPECIES_CLEFAIRY, GoldenrodCity_GameCorner_PrizeRoom_EventScript_GiveClefairy
-	case SPECIES_DRATINI,  GoldenrodCity_GameCorner_PrizeRoom_EventScript_GiveDratini
-	case SPECIES_MUNCHLAX,  GoldenrodCity_GameCorner_PrizeRoom_EventScript_GiveMunchlax
-	case SPECIES_PORYGON,  GoldenrodCity_GameCorner_PrizeRoom_EventScript_GivePorygon
-	case SPECIES_PINSIR,   GoldenrodCity_GameCorner_PrizeRoom_EventScript_GivePinsir
-	end
-
-GoldenrodCity_GameCorner_PrizeRoom_EventScript_GiveAbra::
-	givemon VAR_TEMP_1, 15
-	goto GoldenrodCity_GameCorner_PrizeRoom_EventScript_CheckReceivedMon
-	end
-
-GoldenrodCity_GameCorner_PrizeRoom_EventScript_GiveClefairy::
-	givemon VAR_TEMP_1, 15
-	goto GoldenrodCity_GameCorner_PrizeRoom_EventScript_CheckReceivedMon
-	end
-
-GoldenrodCity_GameCorner_PrizeRoom_EventScript_GiveDratini::
-	givemon VAR_TEMP_1, 15
-	goto GoldenrodCity_GameCorner_PrizeRoom_EventScript_CheckReceivedMon
-	end
-
-GoldenrodCity_GameCorner_PrizeRoom_EventScript_GiveMunchlax::
-	givemon VAR_TEMP_1, 15
-	goto GoldenrodCity_GameCorner_PrizeRoom_EventScript_CheckReceivedMon
-	end
-
-GoldenrodCity_GameCorner_PrizeRoom_EventScript_GivePorygon::
-	givemon VAR_TEMP_1, 15
-	goto GoldenrodCity_GameCorner_PrizeRoom_EventScript_CheckReceivedMon
-	end
-
-GoldenrodCity_GameCorner_PrizeRoom_EventScript_GivePinsir::
-	givemon VAR_TEMP_1, 15
-	goto GoldenrodCity_GameCorner_PrizeRoom_EventScript_CheckReceivedMon
-	end
-
-GoldenrodCity_GameCorner_PrizeRoom_EventScript_CheckReceivedMon::
-	bufferspeciesname STR_VAR_1, VAR_TEMP_1
-	goto_if_eq VAR_RESULT, 0, GoldenrodCity_GameCorner_PrizeRoom_EventScript_ReceivedMonParty
-	goto_if_eq VAR_RESULT, 1, GoldenrodCity_GameCorner_PrizeRoom_EventScript_ReceivedMonPC
-	goto_if_eq VAR_RESULT, 2, GoldenrodCity_GameCorner_PrizeRoom_EventScript_PartyFull
-	end
-
 GoldenrodCity_GameCorner_PrizeRoom_EventScript_PartyFull::
 	msgbox Route119_WeatherInstitute_2F_Text_NoRoomForPokemon
-	hidecoinsbox 0, 0
-	@callnative EnableStaticRandomizer
-	closemessage
-	release
+	goto GoldenrodCity_GameCorner_PrizeRoom_EventScript_EndPrizeExchange
 	end
 
 GoldenrodCity_GameCorner_PrizeRoom_EventScript_NicknamePartyMon::
@@ -151,7 +371,7 @@ GoldenrodCity_GameCorner_PrizeRoom_EventScript_NeedCoinCase::
 
 GoldenrodCity_GameCorner_PrizeRoom_EventScript_NotEnoughCoins::
 	msgbox GoldenrodCity_GameCorner_Text_PrizeVendorNeedMoreCoins
-	goto GoldenrodCity_GameCorner_PrizeRoom_EventScript_EndPrizeExchange
+	goto GoldenrodCity_GameCorner_PrizeRoom_EventScript_ChoosePrizeCategory
 	end
 
 GoldenrodCity_GameCorner_PrizeRoom_EventScript_ReceivedMonParty::
@@ -179,37 +399,150 @@ GoldenrodCity_GameCorner_PrizeRoom_EventScript_ReceivedMonPC::
 	message GoldenrodCity_GameCorner_Text_PlayerObtainedTheMon
 	waitmessage
 	waitfanfare
-	goto GoldenrodCity_GameCorner_PrizeRoom_EventScript_TransferredToPC
-	end
-
-GoldenrodCity_GameCorner_PrizeRoom_EventScript_TransferredToPC::
 	call Common_EventScript_TransferredToPC
 	goto GoldenrodCity_GameCorner_PrizeRoom_EventScript_EndPrizeExchange
 	end
 
-GoldenrodCity_GameCorner_PrizeRoom_EventScript_PartyMon::
-	call Common_EventScript_GetGiftMonPartySlot
-	call Common_EventScript_NameReceivedPartyMon
-	end
-	
-GoldenrodCity_GameCorner_PrizeRoom_EventScript_PcMon::
-	msgbox gText_NicknameThisPokemon, MSGBOX_YESNO
-	goto_if_eq VAR_RESULT, NO, GoldenrodCity_GameCorner_EventScript_SendMon
-	call Common_EventScript_NameReceivedBoxMon
-	goto GoldenrodCity_GameCorner_EventScript_SendMon
-	closemessage
-	hidecoinsbox 0, 0
-	@callnative EnableStaticRandomizer
-	release
-	end
+@ ========================================
+@ PRIZE MENU STRINGS
+@ ========================================
+GoldenrodCity_GameCorner_Text_CatKanto:
+	.string "KANTO$"
 
-GoldenrodCity_GameCorner_EventScript_SendMon::
-	call Common_EventScript_TransferredToPC
-	closemessage
-	hidecoinsbox 0, 0
-	@callnative EnableStaticRandomizer
-	release
-	end
+GoldenrodCity_GameCorner_Text_CatJohto:
+	.string "JOHTO$"
+
+GoldenrodCity_GameCorner_Text_CatHoenn:
+	.string "HOENN$"
+
+GoldenrodCity_GameCorner_Text_CatSinnoh:
+	.string "SINNOH$"
+
+GoldenrodCity_GameCorner_Text_CatStarters:
+	.string "STARTERS$"
+
+GoldenrodCity_GameCorner_Text_CatBack:
+	.string "BACK$"
+
+GoldenrodCity_GameCorner_Text_PrizeAbra:
+	.string "ABRA{CLEAR_TO 0x58}1,500 C.$"
+
+GoldenrodCity_GameCorner_Text_PrizeCubone:
+	.string "CUBONE{CLEAR_TO 0x58}1,500 C.$"
+
+GoldenrodCity_GameCorner_Text_PrizeStaryu:
+	.string "STARYU{CLEAR_TO 0x58}3,500 C.$"
+
+GoldenrodCity_GameCorner_Text_PrizeEevee:
+	.string "EEVEE{CLEAR_TO 0x58}4,000 C.$"
+
+GoldenrodCity_GameCorner_Text_PrizeScyther:
+	.string "SCYTHER{CLEAR_TO 0x58}4,500 C.$"
+
+GoldenrodCity_GameCorner_Text_PrizeDratini:
+	.string "DRATINI{CLEAR_TO 0x58}6,000 C.$"
+
+GoldenrodCity_GameCorner_Text_PrizePorygon:
+	.string "PORYGON{CLEAR_TO 0x58}9,999 C.$"
+
+GoldenrodCity_GameCorner_Text_PrizeChinchou:
+	.string "CHINCHOU{CLEAR_TO 0x58}1,200 C.$"
+
+GoldenrodCity_GameCorner_Text_PrizeYanma:
+	.string "YANMA{CLEAR_TO 0x58}2,500 C.$"
+
+GoldenrodCity_GameCorner_Text_PrizeMurkrow:
+	.string "MURKROW{CLEAR_TO 0x58}3,000 C.$"
+
+GoldenrodCity_GameCorner_Text_PrizeMisdreavus:
+	.string "MISDREAVUS{CLEAR_TO 0x58}3,500 C.$"
+
+GoldenrodCity_GameCorner_Text_PrizeGligar:
+	.string "GLIGAR{CLEAR_TO 0x58}4,500 C.$"
+
+GoldenrodCity_GameCorner_Text_PrizeTeddiursa:
+	.string "TEDDIURSA{CLEAR_TO 0x58}5,500 C.$"
+
+GoldenrodCity_GameCorner_Text_PrizeLarvitar:
+	.string "LARVITAR{CLEAR_TO 0x58}6,500 C.$"
+
+GoldenrodCity_GameCorner_Text_PrizeSableye:
+	.string "SABLEYE{CLEAR_TO 0x58}1,500 C.$"
+
+GoldenrodCity_GameCorner_Text_PrizeRalts:
+	.string "RALTS{CLEAR_TO 0x58}1,800 C.$"
+
+GoldenrodCity_GameCorner_Text_PrizeSwablu:
+	.string "SWABLU{CLEAR_TO 0x58}2,200 C.$"
+
+GoldenrodCity_GameCorner_Text_PrizeAbsol:
+	.string "ABSOL{CLEAR_TO 0x58}3,500 C.$"
+
+GoldenrodCity_GameCorner_Text_PrizeFeebas:
+	.string "FEEBAS{CLEAR_TO 0x58}5,000 C.$"
+
+GoldenrodCity_GameCorner_Text_PrizeTrapinch:
+	.string "TRAPINCH{CLEAR_TO 0x58}6,500 C.$"
+
+GoldenrodCity_GameCorner_Text_PrizeBagon:
+	.string "BAGON{CLEAR_TO 0x58}7,000 C.$"
+
+GoldenrodCity_GameCorner_Text_PrizeFinneon:
+	.string "FINNEON{CLEAR_TO 0x58}1,200 C.$"
+
+GoldenrodCity_GameCorner_Text_PrizeMimeJr:
+	.string "MIME JR.{CLEAR_TO 0x58}1,500 C.$"
+
+GoldenrodCity_GameCorner_Text_PrizeSkorupi:
+	.string "SKORUPI{CLEAR_TO 0x58}3,000 C.$"
+
+GoldenrodCity_GameCorner_Text_PrizeMunchlax:
+	.string "MUNCHLAX{CLEAR_TO 0x58}4,000 C.$"
+
+GoldenrodCity_GameCorner_Text_PrizeRiolu:
+	.string "RIOLU{CLEAR_TO 0x58}4,000 C.$"
+
+GoldenrodCity_GameCorner_Text_PrizeRotom:
+	.string "ROTOM{CLEAR_TO 0x58}5,000 C.$"
+
+GoldenrodCity_GameCorner_Text_PrizeGible:
+	.string "GIBLE{CLEAR_TO 0x58}7,000 C.$"
+
+GoldenrodCity_GameCorner_Text_PrizeBulbasaur:
+	.string "BULBASAUR{CLEAR_TO 0x58}5,000 C.$"
+
+GoldenrodCity_GameCorner_Text_PrizeCharmander:
+	.string "CHARMANDER{CLEAR_TO 0x58}5,000 C.$"
+
+GoldenrodCity_GameCorner_Text_PrizeSquirtle:
+	.string "SQUIRTLE{CLEAR_TO 0x58}5,000 C.$"
+
+GoldenrodCity_GameCorner_Text_PrizeChikorita:
+	.string "CHIKORITA{CLEAR_TO 0x58}5,000 C.$"
+
+GoldenrodCity_GameCorner_Text_PrizeCyndaquil:
+	.string "CYNDAQUIL{CLEAR_TO 0x58}5,000 C.$"
+
+GoldenrodCity_GameCorner_Text_PrizeTotodile:
+	.string "TOTODILE{CLEAR_TO 0x58}5,000 C.$"
+
+GoldenrodCity_GameCorner_Text_PrizeTreecko:
+	.string "TREECKO{CLEAR_TO 0x58}5,000 C.$"
+
+GoldenrodCity_GameCorner_Text_PrizeTorchic:
+	.string "TORCHIC{CLEAR_TO 0x58}5,000 C.$"
+
+GoldenrodCity_GameCorner_Text_PrizeMudkip:
+	.string "MUDKIP{CLEAR_TO 0x58}9,999 C.$"
+
+GoldenrodCity_GameCorner_Text_PrizeTurtwig:
+	.string "TURTWIG{CLEAR_TO 0x58}5,000 C.$"
+
+GoldenrodCity_GameCorner_Text_PrizeChimchar:
+	.string "CHIMCHAR{CLEAR_TO 0x58}5,000 C.$"
+
+GoldenrodCity_GameCorner_Text_PrizePiplup:
+	.string "PIPLUP{CLEAR_TO 0x58}5,000 C.$"
 
 	.set TM_ICE_BEAM_COINS, 4000
 	.set TM_FLAMETHROWER_COINS, 4000
