@@ -1023,6 +1023,32 @@ static bool8 IsLimitedShopItemSoldOut(u16 itemId)
     u16 flagId = GetLimitedShopItemFlag(itemId);
     return (flagId != 0 && FlagGet(flagId));
 }
+
+struct BadgeGatedShopItem
+{
+    u16 itemId;
+    u8 requiredBadges;
+};
+
+static const struct BadgeGatedShopItem sBadgeGatedShopItems[] =
+{
+    { ITEM_TM35, 7 }, // Flamethrower (unlocked after 7 badges)
+    { ITEM_TM13, 8 }, // Ice Beam (unlocked after 8 badges)
+};
+
+static const u8 sText_ShopNeedMoreBadges[] = _("Whoa, friend! You don't have enough\nexperience to use a move like that.\pCome back when you have more\nbadges!$");
+
+static bool8 IsShopItemBadgeLocked(u16 itemId)
+{
+    u32 i;
+    u8 badges = GetNumberOfBadges();
+    for (i = 0; i < ARRAY_COUNT(sBadgeGatedShopItems); i++)
+    {
+        if (sBadgeGatedShopItems[i].itemId == itemId && badges < sBadgeGatedShopItems[i].requiredBadges)
+            return TRUE;
+    }
+    return FALSE;
+}
 #endif
 
 static void SetShopItemsForSale(const u16 *items)
@@ -1779,10 +1805,13 @@ static void Task_BuyMenu(u8 taskId)
 #if IS_HNS
             else if ((GetItemImportance(itemId) && (CheckBagHasItem(itemId, 1) || CheckPCHasItem(itemId, 1)))
                   || (sMartInfo.martType == MART_TYPE_NORMAL && IsLimitedShopItemSoldOut(itemId)))
+                BuyMenuDisplayMessage(taskId, gText_ThatItemIsSoldOut, BuyMenuReturnToItemList);
+            else if (sMartInfo.martType == MART_TYPE_NORMAL && IsShopItemBadgeLocked(itemId))
+                BuyMenuDisplayMessage(taskId, sText_ShopNeedMoreBadges, BuyMenuReturnToItemList);
 #else
             else if (GetItemImportance(itemId) && (CheckBagHasItem(itemId, 1) || CheckPCHasItem(itemId, 1)))
-#endif
                 BuyMenuDisplayMessage(taskId, gText_ThatItemIsSoldOut, BuyMenuReturnToItemList);
+#endif
             else if (sMartInfo.martType == MART_TYPE_BP)
             {
                 if (gSaveBlock2Ptr->frontier.battlePoints < sShopData->totalCost)
