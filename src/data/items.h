@@ -195,7 +195,7 @@ const struct ItemInfo gItemsInfo[] =
     [ITEM_POKE_BALL] =
     {
         .name = ITEM_NAME("POKé BALL"),
-        .price = 100,
+        .price = 50,
         .description = COMPOUND_STRING(
             "A tool used for\n"
             "catching wild\n"
@@ -212,7 +212,7 @@ const struct ItemInfo gItemsInfo[] =
     [ITEM_GREAT_BALL] =
     {
         .name = ITEM_NAME("GREAT BALL"),
-        .price = 400,
+        .price = 150,
         .description = COMPOUND_STRING(
             "A good Ball with a\n"
             "higher catch rate\n"
@@ -229,8 +229,7 @@ const struct ItemInfo gItemsInfo[] =
     [ITEM_ULTRA_BALL] =
     {
         .name = ITEM_NAME("ULTRA BALL"),
-        //.price = (I_PRICE >= GEN_7) ? 800 : 1200,
-        .price = 800,
+        .price = 300,
         .description = COMPOUND_STRING(
             "A better Ball with\n"
             "a higher catch rate\n"
