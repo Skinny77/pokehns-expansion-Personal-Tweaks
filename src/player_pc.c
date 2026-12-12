@@ -223,7 +223,6 @@ static const u16 sNewGamePCItems[][2] =
 {
     { ITEM_POTION, 1 },
     { ITEM_INFINITE_RARE_CANDIES, 1 },
-    { ITEM_INFINITE_REPEL, 1 },
     { ITEM_AMULET_COIN, 1 },
     { ITEM_NONE, 0 }
 };
