@@ -982,6 +982,47 @@ static u8 GetNumberOfBadges(void)
 
     return count;
 }
+
+struct LimitedShopItemFlag
+{
+    u16 itemId;
+    u16 flagId;
+};
+
+static const struct LimitedShopItemFlag sLimitedShopItemFlags[] =
+{
+    { ITEM_WHITE_HERB,      0x2FB },
+    { ITEM_MENTAL_HERB,     0x2FC },
+    { ITEM_POWER_HERB,      0x2FD },
+    { ITEM_FOCUS_SASH,      0x2FE },
+    { ITEM_AIR_BALLOON,     0x2FF },
+    { ITEM_RED_CARD,        0x300 },
+    { ITEM_EJECT_BUTTON,    0x301 },
+    { ITEM_EJECT_PACK,      0x302 },
+    { ITEM_WEAKNESS_POLICY, 0x303 },
+};
+
+static u16 GetLimitedShopItemFlag(u16 itemId)
+{
+    u32 i;
+    for (i = 0; i < ARRAY_COUNT(sLimitedShopItemFlags); i++)
+    {
+        if (sLimitedShopItemFlags[i].itemId == itemId)
+            return sLimitedShopItemFlags[i].flagId;
+    }
+    return 0;
+}
+
+static bool8 IsLimitedShopItem(u16 itemId)
+{
+    return GetLimitedShopItemFlag(itemId) != 0;
+}
+
+static bool8 IsLimitedShopItemSoldOut(u16 itemId)
+{
+    u16 flagId = GetLimitedShopItemFlag(itemId);
+    return (flagId != 0 && FlagGet(flagId));
+}
 #endif
 
 static void SetShopItemsForSale(const u16 *items)
@@ -1312,7 +1353,12 @@ static void BuyMenuPrintPriceInList(u8 windowId, u32 itemId, u8 y)
                 6);
         }
 
+#if IS_HNS
+        if ((GetItemImportance(itemId) && (CheckBagHasItem(itemId, 1) || CheckPCHasItem(itemId, 1)))
+         || (sMartInfo.martType == MART_TYPE_NORMAL && IsLimitedShopItemSoldOut(itemId)))
+#else
         if (GetItemImportance(itemId) && (CheckBagHasItem(itemId, 1) || CheckPCHasItem(itemId, 1)))
+#endif
             StringCopy(gStringVar4, gText_SoldOut);
         else
             StringExpandPlaceholders(gStringVar4, gText_PokedollarVar1);
@@ -1730,7 +1776,12 @@ static void Task_BuyMenu(u8 taskId)
                     BuyMenuDisplayMessage(taskId, gText_Var1SureHowMany, Task_BuyHowManyDialogueInit);
                 }
             }
+#if IS_HNS
+            else if ((GetItemImportance(itemId) && (CheckBagHasItem(itemId, 1) || CheckPCHasItem(itemId, 1)))
+                  || (sMartInfo.martType == MART_TYPE_NORMAL && IsLimitedShopItemSoldOut(itemId)))
+#else
             else if (GetItemImportance(itemId) && (CheckBagHasItem(itemId, 1) || CheckPCHasItem(itemId, 1)))
+#endif
                 BuyMenuDisplayMessage(taskId, gText_ThatItemIsSoldOut, BuyMenuReturnToItemList);
             else if (sMartInfo.martType == MART_TYPE_BP)
             {
@@ -1783,7 +1834,11 @@ static void Task_BuyMenu(u8 taskId)
                 if (sMartInfo.martType == MART_TYPE_NORMAL)
                 {
                     CopyItemName(itemId, gStringVar1);
+#if IS_HNS
+                    if (GetItemImportance(itemId) || IsLimitedShopItem(itemId))
+#else
                     if (GetItemImportance(itemId))
+#endif
                     {
                         ConvertIntToDecimalStringN(gStringVar2, sShopData->totalCost, STR_CONV_MODE_LEFT_ALIGN, 6);
                         StringExpandPlaceholders(gStringVar4, gText_YouWantedVar1ThatllBeVar2);
@@ -1946,6 +2001,11 @@ static void BuyMenuTryMakePurchase(u8 taskId)
     {
         if (AddBagItem(tItemId, tItemCount) == TRUE)
         {
+#if IS_HNS
+            u16 limitedFlag = GetLimitedShopItemFlag(tItemId);
+            if (limitedFlag != 0)
+                FlagSet(limitedFlag);
+#endif
             GetSetItemObtained(tItemId, FLAG_SET_ITEM_OBTAINED);
             RecordItemPurchase(taskId);
             BuyMenuDisplayMessage(taskId, gText_HereYouGoThankYou, BuyMenuSubtractMoney);
