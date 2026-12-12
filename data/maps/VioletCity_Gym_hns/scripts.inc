@@ -80,12 +80,12 @@ VioletGym_Text_Falkner_NeedTower:
 	.string "Before you face my bird POKéMON,\n"
 	.string "you must respect our city's ways.\p"
 	.string "Climb SPROUT TOWER and prove\n"
-	.string "yourself to ELDER LI, then we'll\l"
+	.string "yourself to SAGE LI, then we'll\l"
 	.string "talk.$"
 
 VioletGym_Text_Falkner_TowerCleared:
 	.string "Word travels fast--I heard you\n"
-	.string "bested ELDER LI at SPROUT TOWER.\p"
+	.string "bested SAGE LI at SPROUT TOWER.\p"
 	.string "You've earned your shot at the\n"
 	.string "ZEPHYRBADGE.$"
 
