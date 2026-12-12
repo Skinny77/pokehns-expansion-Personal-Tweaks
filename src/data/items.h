@@ -10690,7 +10690,7 @@ const struct ItemInfo gItemsInfo[] =
     {
         .name = ITEM_NAME("WEAKNESS POLICY"),
         .pluralName = ITEM_PLURAL_NAME("Weakness Policies"),
-        .price = 25000
+        .price = 25000,
         .holdEffect = HOLD_EFFECT_WEAKNESS_POLICY,
         .holdEffectParam = 0,
         .description = COMPOUND_STRING(
@@ -10832,7 +10832,7 @@ const struct ItemInfo gItemsInfo[] =
     [ITEM_EJECT_PACK] =
     {
         .name = ITEM_NAME("EJECT PACK"),
-        .price = 20000
+        .price = 20000,
         .holdEffect = HOLD_EFFECT_EJECT_PACK,
         .description = COMPOUND_STRING(
             "Forces the user to\n"
