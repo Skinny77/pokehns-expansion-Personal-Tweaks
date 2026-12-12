@@ -1,3 +1,6 @@
+GoldenrodCity_GameCorner_hns_MapScripts::
+	.byte 0
+
 GoldenrodCity_GameCorner_PrizeRoom_EventScript_PrizeClerkMons::
 	lock
 	faceplayer
