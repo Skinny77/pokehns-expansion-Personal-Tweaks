@@ -27,15 +27,16 @@ GoldenrodDeptStore3_EventScript_Rocker::
 	end
 
 GoldenrodDeptStore_Text_3FSuperNerd:
-    .string "I, I, I'm really impatient!\p"
-    .string "I use X SPEED in battle to speed up\n"
-    .string "my POKéMON.$"
+    .string "I, I, I'm really picky!\p"
+    .string "They only stock ONE of each\n"
+    .string "battle item here, so I'm saving\l"
+    .string "my FOCUS SASH for a tough fight.$"
 
 GoldenrodDeptStore_Text_3FRocker:
-    .string "Hey! When you battle, do you use X\n"
-    .string "SPECIAL?\p"
-    .string "It's awesome. It really jacks up\n"
-    .string "SPECIAL ATTACK!$"
+    .string "Hey! Do you use held items like\n"
+    .string "WHITE HERB or AIR BALLOON?\p"
+    .string "Once a POKéMON uses one up in\n"
+    .string "battle, it's gone for good!$"
 
 GoldenrodDeptStore3_EventScript_Clerk::
 	lock
@@ -49,13 +50,15 @@ GoldenrodDeptStore3_EventScript_Clerk::
 
 	.align 2
 GoldenrodDeptStore3_Pokemart:
-	.2byte ITEM_X_SPEED
-	.2byte ITEM_X_SP_ATK
-	.2byte ITEM_X_ATTACK
-	.2byte ITEM_X_DEFENSE
-	.2byte ITEM_DIRE_HIT
-	.2byte ITEM_GUARD_SPEC
-	.2byte ITEM_X_ACCURACY
+	.2byte ITEM_WHITE_HERB
+	.2byte ITEM_MENTAL_HERB
+	.2byte ITEM_AIR_BALLOON
+	.2byte ITEM_RED_CARD
+	.2byte ITEM_EJECT_BUTTON
+	.2byte ITEM_EJECT_PACK
+	.2byte ITEM_POWER_HERB
+	.2byte ITEM_WEAKNESS_POLICY
+	.2byte ITEM_FOCUS_SASH
 	pokemartlistend
 
 GoldenrodDeptStore_Text_3FDirectory:
