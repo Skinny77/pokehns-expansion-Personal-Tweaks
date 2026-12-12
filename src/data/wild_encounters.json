@@ -41324,12 +41324,12 @@
               {
                 "min_level": 14,
                 "max_level": 16,
-                "species": "SPECIES_PINECO"
+                "species": "SPECIES_AIPOM"
               },
               {
                 "min_level": 15,
                 "max_level": 17,
-                "species": "SPECIES_AIPOM"
+                "species": "SPECIES_MUNCHLAX"
               }
             ]
           }
