@@ -18,28 +18,28 @@ static u8 GetCurrentBadgeCount(void)
 
 static const u8 sLevelCapTable_Normal[] =
 {
-    [0] = 11,  // no badges
-    [1] = 16,  // badge 1
-    [2] = 21,  // badge 2
-    [3] = 25,  // badge 3
-    [4] = 31,  // badge 4
-    [5] = 36,  // badge 5
-    [6] = 38,  // badge 6
-    [7] = 45,  // badge 7
-    [8] = 56,  // badge 8
+    [0] = 15,  // no badges (Falkner)
+    [1] = 21,  // badge 1 (Bugsy)
+    [2] = 25,  // badge 2 (Whitney)
+    [3] = 29,  // badge 3 (Morty)
+    [4] = 35,  // badge 4 (Pryce)
+    [5] = 40,  // badge 5 (Chuck)
+    [6] = 44,  // badge 6 (Jasmine)
+    [7] = 50,  // badge 7 (Clair)
+    [8] = 60,  // badge 8 (Elite Four thru Lance)
 };
 
 static const u8 sLevelCapTable_Hard[] =
 {
-    [0] = 8,
-    [1] = 15,
-    [2] = 20,
-    [3] = 23,
-    [4] = 29,
-    [5] = 33,
-    [6] = 37,
-    [7] = 42,
-    [8] = 54,
+    [0] = 15,
+    [1] = 21,
+    [2] = 25,
+    [3] = 29,
+    [4] = 35,
+    [5] = 40,
+    [6] = 44,
+    [7] = 50,
+    [8] = 60,
 };
 
 // Post-league caps, matching HnS: beating the Johto Elite Four raises the cap to
