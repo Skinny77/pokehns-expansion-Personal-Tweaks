@@ -9576,61 +9576,67 @@ Pic: Silver Hns
 Gender: Male
 Music: Silver
 Double Battle: No
-AI: Basic Trainer
+AI: Smart Trainer / Try To Faint
 Mugshot: Dark Red
 Items: Potion
 
 Vulpix-Alola @ Never-Melt Ice
-Level: 16
+Level: 21
 Ability: Snow Cloak
+Timid Nature
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Icy Wind
-- Disarming Voice
-- Extrasensory
-- Quick Attack
+- Dazzling Gleam
+- Ice Shard
+- Confuse Ray
 
 Bronzor @ Oran Berry
-Level: 16
+Level: 21
 Ability: Levitate
+Relaxed Nature
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Confusion
-- Gyro Ball
+- Bulldoze
 - Payback
 - Light Screen
 
-Slowpoke @ Mystic Water
-Level: 16
-Ability: Regenerator
+Gligar @ Muscle Band
+Level: 21
+Ability: Hyper Cutter
+Jolly Nature
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Water Pulse
-- Confusion
-- Yawn
-- Slack Off
+- Bulldoze
+- Aerial Ace
+- Knock Off
+- Quick Attack
 
-Misdreavus @ Spell Tag
-Level: 17
-Ability: Levitate
+Elekid @ Magnet
+Level: 21
+Ability: Static
+Hasty Nature
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Shadow Sneak
-- Psybeam
-- Will-O-Wisp
-- Icy Wind
+- Shock Wave
+- Low Kick
+- Swift
+- Quick Attack
 
 Riolu @ Black Belt
-Level: 17
+Level: 21
 Ability: Inner Focus
+Adamant Nature
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Force Palm
 - Bite
+- Bullet Punch
 - Quick Attack
-- Metal Claw
 
 Bayleef @ Miracle Seed
-Level: 18
+Level: 22
 Ability: Overgrow
+Impish Nature
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Razor Leaf
-- Magical Leaf
+- Body Slam
 - Reflect
 - Synthesis
 
@@ -9931,63 +9937,69 @@ Pic: Silver Hns
 Gender: Male
 Music: Silver
 Double Battle: No
-AI: Basic Trainer
+AI: Smart Trainer / Try To Faint
 Mugshot: Dark Red
 Items: Potion
 
 Vulpix-Alola @ Never-Melt Ice
-Level: 16
+Level: 21
 Ability: Snow Cloak
+Timid Nature
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Icy Wind
-- Disarming Voice
-- Extrasensory
-- Quick Attack
+- Dazzling Gleam
+- Ice Shard
+- Confuse Ray
 
 Bronzor @ Oran Berry
-Level: 16
+Level: 21
 Ability: Levitate
+Relaxed Nature
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Confusion
-- Gyro Ball
+- Bulldoze
 - Payback
 - Light Screen
 
-Slowpoke @ Mystic Water
-Level: 16
-Ability: Regenerator
+Gligar @ Muscle Band
+Level: 21
+Ability: Hyper Cutter
+Jolly Nature
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Water Pulse
-- Confusion
-- Yawn
-- Slack Off
+- Bulldoze
+- Aerial Ace
+- Knock Off
+- Quick Attack
 
-Misdreavus @ Spell Tag
-Level: 17
-Ability: Levitate
+Elekid @ Magnet
+Level: 21
+Ability: Static
+Hasty Nature
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Shadow Sneak
-- Psybeam
-- Will-O-Wisp
-- Icy Wind
+- Shock Wave
+- Low Kick
+- Swift
+- Quick Attack
 
 Riolu @ Black Belt
-Level: 17
+Level: 21
 Ability: Inner Focus
+Adamant Nature
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Force Palm
 - Bite
+- Bullet Punch
 - Quick Attack
-- Metal Claw
 
 Quilava @ Charcoal
-Level: 18
+Level: 22
 Ability: Blaze
+Naive Nature
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Flame Wheel
 - Quick Attack
-- Swift
-- Reversal
+- Mud Shot
+- Flame Charge
 
 === TRAINER_RIVAL_CYNDAQUIL_3_HNS ===
 Name: {B_RIVAL_NAME}
@@ -10286,63 +10298,69 @@ Pic: Silver Hns
 Gender: Male
 Music: Silver
 Double Battle: No
-AI: Basic Trainer
+AI: Smart Trainer / Try To Faint
 Mugshot: Dark Red
 Items: Potion
 
 Vulpix-Alola @ Never-Melt Ice
-Level: 16
+Level: 21
 Ability: Snow Cloak
+Timid Nature
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Icy Wind
-- Disarming Voice
-- Extrasensory
-- Quick Attack
+- Dazzling Gleam
+- Ice Shard
+- Confuse Ray
 
 Bronzor @ Oran Berry
-Level: 16
+Level: 21
 Ability: Levitate
+Relaxed Nature
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Confusion
-- Gyro Ball
+- Bulldoze
 - Payback
 - Light Screen
 
-Slowpoke @ Mystic Water
-Level: 16
-Ability: Regenerator
+Gligar @ Muscle Band
+Level: 21
+Ability: Hyper Cutter
+Jolly Nature
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Water Pulse
-- Confusion
-- Yawn
-- Slack Off
+- Bulldoze
+- Aerial Ace
+- Knock Off
+- Quick Attack
 
-Misdreavus @ Spell Tag
-Level: 17
-Ability: Levitate
+Elekid @ Magnet
+Level: 21
+Ability: Static
+Hasty Nature
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Shadow Sneak
-- Psybeam
-- Will-O-Wisp
-- Icy Wind
+- Shock Wave
+- Low Kick
+- Swift
+- Quick Attack
 
 Riolu @ Black Belt
-Level: 17
+Level: 21
 Ability: Inner Focus
+Adamant Nature
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Force Palm
 - Bite
+- Bullet Punch
 - Quick Attack
-- Metal Claw
 
 Croconaw @ Mystic Water
-Level: 18
+Level: 22
 Ability: Torrent
+Adamant Nature
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Water Pulse
-- Bite
+- Aqua Jet
 - Ice Fang
-- Scary Face
+- Bite
+- Dig
 
 === TRAINER_RIVAL_TOTODILE_3_HNS ===
 Name: {B_RIVAL_NAME}
@@ -10774,62 +10792,68 @@ Pic: Proton Hns
 Gender: Male
 Music: Rocket
 Double Battle: No
-AI: Check Bad Move
+AI: Smart Trainer / Prediction
 Mugshot: Dark Red
 
-Koffing @ Poison Barb
-Level: 13
+Koffing @ Black Sludge
+Level: 18
 Ability: Levitate
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Bold Nature
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 - Sludge
-- Assurance
 - Clear Smog
-- Tackle
+- Payback
+- Toxic Spikes
 
 Chinchou @ Magnet
-Level: 14
+Level: 18
 Ability: Volt Absorb
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Spark
+Modest Nature
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+- Charge Beam
 - Bubble Beam
 - Icy Wind
 - Thunder Wave
 
-Tangela @ Miracle Seed
-Level: 14
-Ability: Chlorophyll
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Tangela @ Big Root
+Level: 18
+Ability: Regenerator
+Bold Nature
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 - Mega Drain
-- Vine Whip
-- Bind
-- Growth
+- Leech Seed
+- Knock Off
+- Sleep Powder
 
-Sableye @ Black Glasses
-Level: 14
+Sableye @ Red Card
+Level: 18
 Ability: Prankster
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Impish Nature
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 - Will-O-Wisp
 - Knock Off
 - Shadow Sneak
 - Taunt
 
 Croagunk @ Black Belt
-Level: 14
-Ability: Poison Touch
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Low Kick
-- Poison Sting
-- Pursuit
-- Mud-Slap
+Level: 18
+Ability: Dry Skin
+Adamant Nature
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+- Fake Out
+- Brick Break
+- Poison Jab
+- Rock Tomb
 
 Houndour @ Charcoal
-Level: 15
+Level: 19
 Ability: Flash Fire
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Flame Wheel
+Jolly Nature
+IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
+- Flame Charge
+- Fire Spin
 - Bite
-- Beat Up
-- Odor Sleuth
+- Thunder Fang
 
 === TRAINER_PROTON_2_HNS ===
 Name: PROTON
