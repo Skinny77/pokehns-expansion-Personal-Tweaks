@@ -7441,65 +7441,72 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Name: WHITNEY
 Class: Leader Hns
 Pic: Leader Whitney Hns
-Gender: Male
-Music: Hg Boy 1
+Gender: Female
+Music: Hg Girl 1
 Double Battle: No
-AI: Basic Trainer
+AI: Smart Trainer / Prediction / Try To Faint
 Mugshot: Pink
 Items: Super Potion / Potion
 
-Growlithe @ Charcoal
-Level: 20
+Growlithe @ Eviolite
+Level: 23
 Ability: Intimidate
+Adamant Nature
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Flame Wheel
 - Headbutt
 - Bite
-- Roar
+- Will-O-Wisp
 
-Delcatty @ Silk Scarf
-Level: 20
+Delcatty @ Normal Gem
+Level: 23
 Ability: Cute Charm
+Naive Nature
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Fake Out
 - Disarming Voice
-- Headbutt
-- Charm
+- Sucker Punch
+- Thunder Wave
 
-Lopunny @ Black Belt
-Level: 20
-Ability: Limber
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Double Kick
-- Headbutt
-- Quick Attack
-- Attract
-
-Staravia @ Oran Berry
-Level: 20
+Staravia @ Sharp Beak
+Level: 23
 Ability: Intimidate
+Jolly Nature
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Wing Attack
 - Quick Attack
-- Take Down
-- Feather Dance
+- Pluck
+- U-turn
 
-Bibarel @ Mystic Water
-Level: 20
+Lopunny @ Muscle Band
+Level: 24
+Ability: Limber
+Jolly Nature
+Happiness: 175
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Jump Kick
+- Return
+- Ice Punch
+- Quick Attack
+
+Bibarel @ Rindo Berry
+Level: 24
 Ability: Unaware
+Adamant Nature
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Aqua Jet
 - Headbutt
-- Bulldoze
-- Defense Curl
+- Dig
+- Yawn
 
-Miltank @ Sitrus Berry
-Level: 21
+Miltank @ Lum Berry
+Level: 25
 Ability: Thick Fat
+Jolly Nature
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Body Slam
+- Zen Headbutt
 - Rollout
-- Attract
-- Stomp
 - Milk Drink
 
 === TRAINER_WHITNEY_2_HNS ===
@@ -15065,7 +15072,7 @@ Name: WHITNEY
 Class: Leader Hns
 Pic: Leader Whitney Hns
 Gender: Male
-Music: Hg Boy 1
+Music: Hg girl 1
 Double Battle: No
 AI: Smart Trainer / Prediction
 Mugshot: Pink
