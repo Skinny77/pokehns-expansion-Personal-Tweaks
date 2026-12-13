@@ -2006,29 +2006,18 @@ static bool8 ShouldScaleTrainerClass(u8 trainerClass)
 {
     switch (trainerClass)
     {
-    // Johto & Kanto Gym Leaders, Elite Four, Champion, Rivals, and Bosses
+    // Johto & Kanto Gym Leaders, Elite Four, and Champion
     case TRAINER_CLASS_LEADER_HNS:
     case TRAINER_CLASS_LEADER_KANTO_HNS:
     case TRAINER_CLASS_ELITE_FOUR_HNS:
     case TRAINER_CLASS_CHAMPION_HNS:
-    case TRAINER_CLASS_RIVAL_HNS:
-    case TRAINER_CLASS_ROCKET_ADMIN_HNS:
-    case TRAINER_CLASS_MYSTERY_MAN_HNS:
-    case TRAINER_CLASS_KIMONO_GIRL_HNS:
-    case TRAINER_CLASS_PKMN_TRAINER_1_HNS:
-    case TRAINER_CLASS_PROFESSOR_HNS:
-    case TRAINER_CLASS_DEVELOPER_HNS:
-    // Vanilla / FRLG fallbacks just in case any trainer uses them
+    // Vanilla / FRLG fallbacks
     case TRAINER_CLASS_LEADER:
     case TRAINER_CLASS_ELITE_FOUR:
     case TRAINER_CLASS_CHAMPION:
-    case TRAINER_CLASS_RIVAL:
     case TRAINER_CLASS_LEADER_FRLG:
     case TRAINER_CLASS_ELITE_FOUR_FRLG:
     case TRAINER_CLASS_CHAMPION_FRLG:
-    case TRAINER_CLASS_RIVAL_EARLY_FRLG:
-    case TRAINER_CLASS_RIVAL_LATE_FRLG:
-    case TRAINER_CLASS_BOSS_FRLG:
         return FALSE;
     default:
         return TRUE;
