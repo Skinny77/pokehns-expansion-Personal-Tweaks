@@ -2024,6 +2024,22 @@ static bool8 ShouldScaleTrainerClass(u8 trainerClass)
     }
 }
 
+static u16 GetScaledEvolutionSpecies(u16 species, u8 level)
+{
+    const struct Evolution *evolutions = GetSpeciesEvolutions(species);
+
+    if (evolutions == NULL)
+        return species;
+
+    for (u32 i = 0; evolutions[i].method != EVOLUTIONS_END; i++)
+    {
+        if (evolutions[i].method == EVO_LEVEL && evolutions[i].param <= level)
+            return GetScaledEvolutionSpecies(evolutions[i].targetSpecies, level);
+    }
+
+    return species;
+}
+
 u8 CreateNPCTrainerPartyFromTrainer(struct Pokemon *party, const struct Trainer *trainer, bool32 firstTrainer, u32 battleTypeFlags)
 {
     u32 personalityValue;
@@ -2171,7 +2187,10 @@ u8 CreateNPCTrainerPartyFromTrainer(struct Pokemon *party, const struct Trainer 
                         scaledLvl = MAX_LEVEL;
 
                     if ((u8)scaledLvl > finalLvl)
+                    {
                         finalLvl = (u8)scaledLvl;
+                        species = GetScaledEvolutionSpecies(species, finalLvl);
+                    }
                 }
 
                 CreateMon(&party[i], species, finalLvl, personalityValue, otId);
