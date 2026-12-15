@@ -7207,34 +7207,34 @@ Mugshot: Light Blue
 Skarmory @ Rawst Berry
 Level: 13
 Ability: Sturdy
-IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
 - Metal Claw
-- Whirlwind
+- Rock Tomb
 - Pursuit
 - Pluck
 
 Wingull @ Focus Sash
 Level: 14
 Ability: Keen Eye
-IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
 - Water Pulse
 - Shock Wave
 - Roost
 - Tailwind
 
 Natu @ Quick Claw
-Level: 13
-Ability: Synchronize
-IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+Level: 14
+Ability: Magic Bounce
+IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
 - Confusion
 - Air Cutter
 - Night Shade
 - Roost
 
 Taillow @ Flame Orb
-Level: 13
+Level: 14
 Ability: Guts
-IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
+IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
 - Aerial Ace
 - Quick Attack
 - Roost
@@ -7243,7 +7243,7 @@ IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 Murkrow @ Black Glasses
 Level: 14
 Ability: Prankster
-IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
 - Thunder Wave
 - Pursuit
 - Snarl
@@ -7254,7 +7254,7 @@ Level: 15
 Ability: Insomnia
 IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
 - Shadow Sneak
-- Reflect
+- Feather Dance
 - Confide
 - Pluck
 
@@ -7328,58 +7328,64 @@ AI: Smart Trainer
 Mugshot: Green
 Items: Potion / Potion
 
-Pineco @ Damp Rock
-Level: 15
+Pineco @ Coba Berry
+Level: 20
 Ability: Sturdy
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Light Screen
+Impish Nature
+IVs: 28 HP / 28 Atk / 28 Def / 28 SpA / 28 SpD / 28 Spe
+- Revenge
 - Protect
 - Bug Bite
-- Rain Dance
+- Self-Destruct
 
 Shuckle @ Oran Berry
-Level: 15
+Level: 19
 Ability: Sturdy
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Infestation
-- Acid
+Impish Nature
+IVs: 28 HP / 28 Atk / 28 Def / 28 SpA / 28 SpD / 28 Spe
 - Sticky Web
-- Wrap
+- Infestation
+- Encore
+- Rock Tomb
 
 Volbeat @ Magnet
-Level: 15
+Level: 20
 Ability: Swarm
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Jolly Nature
+IVs: 28 HP / 28 Atk / 28 Def / 28 SpA / 28 SpD / 28 Spe
 - Thunder Wave
 - Spark
 - Quick Attack
-- U-Turn
+- U-turn
 
-Surskit @ Mystic Water
-Level: 15
+Masquerain @ Air Balloon
+Level: 20
 Ability: Swift Swim
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Naive Nature
+IVs: 28 HP / 28 Atk / 28 Def / 28 SpA / 28 SpD / 28 Spe
 - Aqua Jet
-- Rain Dance
-- U-Turn
 - Icy Wind
+- Bug Bite
+- U-turn
 
 Dustox @ Black Sludge
-Level: 15
+Level: 19
 Ability: Compound Eyes
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+Calm Nature
+IVs: 28 HP / 28 Atk / 28 Def / 28 SpA / 28 SpD / 28 Spe
 - Poison Powder
-- Gust
+- Venoshock
 - Leech Life
-- Confusion
+- Moonlight
 
 Scyther @ Silver Powder
-Level: 16
-Ability: Swarm
+Level: 21
+Ability: Technician
+Serious Nature
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Wing Attack
-- Fury Cutter
-- U-Turn
+- Pursuit
+- U-turn
 - Quick Attack
 
 === TRAINER_BUGSY_2_HNS ===
@@ -7452,7 +7458,7 @@ AI: Smart Trainer / Prediction / Try To Faint
 Mugshot: Pink
 Items: Super Potion / Potion
 
-Growlithe @ Eviolite
+Arcanine @ Charcoal
 Level: 23
 Ability: Intimidate
 Adamant Nature
@@ -10813,8 +10819,8 @@ Bold Nature
 IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 - Sludge
 - Clear Smog
-- Payback
-- Toxic Spikes
+- Infestation
+- Destiny Bond
 
 Chinchou @ Magnet
 Level: 18
@@ -10826,14 +10832,14 @@ IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 - Icy Wind
 - Thunder Wave
 
-Tangela @ Big Root
+Tangrowth @ Big Root
 Level: 18
 Ability: Regenerator
 Bold Nature
 IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 - Mega Drain
 - Leech Seed
-- Knock Off
+- Rock Tomb
 - Sleep Powder
 
 Sableye @ Red Card
@@ -10842,7 +10848,7 @@ Ability: Prankster
 Impish Nature
 IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 - Will-O-Wisp
-- Knock Off
+- Dig
 - Shadow Sneak
 - Taunt
 
@@ -10852,9 +10858,9 @@ Ability: Dry Skin
 Adamant Nature
 IVs: 20 HP / 20 Atk / 20 Def / 20 SpA / 20 SpD / 20 Spe
 - Fake Out
-- Brick Break
-- Poison Jab
-- Rock Tomb
+- Vacuum Wave
+- Venoshock
+- Icy Wind
 
 Houndour @ Charcoal
 Level: 19
