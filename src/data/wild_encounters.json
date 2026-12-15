@@ -40696,7 +40696,7 @@
               {
                 "min_level": 15,
                 "max_level": 17,
-                "species": "SPECIES_TURTWIG"
+                "species": "SPECIES_FOMANTIS"
               },
               {
                 "min_level": 16,
@@ -40716,12 +40716,12 @@
               {
                 "min_level": 16,
                 "max_level": 18,
-                "species": "SPECIES_SUNKERN"
+                "species": "SPECIES_SPRIGATITO"
               },
               {
                 "min_level": 16,
                 "max_level": 18,
-                "species": "SPECIES_SUNKERN"
+                "species": "SPECIES_SPRIGATITO"
               }
             ]
           },
@@ -40815,12 +40815,12 @@
               {
                 "min_level": 16,
                 "max_level": 18,
-                "species": "SPECIES_KRICKETUNE"
+                "species": "SPECIES_PHANTUMP"
               },
               {
                 "min_level": 16,
                 "max_level": 18,
-                "species": "SPECIES_KRICKETUNE"
+                "species": "SPECIES_PHANTUMP"
               }
             ]
           },
