@@ -797,7 +797,7 @@ AzaleaTown_Gym_Text_GymGuide:
 	.string "It's going to be tough\n"
 	.string "without my advice.\p"
 	.string "Let's see… BUGSY's bagworm POKéMON\n"
-	.string "knows a move that covers its\l"
+	.string "knows an ability that covers its\l"
 	.string "ROCK-type weakness.\p"
 	.string "Oh, and don't forget about those\n"
 	.string "nasty critical hits! Good luck!$"
