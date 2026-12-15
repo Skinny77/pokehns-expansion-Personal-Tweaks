@@ -6,6 +6,14 @@ AzaleaTown_Gym_OnTransition::
 	setflag FLAG_HIDE_AZALEA_ARIADOS_LEFT
 	setflag FLAG_HIDE_AZALEA_ARIADOS_MID
 	setflag FLAG_HIDE_AZALEA_ARIADOS_RIGHT
+	goto_if_set FLAG_DEFEATED_AZALEA_TOWN_GYM, AzaleaTown_Gym_OnTransition_Clear
+	setweather WEATHER_RAIN
+	doweather
+	end
+
+AzaleaTown_Gym_OnTransition_Clear::
+	setweather WEATHER_NONE
+	doweather
 	end
 
 @ 1-8->5,  5-9->1
@@ -534,6 +542,8 @@ AzaleaTown_Gym_EventScript_Bugsy::
 	msgbox AzaleaTown_Gym_Text_HiveBadgeSpeech, MSGBOX_DEFAULT
 	setflag FLAG_BADGE02_GET
 	setflag FLAG_DEFEATED_AZALEA_TOWN_GYM
+	setweather WEATHER_NONE
+	doweather
 	addvar VAR_NUM_BADGES, 1
 	setvar VAR_0x8008, 2
 	call Common_EventScript_SetGymTrainers_hns
