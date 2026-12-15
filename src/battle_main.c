@@ -2033,7 +2033,9 @@ static u16 GetScaledEvolutionSpecies(u16 species, u8 level)
 
     for (u32 i = 0; evolutions[i].method != EVOLUTIONS_END; i++)
     {
-        if (evolutions[i].method == EVO_LEVEL && evolutions[i].param <= level)
+        if (evolutions[i].method == EVO_LEVEL
+         && evolutions[i].param > 0
+         && evolutions[i].param <= level)
             return GetScaledEvolutionSpecies(evolutions[i].targetSpecies, level);
     }
 
