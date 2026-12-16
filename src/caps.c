@@ -18,15 +18,15 @@ static u8 GetCurrentBadgeCount(void)
 
 static const u8 sLevelCapTable_Normal[] =
 {
-    [0] = 15,  // no badges (Falkner)
-    [1] = 21,  // badge 1 (Bugsy)
-    [2] = 30,  // badge 2 (Whitney)
-    [3] = 42,  // badge 3 (Morty)
-    [4] = 50,  // badge 4 (Pryce)
-    [5] = 58,  // badge 5 (Chuck)
-    [6] = 66,  // badge 6 (Jasmine)
-    [7] = 75,  // badge 7 (Clair)
-    [8] = 85,  // badge 8 (Elite Four thru Lance)
+    [0] = 18,  // no badges (Falkner +3)
+    [1] = 24,  // badge 1 (Bugsy +3)
+    [2] = 33,  // badge 2 (Whitney +3)
+    [3] = 45,  // badge 3 (Morty +3 — or 32 if using your earlier 29 split)
+    [4] = 53,  // badge 4 (Pryce +3)
+    [5] = 61,  // badge 5 (Chuck +3)
+    [6] = 69,  // badge 6 (Jasmine +3)
+    [7] = 78,  // badge 7 (Clair +3)
+    [8] = 88,  // badge 8 (Elite Four thru Lance +3)
 };
 
 static const u8 sLevelCapTable_Hard[] =
