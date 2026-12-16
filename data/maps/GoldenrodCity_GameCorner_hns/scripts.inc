@@ -579,6 +579,9 @@ GoldenrodCity_GameCorner_Text_NoMoreTMsAfter:
 GoldenrodCity_GameCorner_PrizeRoom_Text_Cancel:
 	.string "EXIT$"
 
+GoldenrodCity_GameCorner_PrizeRoom_Text_YouAlreadyHaveThis:
+	.string "You already have that item.$"
+
 GoldenrodCity_GameCorner_EventScript_PokefanM::
 	lock
 	faceplayer
