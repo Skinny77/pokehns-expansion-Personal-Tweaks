@@ -106,16 +106,32 @@ GoldenrodDeptStore5_EventScript_Clerk::
 
 	.align 2
 GoldenrodDeptStore5_Pokemart:
-	.2byte ITEM_TM_LIGHT_SCREEN
-	.2byte ITEM_TM_PROTECT
-	.2byte ITEM_TM_REFLECT
-	.2byte ITEM_TM_NATURAL_GIFT
+	.2byte ITEM_TM03
 	.2byte ITEM_TM_BLIZZARD
 	.2byte ITEM_TM_HYPER_BEAM
+	.2byte ITEM_TM_LIGHT_SCREEN
+	.2byte ITEM_TM_PROTECT
 	.2byte ITEM_TM_SOLAR_BEAM
 	.2byte ITEM_TM_THUNDER
+	.2byte ITEM_TM31
+	.2byte ITEM_TM_REFLECT
+	.2byte ITEM_TM34
 	.2byte ITEM_TM_FIRE_BLAST
+	.2byte ITEM_TM40
+	.2byte ITEM_TM42
+	.2byte ITEM_TM44
+	.2byte ITEM_TM48
 	.2byte ITEM_TM_FOCUS_BLAST
+	.2byte ITEM_TM56
+	.2byte ITEM_TM58
+	.2byte ITEM_TM62
+	.2byte ITEM_TM67
+	.2byte ITEM_TM69
+	.2byte ITEM_TM77
+	.2byte ITEM_TM78
+	.2byte ITEM_TM82
+	.2byte ITEM_TM_NATURAL_GIFT
+	.2byte ITEM_TM92
 	pokemartlistend
 
 
