@@ -20,31 +20,32 @@ static const u8 sLevelCapTable_Normal[] =
 {
     [0] = 15,  // no badges (Falkner)
     [1] = 21,  // badge 1 (Bugsy)
-    [2] = 25,  // badge 2 (Whitney)
-    [3] = 29,  // badge 3 (Morty)
-    [4] = 35,  // badge 4 (Pryce)
-    [5] = 40,  // badge 5 (Chuck)
-    [6] = 44,  // badge 6 (Jasmine)
-    [7] = 50,  // badge 7 (Clair)
-    [8] = 60,  // badge 8 (Elite Four thru Lance)
+    [2] = 30,  // badge 2 (Whitney)
+    [3] = 42,  // badge 3 (Morty)
+    [4] = 50,  // badge 4 (Pryce)
+    [5] = 58,  // badge 5 (Chuck)
+    [6] = 66,  // badge 6 (Jasmine)
+    [7] = 75,  // badge 7 (Clair)
+    [8] = 85,  // badge 8 (Elite Four thru Lance)
 };
 
 static const u8 sLevelCapTable_Hard[] =
 {
     [0] = 15,
     [1] = 21,
-    [2] = 25,
-    [3] = 29,
-    [4] = 35,
-    [5] = 40,
-    [6] = 44,
-    [7] = 50,
-    [8] = 60,
+    [2] = 30,
+    [3] = 42,
+    [4] = 50,
+    [5] = 58,
+    [6] = 66,
+    [7] = 75,
+    [8] = 85,
 };
 
 // Post-league caps, matching HnS: beating the Johto Elite Four raises the cap to
-// 70 for the Kanto half, and only beating the Kanto league removes it entirely.
-#define KANTO_MAX_LEVEL 70
+// 100 for the Kanto half, and only beating the Kanto league removes it entirely.
+#define CHAMPION_LANCE_CAP 94
+#define KANTO_MAX_LEVEL    100
 
 u32 GetCurrentLevelCap(void)
 {
