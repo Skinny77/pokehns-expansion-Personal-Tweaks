@@ -2381,15 +2381,15 @@ static u8 GetChallengesBadgeCount(void)
 
 static const u8 sTrainerIVTable[] =
 {
-    [0] = 7,
-    [1] = 10,
-    [2] = 13,
-    [3] = 16,
-    [4] = 19,
-    [5] = 22,
-    [6] = 25,
-    [7] = 28,
-    [8] = 31,
+    0,   // 0 badges (Falkner)
+    2,   // 1 badge  (Bugsy)
+    5,   // 2 badges (Whitney)
+    7,   // 3 badges (Morty)
+    9,   // 4 badges (Pryce)
+    12,  // 5 badges (Chuck)
+    14,  // 6 badges (Jasmine)
+    16,  // 7 badges (Clair)
+    15,  // 8 badges (Elite Four & Lance)
 };
 
 static const u8 sTrainerEVTable[] =
