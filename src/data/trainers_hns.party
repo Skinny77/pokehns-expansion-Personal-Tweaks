@@ -7458,65 +7458,64 @@ AI: Smart Trainer / Prediction / Try To Faint
 Mugshot: Pink
 Items: Super Potion / Potion
 
-Arcanine @ Charcoal
-Level: 23
+Arcanine @ Passho Berry
+Level: 28
 Ability: Intimidate
 Adamant Nature
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Flame Wheel
 - Headbutt
-- Bite
-- Will-O-Wisp
+- Flame Burst
+- Thunder Fang
+- Aerial Ace
+
+Staravia @ Eviolite
+Level: 29
+Ability: Intimidate
+Jolly Nature
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- U-turn
+- Roost
+- Aerial Ace
+- Steel Wing
 
 Delcatty @ Normal Gem
-Level: 23
+Level: 29
 Ability: Cute Charm
-Naive Nature
+Jolly Nature
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Fake Out
-- Disarming Voice
-- Sucker Punch
+- Headbutt
 - Thunder Wave
+- Disarming Voice
 
-Staravia @ Sharp Beak
-Level: 23
-Ability: Intimidate
-Jolly Nature
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Wing Attack
-- Quick Attack
-- Pluck
-- U-turn
-
-Lopunny @ Muscle Band
-Level: 24
-Ability: Limber
-Jolly Nature
-Happiness: 175
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Jump Kick
-- Return
-- Ice Punch
-- Quick Attack
-
-Bibarel @ Rindo Berry
-Level: 24
+Bibarel @ Mystic Water
+Level: 29
 Ability: Unaware
-Adamant Nature
+Quiet Nature
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Aqua Jet
-- Headbutt
-- Dig
-- Yawn
+- Water Pulse
+- Rain Dance
+- Thunder
+
+Zoroark-Hisui @ Spell Tag
+Level: 30
+Ability: Illusion
+Timid Nature
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- U-turn
+- Bitter Malice
+- Swift
+- Sludge Bomb
 
 Miltank @ Lum Berry
-Level: 25
+Level: 30
 Ability: Thick Fat
 Jolly Nature
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Body Slam
 - Zen Headbutt
-- Rollout
+- Brick Break
 - Milk Drink
 
 === TRAINER_WHITNEY_2_HNS ===
