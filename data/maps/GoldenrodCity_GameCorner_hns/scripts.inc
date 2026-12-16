@@ -547,311 +547,37 @@ GoldenrodCity_GameCorner_Text_PrizeChimchar:
 GoldenrodCity_GameCorner_Text_PrizePiplup:
 	.string "PIPLUP{CLEAR_TO 0x58}5,000 C.$"
 
-	.set TM_ICE_BEAM_COINS, 4000
-	.set TM_FLAMETHROWER_COINS, 4000
-	.set TM_THUNDERBOLT_COINS, 4000
-	.set TM_REST_COINS, 2000
-	.set TM_SWORDS_DANCE_COINS, 3000
-	.set TM_SUBSTITUTE_COINS, 2000
-
 GoldenrodCity_GameCorner_PrizeRoom_EventScript_PrizeClerkTMs::
 	lock
 	faceplayer
-	checkitem ITEM_COIN_CASE
-	goto_if_eq VAR_RESULT, FALSE, GoldenrodCity_GameCorner_PrizeRoom_EventScript_NeedCoinCase
-	msgbox GoldenrodCity_GameCorner_Text_PrizeVendorIntro, MSGBOX_DEFAULT
-	goto GoldenrodCity_GameCorner_PrizeRoom_EventScript_ChooseTMPrizeMessage
-	end
-
-GoldenrodCity_GameCorner_PrizeRoom_EventScript_ChooseTMPrizeMessage::
-	message GoldenrodCity_GameCorner_Text_PrizeVendorWhichPrize
-	waitmessage
-	setvar VAR_TEMP_1, 0
-	showcoinsbox 1, 1
-	goto GoldenrodCity_GameCorner_PrizeRoom_EventScript_ChooseTMPrize
-
-GoldenrodCity_GameCorner_PrizeRoom_EventScript_ReturnToChooseTMPrize::
-	message GoldenrodCity_GameCorner_Text_PrizeVendorWhichPrize
-	waitmessage
-	goto GoldenrodCity_GameCorner_PrizeRoom_EventScript_ChooseTMPrize
-
-GoldenrodCity_GameCorner_PrizeRoom_EventScript_ChooseTMPrize::
-	dynmultichoice 12, 0, FALSE, 6, 0, DYN_MULTICHOICE_CB_NONE, GoldenrodCity_GameCorner_PrizeRoom_Text_TM44, GoldenrodCity_GameCorner_PrizeRoom_Text_TM90, GoldenrodCity_GameCorner_PrizeRoom_Text_TM75, GoldenrodCity_GameCorner_PrizeRoom_Text_TM13, GoldenrodCity_GameCorner_PrizeRoom_Text_TM24, GoldenrodCity_GameCorner_PrizeRoom_Text_TM35, GoldenrodCity_GameCorner_PrizeRoom_Text_Cancel
-	switch VAR_RESULT
-	case 0, GoldenrodCity_GameCorner_PrizeRoom_EventScript_TMRest
-	case 1, GoldenrodCity_GameCorner_PrizeRoom_EventScript_TMSubstitute
-	case 2, GoldenrodCity_GameCorner_PrizeRoom_EventScript_TMSwordsDance
-	case 3, GoldenrodCity_GameCorner_PrizeRoom_EventScript_TMIceBeam
-	case 4, GoldenrodCity_GameCorner_PrizeRoom_EventScript_TMThunderbolt
-	case 5, GoldenrodCity_GameCorner_PrizeRoom_EventScript_TMFlamethrower
-	case 6, GoldenrodCity_GameCorner_PrizeRoom_EventScript_CancelTMSelect
-	goto GoldenrodCity_GameCorner_PrizeRoom_EventScript_CancelTMSelect
-	end
-
-GoldenrodCity_GameCorner_PrizeRoom_EventScript_TMIceBeam::
-	setvar VAR_TEMP_1, 1
-	bufferitemname STR_VAR_1, ITEM_TM_ICE_BEAM
-	setvar VAR_0x8004, ITEM_TM_ICE_BEAM
-	goto GoldenrodCity_GameCorner_PrizeRoom_EventScript_ConfirmTMPrize
-
-GoldenrodCity_GameCorner_PrizeRoom_EventScript_TMFlamethrower::
-	setvar VAR_TEMP_1, 2
-	bufferitemname STR_VAR_1, ITEM_TM_FLAMETHROWER
-	setvar VAR_0x8004, ITEM_TM_FLAMETHROWER
-	goto GoldenrodCity_GameCorner_PrizeRoom_EventScript_ConfirmTMPrize
-
-GoldenrodCity_GameCorner_PrizeRoom_EventScript_TMThunderbolt::
-	setvar VAR_TEMP_1, 6
-	bufferitemname STR_VAR_1, ITEM_TM_THUNDERBOLT
-	setvar VAR_0x8004, ITEM_TM_THUNDERBOLT
-	goto GoldenrodCity_GameCorner_PrizeRoom_EventScript_ConfirmTMPrize
-
-GoldenrodCity_GameCorner_PrizeRoom_EventScript_TMRest::
-	setvar VAR_TEMP_1, 3
-	bufferitemname STR_VAR_1, ITEM_TM_REST
-	setvar VAR_0x8004, ITEM_TM_REST
-	goto GoldenrodCity_GameCorner_PrizeRoom_EventScript_ConfirmTMPrize
-
-GoldenrodCity_GameCorner_PrizeRoom_EventScript_TMSwordsDance::
-	setvar VAR_TEMP_1, 4
-	bufferitemname STR_VAR_1, ITEM_TM75
-	setvar VAR_0x8004, ITEM_TM75
-	goto GoldenrodCity_GameCorner_PrizeRoom_EventScript_ConfirmTMPrize
-
-GoldenrodCity_GameCorner_PrizeRoom_EventScript_TMSubstitute::
-	setvar VAR_TEMP_1, 5
-	bufferitemname STR_VAR_1, ITEM_TM90
-	setvar VAR_0x8004, ITEM_TM90
-	goto GoldenrodCity_GameCorner_PrizeRoom_EventScript_ConfirmTMPrize
-
-GoldenrodCity_GameCorner_PrizeRoom_EventScript_ConfirmTMPrize::
-	special BufferTMHMMoveName
-	msgbox GoldenrodCity_GameCorner_PrizeRoom_Text_SoYourChoiceIsTM, MSGBOX_YESNO
-	goto_if_eq VAR_RESULT, NO, GoldenrodCity_GameCorner_PrizeRoom_EventScript_CancelTMSelect
-	goto_if_unset FLAG_FINITE_TMS, GoldenrodCity_GameCorner_PrizeRoom_EventScript_ConfirmTMPrizeInfinite
-	switch VAR_TEMP_1
-	case 1, GoldenrodCity_GameCorner_PrizeRoom_EventScript_BuyTMIceBeam
-	case 2, GoldenrodCity_GameCorner_PrizeRoom_EventScript_BuyTMFlamethrower
-	case 3, GoldenrodCity_GameCorner_PrizeRoom_EventScript_BuyTMRest
-	case 4, GoldenrodCity_GameCorner_PrizeRoom_EventScript_BuyTMSwordsDance
-	case 5, GoldenrodCity_GameCorner_PrizeRoom_EventScript_BuyTMSubstitute
-	case 6, GoldenrodCity_GameCorner_PrizeRoom_EventScript_BuyTMThunderbolt
-	end
-
-GoldenrodCity_GameCorner_PrizeRoom_EventScript_ConfirmTMPrizeInfinite::
-	switch VAR_TEMP_1
-	case 1, GoldenrodCity_GameCorner_PrizeRoom_EventScript_BuyTMIceBeamInfinite
-	case 2, GoldenrodCity_GameCorner_PrizeRoom_EventScript_BuyTMFlamethrowerInfinite
-	case 3, GoldenrodCity_GameCorner_PrizeRoom_EventScript_BuyTMRestInfinite
-	case 4, GoldenrodCity_GameCorner_PrizeRoom_EventScript_BuyTMSwordsDanceInfinite
-	case 5, GoldenrodCity_GameCorner_PrizeRoom_EventScript_BuyTMSubstituteInfinite
-	case 6, GoldenrodCity_GameCorner_PrizeRoom_EventScript_BuyTMThunderboltInfinite
-	end
-
-GoldenrodCity_GameCorner_PrizeRoom_EventScript_BuyTMIceBeamInfinite::
-	checkcoins VAR_TEMP_2
-	goto_if_lt VAR_TEMP_2, TM_ICE_BEAM_COINS, GoldenrodCity_GameCorner_PrizeRoom_EventScript_NotEnoughCoinsForTM
-	checkitem ITEM_TM_ICE_BEAM, 1
-	goto_if_eq VAR_RESULT, TRUE, GoldenrodCity_GameCorner_PrizeRoom_EventScript_YouAlreadyHaveThis
-	removecoins TM_ICE_BEAM_COINS
-	additem ITEM_TM_ICE_BEAM
-	updatecoinsbox 1, 1
-	playse SE_SHOP
-	msgbox GoldenrodCity_GameCorner_Text_PrizeVendorHereYouGo, MSGBOX_DEFAULT
-	goto GoldenrodCity_GameCorner_PrizeRoom_EventScript_ReturnToChooseTMPrize
-	end
-
-GoldenrodCity_GameCorner_PrizeRoom_EventScript_BuyTMFlamethrowerInfinite::
-	checkcoins VAR_TEMP_2
-	goto_if_lt VAR_TEMP_2, TM_FLAMETHROWER_COINS, GoldenrodCity_GameCorner_PrizeRoom_EventScript_NotEnoughCoinsForTM
-	checkitem ITEM_TM_FLAMETHROWER, 1
-	goto_if_eq VAR_RESULT, TRUE, GoldenrodCity_GameCorner_PrizeRoom_EventScript_YouAlreadyHaveThis
-	removecoins TM_FLAMETHROWER_COINS
-	additem ITEM_TM_FLAMETHROWER
-	updatecoinsbox 1, 1
-	playse SE_SHOP
-	msgbox GoldenrodCity_GameCorner_Text_PrizeVendorHereYouGo, MSGBOX_DEFAULT
-	goto GoldenrodCity_GameCorner_PrizeRoom_EventScript_ReturnToChooseTMPrize
-	end
-
-GoldenrodCity_GameCorner_PrizeRoom_EventScript_BuyTMThunderboltInfinite::
-	checkcoins VAR_TEMP_2
-	goto_if_lt VAR_TEMP_2, TM_THUNDERBOLT_COINS, GoldenrodCity_GameCorner_PrizeRoom_EventScript_NotEnoughCoinsForTM
-	checkitem ITEM_TM_THUNDERBOLT, 1
-	goto_if_eq VAR_RESULT, TRUE, GoldenrodCity_GameCorner_PrizeRoom_EventScript_YouAlreadyHaveThis
-	removecoins TM_THUNDERBOLT_COINS
-	additem ITEM_TM_THUNDERBOLT
-	updatecoinsbox 1, 1
-	playse SE_SHOP
-	msgbox GoldenrodCity_GameCorner_Text_PrizeVendorHereYouGo, MSGBOX_DEFAULT
-	goto GoldenrodCity_GameCorner_PrizeRoom_EventScript_ReturnToChooseTMPrize
-	end
-
-GoldenrodCity_GameCorner_PrizeRoom_EventScript_BuyTMRestInfinite::
-	checkcoins VAR_TEMP_2
-	goto_if_lt VAR_TEMP_2, TM_REST_COINS, GoldenrodCity_GameCorner_PrizeRoom_EventScript_NotEnoughCoinsForTM
-	checkitem ITEM_TM_REST, 1
-	goto_if_eq VAR_RESULT, TRUE, GoldenrodCity_GameCorner_PrizeRoom_EventScript_YouAlreadyHaveThis
-	removecoins TM_REST_COINS
-	additem ITEM_TM_REST
-	updatecoinsbox 1, 1
-	playse SE_SHOP
-	msgbox GoldenrodCity_GameCorner_Text_PrizeVendorHereYouGo, MSGBOX_DEFAULT
-	goto GoldenrodCity_GameCorner_PrizeRoom_EventScript_ReturnToChooseTMPrize
-	end
-
-GoldenrodCity_GameCorner_PrizeRoom_EventScript_BuyTMSwordsDanceInfinite::
-	checkcoins VAR_TEMP_2
-	goto_if_lt VAR_TEMP_2, TM_SWORDS_DANCE_COINS, GoldenrodCity_GameCorner_PrizeRoom_EventScript_NotEnoughCoinsForTM
-	checkitem ITEM_TM75, 1
-	goto_if_eq VAR_RESULT, TRUE, GoldenrodCity_GameCorner_PrizeRoom_EventScript_YouAlreadyHaveThis
-	removecoins TM_SWORDS_DANCE_COINS
-	additem ITEM_TM75
-	updatecoinsbox 1, 1
-	playse SE_SHOP
-	msgbox GoldenrodCity_GameCorner_Text_PrizeVendorHereYouGo, MSGBOX_DEFAULT
-	goto GoldenrodCity_GameCorner_PrizeRoom_EventScript_ReturnToChooseTMPrize
-	end
-
-GoldenrodCity_GameCorner_PrizeRoom_EventScript_BuyTMSubstituteInfinite::
-	checkcoins VAR_TEMP_2
-	goto_if_lt VAR_TEMP_2, TM_SUBSTITUTE_COINS, GoldenrodCity_GameCorner_PrizeRoom_EventScript_NotEnoughCoinsForTM
-	checkitem ITEM_TM90, 1
-	goto_if_eq VAR_RESULT, TRUE, GoldenrodCity_GameCorner_PrizeRoom_EventScript_YouAlreadyHaveThis
-	removecoins TM_SUBSTITUTE_COINS
-	additem ITEM_TM90
-	updatecoinsbox 1, 1
-	playse SE_SHOP
-	msgbox GoldenrodCity_GameCorner_Text_PrizeVendorHereYouGo, MSGBOX_DEFAULT
-	goto GoldenrodCity_GameCorner_PrizeRoom_EventScript_ReturnToChooseTMPrize
-	end
-
-GoldenrodCity_GameCorner_PrizeRoom_EventScript_BuyTMIceBeam::
-	checkcoins VAR_TEMP_2
-	goto_if_lt VAR_TEMP_2, TM_ICE_BEAM_COINS, GoldenrodCity_GameCorner_PrizeRoom_EventScript_NotEnoughCoinsForTM
-	checkitemspace ITEM_TM_ICE_BEAM
-	goto_if_eq VAR_RESULT, FALSE, GoldenrodCity_GameCorner_PrizeRoom_EventScript_NoRoomForTM
-	removecoins TM_ICE_BEAM_COINS
-	additem ITEM_TM_ICE_BEAM
-	updatecoinsbox 1, 1
-	playse SE_SHOP
-	msgbox GoldenrodCity_GameCorner_Text_PrizeVendorHereYouGo, MSGBOX_DEFAULT
-	goto GoldenrodCity_GameCorner_PrizeRoom_EventScript_ReturnToChooseTMPrize
-	end
-
-GoldenrodCity_GameCorner_PrizeRoom_EventScript_BuyTMFlamethrower::
-	checkcoins VAR_TEMP_2
-	goto_if_lt VAR_TEMP_2, TM_FLAMETHROWER_COINS, GoldenrodCity_GameCorner_PrizeRoom_EventScript_NotEnoughCoinsForTM
-	checkitemspace ITEM_TM_FLAMETHROWER
-	goto_if_eq VAR_RESULT, FALSE, GoldenrodCity_GameCorner_PrizeRoom_EventScript_NoRoomForTM
-	removecoins TM_FLAMETHROWER_COINS
-	additem ITEM_TM_FLAMETHROWER
-	updatecoinsbox 1, 1
-	playse SE_SHOP
-	msgbox GoldenrodCity_GameCorner_Text_PrizeVendorHereYouGo, MSGBOX_DEFAULT
-	goto GoldenrodCity_GameCorner_PrizeRoom_EventScript_ReturnToChooseTMPrize
-	end
-
-GoldenrodCity_GameCorner_PrizeRoom_EventScript_BuyTMThunderbolt::
-	checkcoins VAR_TEMP_2
-	goto_if_lt VAR_TEMP_2, TM_THUNDERBOLT_COINS, GoldenrodCity_GameCorner_PrizeRoom_EventScript_NotEnoughCoinsForTM
-	checkitemspace ITEM_TM_THUNDERBOLT
-	goto_if_eq VAR_RESULT, FALSE, GoldenrodCity_GameCorner_PrizeRoom_EventScript_NoRoomForTM
-	removecoins TM_THUNDERBOLT_COINS
-	additem ITEM_TM_THUNDERBOLT
-	updatecoinsbox 1, 1
-	playse SE_SHOP
-	msgbox GoldenrodCity_GameCorner_Text_PrizeVendorHereYouGo, MSGBOX_DEFAULT
-	goto GoldenrodCity_GameCorner_PrizeRoom_EventScript_ReturnToChooseTMPrize
-	end
-
-GoldenrodCity_GameCorner_PrizeRoom_EventScript_BuyTMRest::
-	checkcoins VAR_TEMP_2
-	goto_if_lt VAR_TEMP_2, TM_REST_COINS, GoldenrodCity_GameCorner_PrizeRoom_EventScript_NotEnoughCoinsForTM
-	checkitemspace ITEM_TM_REST
-	goto_if_eq VAR_RESULT, FALSE, GoldenrodCity_GameCorner_PrizeRoom_EventScript_NoRoomForTM
-	removecoins TM_REST_COINS
-	additem ITEM_TM_REST
-	updatecoinsbox 1, 1
-	playse SE_SHOP
-	msgbox GoldenrodCity_GameCorner_Text_PrizeVendorHereYouGo, MSGBOX_DEFAULT
-	goto GoldenrodCity_GameCorner_PrizeRoom_EventScript_ReturnToChooseTMPrize
-	end
-
-GoldenrodCity_GameCorner_PrizeRoom_EventScript_BuyTMSwordsDance::
-	checkcoins VAR_TEMP_2
-	goto_if_lt VAR_TEMP_2, TM_SWORDS_DANCE_COINS, GoldenrodCity_GameCorner_PrizeRoom_EventScript_NotEnoughCoinsForTM
-	checkitemspace ITEM_TM75
-	goto_if_eq VAR_RESULT, FALSE, GoldenrodCity_GameCorner_PrizeRoom_EventScript_NoRoomForTM
-	removecoins TM_SWORDS_DANCE_COINS
-	additem ITEM_TM75
-	updatecoinsbox 1, 1
-	playse SE_SHOP
-	msgbox GoldenrodCity_GameCorner_Text_PrizeVendorHereYouGo, MSGBOX_DEFAULT
-	goto GoldenrodCity_GameCorner_PrizeRoom_EventScript_ReturnToChooseTMPrize
-	end
-
-GoldenrodCity_GameCorner_PrizeRoom_EventScript_BuyTMSubstitute::
-	checkcoins VAR_TEMP_2
-	goto_if_lt VAR_TEMP_2, TM_SUBSTITUTE_COINS, GoldenrodCity_GameCorner_PrizeRoom_EventScript_NotEnoughCoinsForTM
-	checkitemspace ITEM_TM90
-	goto_if_eq VAR_RESULT, FALSE, GoldenrodCity_GameCorner_PrizeRoom_EventScript_NoRoomForTM
-	removecoins TM_SUBSTITUTE_COINS
-	additem ITEM_TM90
-	updatecoinsbox 1, 1
-	playse SE_SHOP
-	msgbox GoldenrodCity_GameCorner_Text_PrizeVendorHereYouGo, MSGBOX_DEFAULT
-	goto GoldenrodCity_GameCorner_PrizeRoom_EventScript_ReturnToChooseTMPrize
-	end
-
-GoldenrodCity_GameCorner_PrizeRoom_EventScript_NotEnoughCoinsForTM::
-	msgbox GoldenrodCity_GameCorner_Text_PrizeVendorNeedMoreCoins, MSGBOX_DEFAULT
-	goto GoldenrodCity_GameCorner_PrizeRoom_EventScript_ReturnToChooseTMPrize
-	end
-
-GoldenrodCity_GameCorner_PrizeRoom_EventScript_NoRoomForTM::
-	call Common_EventScript_BagIsFull
-	goto GoldenrodCity_GameCorner_PrizeRoom_EventScript_ReturnToChooseTMPrize
-	end
-
-GoldenrodCity_GameCorner_PrizeRoom_EventScript_YouAlreadyHaveThis::
-	msgbox GoldenrodCity_GameCorner_PrizeRoom_Text_YouAlreadyHaveThis, MSGBOX_DEFAULT
-	goto GoldenrodCity_GameCorner_PrizeRoom_EventScript_ReturnToChooseTMPrize
-	end
-
-GoldenrodCity_GameCorner_PrizeRoom_EventScript_CancelTMSelect::
-	msgbox GoldenrodCity_GameCorner_Text_PrizeVendorQuit, MSGBOX_DEFAULT
-	hidecoinsbox 0, 0
+	checkitem ITEM_ROTOM_CATALOG
+	goto_if_eq VAR_RESULT, TRUE, GoldenrodCity_GameCorner_PrizeRoom_EventScript_PrizeClerkTMs_AlreadyGotCatalog
+	msgbox GoldenrodCity_GameCorner_Text_NoMoreTMs, MSGBOX_DEFAULT
+	giveitem ITEM_ROTOM_CATALOG
+	msgbox GoldenrodCity_GameCorner_Text_NoMoreTMsAfter, MSGBOX_DEFAULT
+	closemessage
 	release
 	end
 
-GoldenrodCity_GameCorner_PrizeRoom_Text_TM44:
-	.string "REST{CLEAR_TO 0x58}2,000 C.$"
+GoldenrodCity_GameCorner_PrizeRoom_EventScript_PrizeClerkTMs_AlreadyGotCatalog::
+	msgbox GoldenrodCity_GameCorner_Text_NoMoreTMsAfter, MSGBOX_DEFAULT
+	closemessage
+	release
+	end
 
-GoldenrodCity_GameCorner_PrizeRoom_Text_TM90:
-	.string "SUBSTITUTE{CLEAR_TO 0x58}2,000 C.$"
+GoldenrodCity_GameCorner_Text_NoMoreTMs:
+	.string "We cleared out our TM stock to\n"
+	.string "make room for more POKéMON!\p"
+	.string "POKé MARTS carry those TMs now.\n"
+	.string "Take this CATALOG as an apology!$"
 
-GoldenrodCity_GameCorner_PrizeRoom_Text_TM75:
-	.string "SWORDS DANCE{CLEAR_TO 0x58}3,000 C.$"
-
-GoldenrodCity_GameCorner_PrizeRoom_Text_TM13:
-	.string "ICE BEAM{CLEAR_TO 0x58}4,000 C.$"
-
-GoldenrodCity_GameCorner_PrizeRoom_Text_TM24:
-	.string "THUNDERBOLT{CLEAR_TO 0x58}4,000 C.$"
-
-GoldenrodCity_GameCorner_PrizeRoom_Text_TM35:
-	.string "FLAMETHROWER{CLEAR_TO 0x58}4,000 C.$"
+GoldenrodCity_GameCorner_Text_NoMoreTMsAfter:
+	.string "If you pick up a ROTOM from the\n"
+	.string "prize counter next to me, that\l"
+	.string "CATALOG will change its form!$"
 
 GoldenrodCity_GameCorner_PrizeRoom_Text_Cancel:
 	.string "EXIT$"
-
-GoldenrodCity_GameCorner_PrizeRoom_Text_SoYourChoiceIsTM:
-	.string "So your choice is\n"
-	.string "the {STR_VAR_1} {STR_VAR_2}?$"
-
-GoldenrodCity_GameCorner_PrizeRoom_Text_YouAlreadyHaveThis:
-	.string "You already have that item.$"
 
 GoldenrodCity_GameCorner_EventScript_PokefanM::
 	lock
