@@ -9667,37 +9667,76 @@ AI: Basic Trainer
 Mugshot: Dark Red
 Items: Super Potion
 
-Larvitar
-Level: 22
+=== TRAINER_RIVAL_CHIKORITA_3_HNS ===
+Name: {B_RIVAL_NAME}
+Class: Rival Hns
+Pic: Silver Hns
+Gender: Male
+Music: Silver
+Double Battle: No
+AI: Smart Trainer / Prediction / Try To Faint
+Mugshot: Dark Red
+Items: Hyper Potion / Full Heal
+
+Crobat @ Wacan Berry
+Level: 34
+Ability: Inner Focus
+Jolly Nature
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Cross Poison
+- Acrobatics
+- U-turn
 - Bite
-- Rock Throw
-- Screech
-- Sandstorm
 
-Remoraid
-Level: 23
+Luxray @ Magnet
+Level: 34
+Ability: Intimidate
+Jolly Nature
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Bubble Beam
-- Aurora Beam
-- Psybeam
-- Lock On
+- Thunder Fang
+- Night Slash
+- Ice Fang
+- Volt Switch
 
-Golbat
-Level: 22
+Weavile @ Never-Melt Ice
+Level: 35
+Ability: Pressure
+Jolly Nature
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Bite
-- Confuse Ray
-- Poison Sting
-- Air Cutter
+- Fake Out
+- Ice Shard
+- Feint Attack
+- Low Sweep
 
-Bayleef
-Level: 24
+Octillery @ Choice Specs
+Level: 34
+Ability: Sniper
+Quiet Nature
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Mega Drain
-- Magical Leaf
-- Tackle
-- Leech Seed
+- Octazooka
+- Fire Blast
+- Blizzard
+- Signal Beam
+
+Lucario @ Expert Belt
+Level: 35
+Ability: Inner Focus
+Naive Nature
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Force Palm
+- Bullet Punch
+- Dark Pulse
+- Bone Rush
+
+Meganium @ Big Root
+Level: 36
+Ability: Overgrow
+Modest Nature
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Giga Drain
+- Dazzling Gleam
+- Ancient Power
+- Synthesis
 
 === TRAINER_RIVAL_CHIKORITA_4_HNS ===
 Name: {B_RIVAL_NAME}
@@ -10028,37 +10067,76 @@ AI: Basic Trainer
 Mugshot: Dark Red
 Items: Super Potion
 
-Larvitar
-Level: 22
+=== TRAINER_RIVAL_CHIKORITA_3_HNS ===
+Name: {B_RIVAL_NAME}
+Class: Rival Hns
+Pic: Silver Hns
+Gender: Male
+Music: Silver
+Double Battle: No
+AI: Smart Trainer / Prediction / Try To Faint
+Mugshot: Dark Red
+Items: Hyper Potion / Full Heal
+
+Crobat @ Wacan Berry
+Level: 34
+Ability: Inner Focus
+Jolly Nature
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Cross Poison
+- Acrobatics
+- U-turn
 - Bite
-- Rock Throw
-- Screech
-- Sandstorm
 
-Weepinbell
-Level: 23
+Luxray @ Magnet
+Level: 34
+Ability: Intimidate
+Jolly Nature
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Razor Leaf
-- Growth
-- Sleep Powder
-- Stun Spore
+- Thunder Fang
+- Night Slash
+- Ice Fang
+- Volt Switch
 
-Golbat
-Level: 22
+Weavile @ Never-Melt Ice
+Level: 35
+Ability: Pressure
+Jolly Nature
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Bite
-- Confuse Ray
-- Poison Sting
-- Air Cutter
+- Fake Out
+- Ice Shard
+- Feint Attack
+- Low Sweep
 
-Quilava
-Level: 24
+Octillery @ Choice Specs
+Level: 34
+Ability: Sniper
+Quiet Nature
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Flame Wheel
-- Dig
-- Quick Attack
-- Smokescreen
+- Octazooka
+- Fire Blast
+- Blizzard
+- Signal Beam
+
+Lucario @ Expert Belt
+Level: 35
+Ability: Inner Focus
+Naive Nature
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Force Palm
+- Bullet Punch
+- Dark Pulse
+- Bone Rush
+
+Typhlosion-Hisui @ Spell Tag
+Level: 36
+Ability: Blaze
+Timid Nature
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Lava Plume
+- Hex
+- Will-O-Wisp
+- Extrasensory
 
 === TRAINER_RIVAL_CYNDAQUIL_4_HNS ===
 Name: {B_RIVAL_NAME}
@@ -10389,37 +10467,76 @@ AI: Basic Trainer
 Mugshot: Dark Red
 Items: Super Potion
 
-Larvitar
-Level: 22
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Bite
-- Rock Throw
-- Screech
-- Sandstorm
+=== TRAINER_RIVAL_CHIKORITA_3_HNS ===
+Name: {B_RIVAL_NAME}
+Class: Rival Hns
+Pic: Silver Hns
+Gender: Male
+Music: Silver
+Double Battle: No
+AI: Smart Trainer / Prediction / Try To Faint
+Mugshot: Dark Red
+Items: Hyper Potion / Full Heal
 
-Houndour
-Level: 23
+Crobat @ Wacan Berry
+Level: 34
+Ability: Inner Focus
+Jolly Nature
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Ember
+- Cross Poison
+- Acrobatics
+- U-turn
 - Bite
-- Smog
-- Roar
 
-Golbat
-Level: 22
+Luxray @ Magnet
+Level: 34
+Ability: Intimidate
+Jolly Nature
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Bite
-- Confuse Ray
-- Poison Sting
-- Air Cutter
+- Thunder Fang
+- Night Slash
+- Ice Fang
+- Volt Switch
 
-Croconaw
-Level: 24
+Weavile @ Never-Melt Ice
+Level: 35
+Ability: Pressure
+Jolly Nature
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Bite
-- Ice Punch
-- Bubble Beam
-- Mud Slap
+- Fake Out
+- Ice Shard
+- Feint Attack
+- Low Sweep
+
+Octillery @ Choice Specs
+Level: 34
+Ability: Sniper
+Quiet Nature
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Octazooka
+- Fire Blast
+- Blizzard
+- Signal Beam
+
+Lucario @ Expert Belt
+Level: 35
+Ability: Inner Focus
+Naive Nature
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Force Palm
+- Bullet Punch
+- Dark Pulse
+- Bone Rush
+
+Feraligatr @ Mystic Water
+Level: 36
+Ability: Torrent
+Adamant Nature
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Waterfall
+- Crunch
+- Ice Fang
+- Aqua Jet
 
 === TRAINER_RIVAL_TOTODILE_4_HNS ===
 Name: {B_RIVAL_NAME}
