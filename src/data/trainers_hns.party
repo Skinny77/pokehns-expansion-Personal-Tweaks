@@ -9688,20 +9688,8 @@ Pic: Silver Hns
 Gender: Male
 Music: Silver
 Double Battle: No
-AI: Basic Trainer
-Mugshot: Dark Red
-Items: Super Potion
-
-=== TRAINER_RIVAL_CHIKORITA_3_HNS ===
-Name: {B_RIVAL_NAME}
-Class: Rival Hns
-Pic: Silver Hns
-Gender: Male
-Music: Silver
-Double Battle: No
 AI: Smart Trainer / Prediction / Try To Faint
 Mugshot: Dark Red
-Items: Hyper Potion / Full Heal
 
 Crobat @ Wacan Berry
 Level: 34
@@ -10081,17 +10069,6 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Mud Shot
 - Flame Charge
 
-=== TRAINER_RIVAL_CYNDAQUIL_3_HNS ===
-Name: {B_RIVAL_NAME}
-Class: Rival Hns
-Pic: Silver Hns
-Gender: Male
-Music: Silver
-Double Battle: No
-AI: Basic Trainer
-Mugshot: Dark Red
-Items: Super Potion
-
 === TRAINER_RIVAL_CHIKORITA_3_HNS ===
 Name: {B_RIVAL_NAME}
 Class: Rival Hns
@@ -10101,7 +10078,6 @@ Music: Silver
 Double Battle: No
 AI: Smart Trainer / Prediction / Try To Faint
 Mugshot: Dark Red
-Items: Hyper Potion / Full Heal
 
 Crobat @ Wacan Berry
 Level: 34
@@ -10481,17 +10457,6 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Bite
 - Dig
 
-=== TRAINER_RIVAL_TOTODILE_3_HNS ===
-Name: {B_RIVAL_NAME}
-Class: Rival Hns
-Pic: Silver Hns
-Gender: Male
-Music: Silver
-Double Battle: No
-AI: Basic Trainer
-Mugshot: Dark Red
-Items: Super Potion
-
 === TRAINER_RIVAL_CHIKORITA_3_HNS ===
 Name: {B_RIVAL_NAME}
 Class: Rival Hns
@@ -10501,7 +10466,6 @@ Music: Silver
 Double Battle: No
 AI: Smart Trainer / Prediction / Try To Faint
 Mugshot: Dark Red
-Items: Hyper Potion / Full Heal
 
 Crobat @ Wacan Berry
 Level: 34
