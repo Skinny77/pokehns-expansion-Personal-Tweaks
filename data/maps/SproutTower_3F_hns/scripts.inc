@@ -108,7 +108,7 @@ SproutTower_3F_EventScript_SageLi::
 	closemessage
 	trainerbattle_no_intro TRAINER_LI_HNS, SproutTower_Text_SageLi_Beaten
 	msgbox SproutTower_Text_SageLi_TakeFlash, MSGBOX_DEFAULT
-	giveitem ITEM_HM_FLASH
+	giveitem ITEM_EVIOLITE
 	setflag FLAG_RECEIVED_HM_FLASH
 	msgbox SproutTower_Text_SageLi_FlashExplain, MSGBOX_DEFAULT
 	closemessage
@@ -163,7 +163,7 @@ SproutTower_3F_Movement_EscapeRope:
 SproutTower_Text_ElderLecturesRival:
 	.string "ELDER: You are indeed skilled\n"
 	.string "as a trainer.\p"
-	.string "As promised, here is your HM.\p"
+	.string "As promised, here is your ITEM.\p"
 	.string "But let me say this: You should\n"
 	.string "treat your POKéMON better.\p"
 	.string "The way you battle is far too\n"
@@ -173,7 +173,7 @@ SproutTower_Text_ElderLecturesRival:
 SproutTower_Text_RivalOnlyCaresStrong:
 	.string "…\n"
 	.string "…Humph!\p"
-	.string "He claims to be the ELDER but\n"
+	.string "He claims to be wise but\n"
 	.string "he's weak.\p"
 	.string "It stands to reason.\p"
 	.string "I'd never lose to fools who babble\n"
@@ -201,15 +201,16 @@ SproutTower_Text_SageLi_Beaten:
 	.string "Ah, excellent!$"
 
 SproutTower_Text_SageLi_TakeFlash:
-	.string "You and your POKéMON should\n"
-	.string "have no problem using this move.\p"
-	.string "Take this FLASH HM.$"
+	.string "You and your POKéMON move as\n"
+	.string "one. That faith is real power.\p"
+	.string "Take this EVIOLITE.$"
 
 SproutTower_Text_SageLi_FlashExplain:
-	.string "FLASH illuminates even the\n"
-	.string "darkest of all places.\p"
-	.string "But to use it out of battle, you\n"
-	.string "need the BADGE from VIOLET's GYM.$"
+	.string "EVIOLITE shields POKéMON that\n"
+	.string "have not yet fully evolved.\p"
+	.string "Remember, strength is not found\n"
+	.string "in brute force, but in the bond\l"
+	.string "you share with your POKéMON.$"
 
 SproutTower_Text_SageLi_AfterBattle:
 	.string "I hope you learn and grow from\n"
