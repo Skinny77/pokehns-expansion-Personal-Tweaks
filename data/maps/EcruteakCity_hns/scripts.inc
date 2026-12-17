@@ -5,6 +5,8 @@ EcruteakCity_hns_MapScripts::
 
 EcruteakCity_OnTransition::
 	callnative SetTimeBasedEncounters
+	setweather WEATHER_NONE
+	doweather
 	end
 
 EcruteakCity_Test_Lugia::
