@@ -2917,7 +2917,6 @@ static void SetPartyMonFieldSelectionActions(struct Pokemon *mons, u8 slotId)
 {
     u8 i, j;
     bool32 hasFlyAlready = FALSE;
-    bool32 hasFlashAlready = FALSE;
     u8 numFieldMoves = 0;
     u8 maxFieldMoves = MAX_MON_MOVES;
 
@@ -2943,22 +2942,15 @@ static void SetPartyMonFieldSelectionActions(struct Pokemon *mons, u8 slotId)
                 {
                     if (FieldMove_GetMoveId(j) == MOVE_FLY)
                         hasFlyAlready = TRUE;
-                    if (FieldMove_GetMoveId(j) == MOVE_FLASH)
-                        hasFlashAlready = TRUE;
                     AppendToList(sPartyMenuInternal->actions, &sPartyMenuInternal->numActions, j + MENU_FIELD_MOVES);
                     numFieldMoves++;
                     break;
                 }
             }
         }
-        if (CheckBagHasItem(ITEM_HM02, 1) && numFieldMoves < maxFieldMoves && !hasFlyAlready)
+        if (FlagGet(FLAG_BADGE01_GET) && numFieldMoves < maxFieldMoves && !hasFlyAlready)
         {
             AppendToList(sPartyMenuInternal->actions, &sPartyMenuInternal->numActions, FIELD_MOVE_FLY + MENU_FIELD_MOVES);
-            numFieldMoves++;
-        }
-        if (CheckBagHasItem(ITEM_HM05, 1) && numFieldMoves < maxFieldMoves && !hasFlashAlready)
-        {
-            AppendToList(sPartyMenuInternal->actions, &sPartyMenuInternal->numActions, FIELD_MOVE_FLASH + MENU_FIELD_MOVES);
             numFieldMoves++;
         }
     }
@@ -2979,15 +2971,10 @@ static void SetPartyMonFieldSelectionActions(struct Pokemon *mons, u8 slotId)
                 }
             }
         }
-        if (numFieldMoves < maxFieldMoves && CanLearnTeachableMove(GetMonData(&mons[slotId], MON_DATA_SPECIES), MOVE_FLY))
+        if (FlagGet(FLAG_BADGE01_GET) && numFieldMoves < maxFieldMoves
+         && CanLearnTeachableMove(GetMonData(&mons[slotId], MON_DATA_SPECIES), MOVE_FLY))
         {
             AppendToList(sPartyMenuInternal->actions, &sPartyMenuInternal->numActions, FIELD_MOVE_FLY + MENU_FIELD_MOVES);
-            numFieldMoves++;
-        }
-        if (numFieldMoves < maxFieldMoves && CheckBagHasItem(ITEM_HM05, 1)
-         && CanLearnTeachableMove(GetMonData(&mons[slotId], MON_DATA_SPECIES), MOVE_FLASH))
-        {
-            AppendToList(sPartyMenuInternal->actions, &sPartyMenuInternal->numActions, FIELD_MOVE_FLASH + MENU_FIELD_MOVES);
             numFieldMoves++;
         }
     }
