@@ -5,8 +5,10 @@ BurnedTower_1F_hns_MapScripts::
 	map_script MAP_SCRIPT_ON_RESUME, SetTimeEncounters
 	.byte 0
 
-BurnedTower_1F_OnTransition: 
+BurnedTower_1F_OnTransition:
 	callnative SetTimeBasedEncounters
+	setweather WEATHER_VOLCANIC_ASH
+	doweather
 	end
 
 BurnedTower_1F_OnLoad::
