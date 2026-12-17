@@ -6,6 +6,8 @@ BurnedTower_B1F_hns_MapScripts::
 
 BurnedTower_B1F_OnTransition: 
 	callnative SetTimeBasedEncounters
+	setweather WEATHER_SHADE
+	doweather
 	end
 
 BurnedTower_B1F_OnFrame::
