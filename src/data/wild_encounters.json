@@ -38970,7 +38970,7 @@
           "fishing_mons": {
             "encounter_rate": 30,
             "mons": [
-              { "min_level": 12, "max_level": 15, "species": "SPECIES_GOLDEEN" },
+              { "min_level": 12, "max_level": 15, "species": "SPECIES_CHINCHOU" },
               { "min_level": 12, "max_level": 15, "species": "SPECIES_CORPHISH" },
               { "min_level": 16, "max_level": 20, "species": "SPECIES_SLOWPOKE" },
               { "min_level": 16, "max_level": 20, "species": "SPECIES_CHINCHOU" },
@@ -39016,7 +39016,7 @@
           "fishing_mons": {
             "encounter_rate": 30,
             "mons": [
-              { "min_level": 12, "max_level": 15, "species": "SPECIES_GOLDEEN" },
+              { "min_level": 12, "max_level": 15, "species": "SPECIES_CHINCHOU" },
               { "min_level": 12, "max_level": 15, "species": "SPECIES_CORPHISH" },
               { "min_level": 16, "max_level": 20, "species": "SPECIES_SLOWPOKE" },
               { "min_level": 16, "max_level": 20, "species": "SPECIES_CHINCHOU" },
