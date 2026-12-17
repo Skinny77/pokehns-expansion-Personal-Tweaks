@@ -7586,41 +7586,66 @@ Music: Hg Boy 1
 Double Battle: No
 AI: Basic Trainer
 Mugshot: Purple
-Items: Super Potion / Super Potion
 
-Haunter
+Drapion @ Life Orb
+Level: 41
+Ability: Sniper
+Jolly Nature
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Knock Off
+- Poison Jab
+- Ice Fang
+- Earthquake
+
+Jellicent @ Mystic Water
+Level: 40
+Ability: Water Absorb
+Modest Nature
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Surf
+- Shadow Ball
+- Ice Beam
+- Energy Ball
+
+Ceruledge @ Charcoal
+Level: 40
+Ability: Flash Fire
+Adamant Nature
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Bitter Blade
+- Shadow Sneak
+- Close Combat
+- X-Scissor
+
+Dusknoir @ Assault Vest
+Level: 41
+Ability: Pressure
+Adamant Nature
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Poltergeist
+- Drain Punch
+- Ice Punch
+- Shadow Sneak
+
+Mismagius @ Covert Cloak
+Level: 41
 Ability: Levitate
-Level: 24
+Timid Nature
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Hypnosis
-- Nightmare
-- Curse
-- Night Shade
+- Dazzling Gleam
+- Shadow Ball
+- Energy Ball
+- Mystical Fire
 
-Stantler
-Level: 23
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Swift
-- Hypnosis
-- Nightmare
-- Leer
-
-Misdreavus
-Level: 24
+Gengar @ Shuca Berry
+Level: 42
+Ability: Cursed Body
+Timid Nature
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Shadow Ball
-- Pain Split
-- Perish Song
-- Psywave
-
-Gengar @ Sitrus Berry
-Ability: Levitate
-Level: 25
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Hypnosis
-- Shadow Ball
-- Mean Look
-- Dream Eater
+- Sludge Bomb
+- Dazzling Gleam
+- Focus Blast
 
 === TRAINER_MORTY_2_HNS ===
 Name: MORTY
