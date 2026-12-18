@@ -208,3 +208,70 @@ GoldenrodCity_Gym_Text_GymGuideWin:
     .string "own GYM without earning it.\p"
     .string "Keep that momentum going!$"
 
+GoldenrodCity_Gym_Text_WhitneyBefore:
+    .string "I'm WHITNEY, Goldenrod's GYM\n"
+    .string "LEADER.\p"
+    .string "So many trainers walk in here\n"
+    .string "expecting a clean sweep against\l"
+    .string "a bunch of cutesy-wootsy POKéMON.\p"
+    .string "If you're expecting soft and\n"
+    .string "cuddly, I'll gladly open your eyes\l"
+    .string "to the true versatility and\l"
+    .string "adaptability of NORMAL-types.\p"
+    .string "Prepare yourself-you're in for\n"
+    .string "a nasty surprise!$"
+
+GoldenrodCity_Gym_Text_WhitneyShouldntBeSoSerious:
+    .string "Wait… what?\p"
+    .string "No way. You actually got through\n"
+    .string "all of them.$"
+
+GoldenrodCity_Gym_Text_WhitneyYouMeanie:
+    .string "I… I don't believe it.\p"
+    .string "Excuse me, I just need a minute.$"
+
+GoldenrodCity_Gym_Text_WhitneyWhatDoYouWant:
+    .string "Okay. Phew-alright, I'm good.\p"
+    .string "Sorry about that. I haven't lost\n"
+    .string "at home in a long time, and you\l"
+    .string "completely knocked me off my game.\p"
+    .string "You earned this fair and square.\n"
+    .string "Here's the PLAINBADGE.$"
+
+GoldenrodCity_Gym_Text_PlayerReceivedPlainBadge:
+    .string "{PLAYER} received PLAINBADGE.$"
+
+GoldenrodCity_Gym_Text_WhitneyPlainBadge:
+    .string "PLAINBADGE lets your POKéMON use\n"
+    .string "STRENGTH outside of battle.\p"
+    .string "It also boosts your POKéMON's\n"
+    .string "DEFENSE.\p"
+    .string "Oh, and take this too!$"
+
+GoldenrodCity_Gym_Text_WhitneyAttract:
+    .string "It's ATTRACT!\p"
+    .string "People laugh it off as a silly\n"
+    .string "gimmick, right up until it locks\l"
+    .string "down their best POKéMON.\p"
+    .string "Use it smartly and it'll win you\n"
+    .string "battles you had no business\l"
+    .string "winning.$"
+
+GoldenrodCity_Gym_Text_WhitneyGoodCry:
+    .string "Don't think I'm going to forget\n"
+    .string "that match.\p"
+    .string "Go take on the rest of Johto-I'll\n"
+    .string "be waiting when you want a rematch!$"
+
+GoldenrodCity_Gym_Text_WhitneyRematch:
+    .string "Look who's Johto's CHAMPION!\n"
+    .string "Honestly, I saw it coming after\l"
+    .string "what you did to me.\p"
+    .string "I've been tweaking my team ever\n"
+    .string "since. Ready to see if you can\l"
+    .string "beat me twice?$"
+
+GoldenrodCity_Gym_Text_WhitneyRematchDefeat:
+    .string "Still got my number, huh?\n"
+    .string "Great match, CHAMPION!$"
+
