@@ -152,7 +152,7 @@ GoldenrodCity_Gym_Text_LassBridgetAfter:
     .string "Back to the drawing board!$"
 
 GoldenrodCity_Gym_Text_BridgetWhitneyCries:
-    .string "Hold on—you actually beat her?\p"
+    .string "Hold on-you actually beat her?\p"
     .string "Give her a second to breathe.\n"
     .string "She hasn't lost a home match\l"
     .string "in months.\p"
