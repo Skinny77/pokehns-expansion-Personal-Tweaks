@@ -1727,9 +1727,15 @@ Music: Hg Girl 1
 Double Battle: No
 AI: Check Bad Move
 
-Meowth
-Level: 18
+Persian @ Cheri Berry
+Ability: Technician
+Jolly Nature
+Level: 22
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+- Body Slam
+- Fake Out
+- Iron Tail
+- Aerial Ace
 
 === TRAINER_JULIE_HNS ===
 Name: JULIE
