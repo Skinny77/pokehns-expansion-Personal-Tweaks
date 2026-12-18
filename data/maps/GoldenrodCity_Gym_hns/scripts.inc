@@ -178,15 +178,15 @@ GoldenrodCity_Gym_Text_BeautyVictoriaAfter:
 GoldenrodCity_Gym_Text_BeautySamanthaSeen:
     .string "You brought a FIGHTING-type?\n"
     .string "Cute. You're not the first.\p"
-    .string "I built my moveset for people who\n"
+    .string "I built a strategy for people who\n"
     .string "think one type beats everything.$"
 
 GoldenrodCity_Gym_Text_BeautySamanthaBeaten:
-    .string "Tch… MEOWTH, you fought well.\n"
+    .string "Tch… PERSIAN, you fought well.\n"
     .string "We just got outplayed.$"
 
 GoldenrodCity_Gym_Text_BeautySamanthaAfter:
-    .string "I taught MEOWTH moves for taking\n"
+    .string "I taught PERSIAN moves for taking\n"
     .string "on any type.\p"
     .string "Guess I still have a few blind\n"
     .string "spots to patch up.$"
