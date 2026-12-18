@@ -58,32 +58,13 @@ Text_CantCut:
 	.string "This tree looks like it can be\n"
 	.string "CUT down!$"
 
-@ Use rock smash from party menu
-EventScript_UseRockSmash::
-	lockall
-	goto EventScript_RockSmashCommon
-
 @ Interact with smashable rock
 EventScript_RockSmash::
 	lockall
-	checkpartymove MOVE_ROCK_SMASH
-	goto_if_unset FLAG_BADGE01_GET, EventScript_CantSmashRock
-	goto_if_unset FLAG_RECEIVED_HM_ROCK_SMASH, EventScript_CantSmashRock
-	goto_if_eq VAR_RESULT, PARTY_SIZE, EventScript_CantSmashRock
-	bufferpartymonnick STR_VAR_1, VAR_RESULT
-	setfieldeffectargument 0, VAR_RESULT
-	bufferpartymonnick STR_VAR_1, VAR_RESULT
-	buffermovename STR_VAR_2, MOVE_ROCK_SMASH
-	@msgbox Text_WantToSmash, MSGBOX_YESNO
-	@goto_if_eq VAR_RESULT, NO, EventScript_CancelSmash
-	msgbox Text_MonUsedFieldMove, MSGBOX_DEFAULT
-	closemessage
+	goto EventScript_RockSmashCommon
 EventScript_RockSmashCommon:
 	@ check if follower should use the field move
 	isfollowerfieldmoveuser VAR_0x8004
-	@setfieldeffectargument 3, VAR_0x8004 @ skip pose if so
-	@dofieldeffect FLDEFF_USE_ROCK_SMASH
-	@waitstate
 EventScript_SmashRock:: @ fallthrough
 	setflag FLAG_SAFE_FOLLOWER_MOVEMENT
 	call_if_eq VAR_0x8004, TRUE, EventScript_FollowerFieldMove
@@ -108,13 +89,7 @@ EventScript_SmashRock:: @ fallthrough
 @ Interact with headbutt tree
 EventScript_Headbutt::
 	lockall
-	goto_if_unset FLAG_GET_HEADBUTT, EventScript_CantHeadbuttTree
-	checkpartymove MOVE_HEADBUTT
-	goto_if_eq VAR_RESULT, PARTY_SIZE, EventScript_CantHeadbuttTree
-	bufferpartymonnick STR_VAR_1, VAR_RESULT
-	setfieldeffectargument 0, VAR_RESULT
-	msgbox Text_MonUsedHeadbutt, MSGBOX_DEFAULT
-	closemessage
+	goto EventScript_HeadbuttCommon
 EventScript_HeadbuttCommon:
 	@ check if follower should use the field move
 	isfollowerfieldmoveuser VAR_0x8004
@@ -125,11 +100,10 @@ EventScript_HeadbuttTree:: @ fallthrough
 	playse SE_M_HEADBUTT
 	waitmovement 0
 	special RockSmashWildEncounter
-	goto EventScript_EndHeadbutt
+	goto_if_eq VAR_RESULT, FALSE, EventScript_EndHeadbutt
 	waitstate
 	releaseall
 	end
-
 
 Movement_HeadbuttTree:
 	rock_smash_break
