@@ -57,7 +57,7 @@ static bool32 IsFieldMoveUnlocked_Surf(void)
 static bool32 IsFieldMoveUnlocked_Fly(void)
 {
     if (IS_HNS)
-        return FlagGet(FLAG_BADGE05_GET);
+        return FlagGet(FLAG_BADGE01_GET);
     if (IS_FRLG)
         return FlagGet(FLAG_BADGE03_GET);
 
