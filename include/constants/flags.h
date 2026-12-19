@@ -57,7 +57,7 @@
 
 #else
 
-#define FLAG_INFINITE_REPEL  0x22 // Toggles Infinite Repel key item on/off
+#define FLAG_UNUSED_0x022    0x22 // Unused Flag
 #define FLAG_UNUSED_0x023    0x23 // Unused Flag
 #define FLAG_UNUSED_0x024    0x24 // Unused Flag
 #define FLAG_UNUSED_0x025    0x25 // Unused Flag
