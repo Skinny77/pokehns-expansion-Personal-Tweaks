@@ -7237,14 +7237,14 @@ IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
 - Night Shade
 - Roost
 
-Taillow @ Flame Orb
+Staravia @ Sharp Beak
 Level: 14
-Ability: Guts
+Ability: Intimidate
 IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
-- Aerial Ace
+- Wing Attack
 - Quick Attack
 - Roost
-- Protect
+- Pluck
 
 Murkrow @ Black Glasses
 Level: 14
@@ -7474,13 +7474,13 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Thunder Fang
 - Aerial Ace
 
-Staravia @ Eviolite
+Swellow @ Toxic Orb
 Level: 29
-Ability: Intimidate
+Ability: Guts
 Jolly Nature
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- U-turn
-- Roost
+- Protect
+- Quick Attack
 - Aerial Ace
 - Steel Wing
 
@@ -7494,16 +7494,6 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Thunder Wave
 - Disarming Voice
 
-Bibarel @ Mystic Water
-Level: 29
-Ability: Unaware
-Quiet Nature
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Aqua Jet
-- Water Pulse
-- Rain Dance
-- Thunder
-
 Zoroark-Hisui @ Spell Tag
 Level: 30
 Ability: Illusion
@@ -7513,6 +7503,16 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Bitter Malice
 - Swift
 - Sludge Bomb
+
+Lopunny @ Muscle Band
+Level: 29
+Ability: Limber
+Jolly Nature
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Jump Kick
+- Return
+- Shock Wave
+- Payback
 
 Miltank @ Lum Berry
 Level: 30
