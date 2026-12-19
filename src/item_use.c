@@ -19,7 +19,7 @@
 #include "field_screen_effect.h"
 #include "field_weather.h"
 #include "fishing.h"
-#include "constants/flags.h"
+#include "constants/flags_hns.h"
 #include "fldeff.h"
 #include "follower_npc.h"
 #include "item.h"
