@@ -19,6 +19,7 @@
 #include "field_screen_effect.h"
 #include "field_weather.h"
 #include "fishing.h"
+#include "constants/flags.h"
 #include "fldeff.h"
 #include "follower_npc.h"
 #include "item.h"
@@ -1023,6 +1024,25 @@ void HandleUseExpiredRepel(struct ScriptContext *ctx)
 #if VAR_LAST_REPEL_LURE_USED != 0
     VarSet(VAR_REPEL_STEP_COUNT, GetItemHoldEffectParam(VarGet(VAR_LAST_REPEL_LURE_USED)));
 #endif
+}
+
+static const u8 sText_InfiniteRepelOn[] = _("The INFIN. REPEL is now ON.\nWeak Pokémon will be repelled.");
+static const u8 sText_InfiniteRepelOff[] = _("The INFIN. REPEL is now OFF.");
+
+void ItemUseOutOfBattle_InfiniteRepel(u8 taskId)
+{
+    if (FlagGet(FLAG_INFINITE_REPEL))
+    {
+        FlagClear(FLAG_INFINITE_REPEL);
+        PlaySE(SE_SELECT);
+        DisplayItemMessage(taskId, FONT_NORMAL, sText_InfiniteRepelOff, CloseItemMessage);
+    }
+    else
+    {
+        FlagSet(FLAG_INFINITE_REPEL);
+        PlaySE(SE_REPEL);
+        DisplayItemMessage(taskId, FONT_NORMAL, sText_InfiniteRepelOn, CloseItemMessage);
+    }
 }
 
 void ItemUseOutOfBattle_Lure(u8 taskId)
