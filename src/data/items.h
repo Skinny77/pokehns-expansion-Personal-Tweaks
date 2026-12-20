@@ -2308,7 +2308,7 @@ const struct ItemInfo gItemsInfo[] =
     [ITEM_REPEL] =
     {
         .name = ITEM_NAME("REPEL"),
-        .price = (I_PRICE >= GEN_7) ? 400 : 350,
+        .price = 10,
         .holdEffectParam = 100,
         .description = COMPOUND_STRING(
             "Repels weak wild\n"
@@ -2326,7 +2326,7 @@ const struct ItemInfo gItemsInfo[] =
     [ITEM_SUPER_REPEL] =
     {
         .name = ITEM_NAME("SUPER REPEL"),
-        .price = (I_PRICE >= GEN_7) ? 700 : 500,
+        .price = 20,
         .holdEffectParam = 200,
         .description = COMPOUND_STRING(
             "Repels weak wild\n"
@@ -2344,7 +2344,7 @@ const struct ItemInfo gItemsInfo[] =
     [ITEM_MAX_REPEL] =
     {
         .name = ITEM_NAME("MAX REPEL"),
-        .price = (I_PRICE >= GEN_7) ? 900 : 700,
+        .price = 25,
         .holdEffectParam = 250,
         .description = COMPOUND_STRING(
             "Repels weak wild\n"
