@@ -9233,13 +9233,6 @@ const struct ItemInfo gItemsInfo[] =
     [ITEM_METAL_COAT] =
     {
         .name = ITEM_NAME("METAL COAT"),
-        //#if I_PRICE >= GEN_9
-        //    .price = 3000,
-        //#elif I_PRICE >= GEN_7
-        //    .price = 2000,
-        //#else
-        //    .price = 100,
-        //#endif
         .price = 20000,
         .holdEffect = HOLD_EFFECT_TYPE_POWER,
         .holdEffectParam = TYPE_BOOST_PARAM,
@@ -9825,13 +9818,7 @@ const struct ItemInfo gItemsInfo[] =
     [ITEM_KINGS_ROCK] =
     {
         .name = ITEM_NAME("KING'S ROCK"),
-    #if I_PRICE >= GEN_9
         .price = 10000,
-    #elif I_PRICE >= GEN_7
-        .price = 5000,
-    #else
-        .price = 100,
-    #endif
         .holdEffect = HOLD_EFFECT_FLINCH,
         .holdEffectParam = 10,
         .description = sKingsRockDesc,
