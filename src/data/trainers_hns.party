@@ -7721,41 +7721,69 @@ Pic: Leader Pryce Hns
 Gender: Male
 Music: Hg Boy 1
 Double Battle: No
-AI: Basic Trainer
+AI: Smart Trainer / Prediction / Try To Faint
 Mugshot: Light Blue
 Items: Super Potion / Super Potion
 
-Dewgong
-Level: 31
+Walrein @ Red Card
+Level: 48
+Ability: Ice Body
+Impish Nature
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Aqua Ring
-- Aurora Beam
-- Rain Dance
-- Aqua Jet
+- Blizzard
+- Surf
+- Body Slam
+- Earthquake
 
-Sneasel
-Level: 32
+Mr. Rime @ Choice Specs
+Level: 48
+Ability: Ice Body
+Modest Nature
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Faint Attack
-- Metal Claw
-- Hone Claws
+- Psychic
+- Dazzling Gleam
+- Focus Blast
+- Shadow Ball
+
+Froslass @ Bright Powder
+Level: 48
+Ability: Snow Cloak
+Timid Nature
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Will-O-Wisp
+- Draining Kiss
+- Icy Wind
+- Destiny Bond
+
+Ninetales-Alola @ Babiri Berry
+Level: 49
+Ability: Snow Warning
+Timid Nature
+IVs: 31 HP / 30 Atk / 31 Def / 30 SpA / 31 SpD / 30 Spe
+- Blizzard
+- Moonblast
+- Freeze-Dry
+- Hidden Power Fire
+
+Lapras @ Leftovers
+Level: 49
+Ability: Shell Armor
+Adamant Nature
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Waterfall
+- Earthquake
+- Dragon Dance
 - Avalanche
 
-Jynx
-Level: 31
+Mamoswine @ Loaded Dice
+Level: 50
+Ability: Thick Fat
+Adamant Nature
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Ice Punch
-- Psychic
-- Rain Dance
-- Lovely Kiss
-
-Piloswine @ Sitrus Berry
-Level: 33
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Headbutt
 - Earthquake
-- Ancient Power
-- Ice Fang
+- Icicle Spear
+- Ice Shard
+- Smack Down
 
 === TRAINER_PRYCE_2_HNS ===
 Name: PRYCE
