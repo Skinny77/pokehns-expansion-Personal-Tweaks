@@ -68,10 +68,16 @@ MahoganyTown_Gym_EventScript_Pryce::
 	lock
 	faceplayer
 	goto_if_set FLAG_DEFEATED_MAHOGANY_TOWN_GYM, MahoganyTown_Gym_EventScript_Pryce_Defeated
+	goto_if_unset FLAG_BADGE04_GET, MahoganyTown_Gym_EventScript_Pryce_NotReady
 	msgbox MahoganyTown_Gym_Text_PryceIntro, MSGBOX_DEFAULT
-	goto_if_set FLAG_DEFEATED_OLIVINE_CITY_GYM, MahoganyTown_Gym_EventScript_OlivineCheckCianwood
-	goto_if_set FLAG_DEFEATED_CIANWOOD_GYM, MahoganyTown_Gym_EventScript_CianwoodCheckOlivine
-	goto MahoganyTown_Gym_EventScript_Pryce_Battle1
+	trainerbattle_no_intro TRAINER_PRYCE_1_HNS, MahoganyTown_Gym_Text_PryceImpressed
+	goto MahoganyTown_Gym_EventScript_PryceVictory
+
+MahoganyTown_Gym_EventScript_Pryce_NotReady::
+	msgbox MahoganyTown_Gym_Text_PryceNotReady, MSGBOX_DEFAULT
+	closemessage
+	release
+	end
 
 MahoganyTown_Gym_EventScript_PryceVictory::
 	message MahoganyTown_Gym_Text_ReceivedBadge
@@ -80,47 +86,33 @@ MahoganyTown_Gym_EventScript_PryceVictory::
 	msgbox MahoganyTown_Gym_Text_GlacierBadgeSpeech, MSGBOX_DEFAULT
 	setflag FLAG_BADGE07_GET
 	setflag FLAG_DEFEATED_MAHOGANY_TOWN_GYM
-    addvar VAR_NUM_BADGES, 1
+	addvar VAR_NUM_BADGES, 1
 	setvar VAR_0x8008, 7
 	call Common_EventScript_SetGymTrainers_hns
 	giveitem ITEM_TM_HAIL
 	msgbox MahoganyTown_Gym_Text_HailSpeech, MSGBOX_DEFAULT
 	setvar VAR_MAHOGANY_TOWN_STATE, 15
-    setrespawn HEAL_LOCATION_MAHOGANY_TOWN_HNS
-    call_if_eq VAR_NUM_BADGES, 7, MahoganyTown_Gym_EventScript_SetupElmRocketCall
+	setrespawn HEAL_LOCATION_MAHOGANY_TOWN_HNS
+	call_if_eq VAR_NUM_BADGES, 7, MahoganyTown_Gym_EventScript_SetupElmRocketCall
 	closemessage
 	release
 	end
 
 MahoganyTown_Gym_EventScript_SetupElmRocketCall::
-    setvar VAR_TRIGGER_ELM_ROCKET_CALL, 1
-    return
-
-MahoganyTown_Gym_EventScript_OlivineCheckCianwood::
-	goto_if_set FLAG_DEFEATED_CIANWOOD_GYM, MahoganyTown_Gym_EventScript_Pryce_Battle3
-	goto MahoganyTown_Gym_EventScript_Pryce_Battle2
-
-MahoganyTown_Gym_EventScript_CianwoodCheckOlivine::
-	goto_if_set FLAG_DEFEATED_OLIVINE_CITY_GYM, MahoganyTown_Gym_EventScript_Pryce_Battle3
-	goto MahoganyTown_Gym_EventScript_Pryce_Battle2
-	
-MahoganyTown_Gym_EventScript_Pryce_Battle1::
-	trainerbattle_no_intro TRAINER_PRYCE_1_HNS, MahoganyTown_Gym_Text_PryceImpressed
-	goto MahoganyTown_Gym_EventScript_PryceVictory
-
-MahoganyTown_Gym_EventScript_Pryce_Battle2::
-	trainerbattle_no_intro TRAINER_PRYCE_1_2_HNS, MahoganyTown_Gym_Text_PryceImpressed
-	goto MahoganyTown_Gym_EventScript_PryceVictory
-
-MahoganyTown_Gym_EventScript_Pryce_Battle3::
-	trainerbattle_no_intro TRAINER_PRYCE_1_3_HNS, MahoganyTown_Gym_Text_PryceImpressed
-	goto MahoganyTown_Gym_EventScript_PryceVictory
+	setvar VAR_TRIGGER_ELM_ROCKET_CALL, 1
+	return
 
 MahoganyTown_Gym_EventScript_Pryce_Defeated::
 	msgbox MahoganyTown_Gym_Text_CherishPokemon, MSGBOX_DEFAULT
 	closemessage
 	release
 	end
+
+MahoganyTown_Gym_Text_PryceNotReady:
+	.string "You do not yet carry the badge\n"
+	.string "of ECRUTEAK.\p"
+	.string "Return when you have proven\n"
+	.string "yourself against MORTY.$"
 
 MahoganyTown_Gym_Text_PryceIntro:
     .string "POKéMON have many experiences\n"
