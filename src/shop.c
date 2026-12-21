@@ -991,15 +991,15 @@ struct LimitedShopItemFlag
 
 static const struct LimitedShopItemFlag sLimitedShopItemFlags[] =
 {
-    { ITEM_WHITE_HERB,      0x2FB },
-    { ITEM_MENTAL_HERB,     0x2FC },
-    { ITEM_POWER_HERB,      0x2FD },
-    { ITEM_FOCUS_SASH,      0x2FE },
-    { ITEM_AIR_BALLOON,     0x2FF },
-    { ITEM_RED_CARD,        0x300 },
-    { ITEM_EJECT_BUTTON,    0x301 },
-    { ITEM_EJECT_PACK,      0x302 },
-    { ITEM_WEAKNESS_POLICY, 0x303 },
+    { ITEM_WHITE_HERB,      FLAG_SHOP_BOUGHT_WHITE_HERB },
+    { ITEM_MENTAL_HERB,     FLAG_SHOP_BOUGHT_MENTAL_HERB },
+    { ITEM_POWER_HERB,      FLAG_SHOP_BOUGHT_POWER_HERB },
+    { ITEM_FOCUS_SASH,      FLAG_SHOP_BOUGHT_FOCUS_SASH },
+    { ITEM_AIR_BALLOON,     FLAG_SHOP_BOUGHT_AIR_BALLOON },
+    { ITEM_RED_CARD,        FLAG_SHOP_BOUGHT_RED_CARD },
+    { ITEM_EJECT_BUTTON,    FLAG_SHOP_BOUGHT_EJECT_BUTTON },
+    { ITEM_EJECT_PACK,      FLAG_SHOP_BOUGHT_EJECT_PACK },
+    { ITEM_WEAKNESS_POLICY, FLAG_SHOP_BOUGHT_WEAKNESS_POLICY },
 };
 
 static u16 GetLimitedShopItemFlag(u16 itemId)
