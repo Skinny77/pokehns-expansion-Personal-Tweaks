@@ -2589,25 +2589,53 @@ Level: 9
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 === TRAINER_GRUNT_23_HNS ===
-Name: GRUNT
-Class: Team Rocket Hns
-Pic: Rocket Grunt M Hns
+Name: VEX
+Class: Scientist Frlg
+Pic: Scientist Frlg
 Gender: Male
 Music: Rocket
-Double Battle: No
-AI: Check Bad Move
+Double Battle: Yes
+AI: Smart Trainer / Prediction / Try To Faint
 
-Golbat
-Level: 25
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+Toxtricity @ Throat Spray
+Level: 46
+Ability: Punk Rock
+Modest Nature
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Overdrive
+- Boomburst
+- Sludge Bomb
+- Protect
 
-Golbat
-Level: 25
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+Noivern @ Expert Belt
+Level: 47
+Ability: Telepathy
+Timid Nature
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Tailwind
+- Hyper Voice
+- Dragon Pulse
+- Protect
 
-Arbok
-Level: 30
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+Kommo-o @ Sitrus Berry
+Level: 47
+Ability: Soundproof
+Naive Nature
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Clanging Scales
+- Drain Punch
+- Flash Cannon
+- Protect
+
+Sableye @ Colbur Berry
+Level: 46
+Ability: Prankster
+Careful Nature
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Fake Out
+- Snarl
+- Will-O-Wisp
+- Protect
 
 === TRAINER_GRUNT_24_HNS ===
 Name: GRUNT
@@ -2723,7 +2751,7 @@ Level: 36
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 === TRAINER_GRUNT_29_HNS ===
-Name: JACKIE
+Name: EVELYN
 Class: Team Rocket Hns
 Pic: Rocket Grunt F Hns
 Gender: Female
@@ -11470,36 +11498,51 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 Name: ARIANA
 Class: Rocket Admin Hns
 Pic: Ariana Hns
-Gender: Male
+Gender: Female
 Music: Rocket
-Double Battle: No
-AI: Basic Trainer
+Double Battle: Yes
+AI: Smart Trainer / Prediction / Try To Faint
 Mugshot: Dark Red
-Items: Full Restore / Full Restore
 
-Arbok
-Level: 31
+Gyarados @ Wacan Berry
+Level: 47
+Ability: Intimidate
+Adamant Nature
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Leer
-- Poison Fang
-- Bite
-- Wrap
+- Waterfall
+- Crunch
+- Ice Fang
+- Protect
 
-Persian
-Level: 30
+Exploud @ Throat Spray
+Level: 46
+Ability: Soundproof
+Modest Nature
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Faint Attack
-- Pay Day
-- Mud Slap
-- Slash
+- Boomburst
+- Flamethrower
+- Ice Beam
+- Protect
 
-Vileplume
-Level: 30
+Arbok @ Black Sludge
+Level: 46
+Ability: Intimidate
+Jolly Nature
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Sweet Scent
-- Sleep Powder
-- Sludge Bomb
-- Giga Drain
+- Gunk Shot
+- Glare
+- Sucker Punch
+- Protect
+
+Houndoom @ Sitrus Berry
+Level: 47
+Ability: Flash Fire
+Timid Nature
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Heat Wave
+- Snarl
+- Dark Pulse
+- Protect
 
 === TRAINER_ARIANA_2_HNS ===
 Name: ARIANA
