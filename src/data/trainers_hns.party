@@ -10261,7 +10261,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Mud Shot
 - Flame Charge
 
-=== TRAINER_RIVAL_CHIKORITA_3_HNS ===
+=== TRAINER_RIVAL_CYNDAQUIL_3_HNS ===
 Name: {B_RIVAL_NAME}
 Class: Rival Hns
 Pic: Silver Hns
@@ -10649,7 +10649,7 @@ IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
 - Bite
 - Dig
 
-=== TRAINER_RIVAL_CHIKORITA_3_HNS ===
+=== TRAINER_RIVAL_TOTODILE_3_HNS ===
 Name: {B_RIVAL_NAME}
 Class: Rival Hns
 Pic: Silver Hns
