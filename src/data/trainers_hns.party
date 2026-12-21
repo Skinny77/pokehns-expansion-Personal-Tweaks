@@ -50,15 +50,61 @@ Pic: Collector
 Gender: Male
 Music: Hg Suspicious 1
 Double Battle: No
-AI: Check Bad Move
+AI: Smart Trainer
 
-Magnemite
-Level: 28
+Magneton
+Level: 42
+Ability: Sturdy
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+- Discharge
+- Flash Cannon
+- Tri Attack
+- Thunder Wave
 
-Porygon
-Level: 28
+Porygon2
+Level: 42
+Ability: Trace
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+- Tri Attack
+- Psybeam
+- Discharge
+- Recover
+
+Bronzong
+Level: 43
+Ability: Levitate
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+- Extrasensory
+- Gyro Ball
+- Rock Tomb
+- Confuse Ray
+
+Raichu
+Level: 43
+Ability: Static
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+- Thunderbolt
+- Grass Knot
+- Brick Break
+- Quick Attack
+
+Electrode
+Level: 43
+Ability: Soundproof
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+- Discharge
+- Light Screen
+- Swift
+- Thunder Wave
+
+Lanturn
+Level: 44
+Ability: Volt Absorb
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+- Surf
+- Discharge
+- Signal Beam
+- Confuse Ray
 
 === TRAINER_MARC_HNS ===
 Name: MARC
@@ -2677,21 +2723,67 @@ Level: 36
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 
 === TRAINER_GRUNT_29_HNS ===
-Name: GRUNT
+Name: JACKIE
 Class: Team Rocket Hns
 Pic: Rocket Grunt F Hns
-Gender: Male
+Gender: Female
 Music: Rocket
 Double Battle: No
-AI: Check Bad Move
+AI: Smart Trainer
 
-Arbok
-Level: 28
+Glaceon
+Level: 42
+Ability: Snow Cloak
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+- Ice Beam
+- Shadow Ball
+- Icy Wind
+- Quick Attack
 
-Sneasel
-Level: 28
+Sylveon
+Level: 42
+Ability: Cute Charm
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+- Moonblast
+- Draining Kiss
+- Swift
+- Light Screen
+
+Jolteon
+Level: 43
+Ability: Volt Absorb
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+- Thunderbolt
+- Shadow Ball
+- Pin Missile
+- Quick Attack
+
+Umbreon
+Level: 43
+Ability: Synchronize
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+- Payback
+- Feint Attack
+- Snarl
+- Confuse Ray
+
+Espeon
+Level: 43
+Ability: Synchronize
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+- Psychic
+- Dazzling Gleam
+- Swift
+- Reflect
+
+Vaporeon
+Level: 44
+Ability: Water Absorb
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+- Surf
+- Aurora Beam
+- Acid Armor
+- Quick Attack
 
 === TRAINER_GRUNT_30_HNS ===
 Name: GRUNT
@@ -2777,23 +2869,61 @@ Pic: Rocket Grunt M Hns
 Gender: Male
 Music: Rocket
 Double Battle: No
-AI: Check Bad Move
+AI: Smart Trainer
 
 Jynx
-Level: 28
+Level: 42
+Ability: Oblivious
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+- Ice Beam
+- Psychic
+- Draining Kiss
+- Energy Ball
 
-Poliwhirl
-Level: 28
+Poliwrath
+Level: 42
+Ability: Water Absorb
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+- Waterfall
+- Brick Break
+- Ice Punch
+- Body Slam
 
-Magmar
-Level: 28
+Magmortar
+Level: 43
+Ability: Flame Body
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+- Flamethrower
+- Thunderbolt
+- Brick Break
+- Clear Smog
 
-Electabuzz
-Level: 28
+Electivire
+Level: 43
+Ability: Motor Drive
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+- Thunder Punch
+- Fire Punch
+- Brick Break
+- Quick Attack
+
+Staraptor
+Level: 43
+Ability: Intimidate
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+- Aerial Ace
+- Close Combat
+- Take Down
+- Quick Attack
+
+Lickilicky
+Level: 44
+Ability: Own Tempo
+IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+- Body Slam
+- Power Whip
+- Earthquake
+- Rollout
 
 === TRAINER_ETO_3_HNS ===
 Name: ETO
