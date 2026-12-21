@@ -848,7 +848,7 @@
 #define FLAG_OLIVINE_GYM_NPC_TRADE_COMPLETED         0x302
 #define FLAG_ENABLE_CONDITION                       0x303
 #define FLAG_INFINITE_REPEL                         0x304 // Toggles Infinite Repel key item on/off
-#define FLAG_UNUSED_37                              0x305
+#define FLAG_GOT_SHINY_FROAKIE                      0x305
 #define FLAG_UNUSED_38                              0x306
 #define FLAG_UNUSED_39                              0x307
 #define HNS_UNUSED_COUNT                            40
