@@ -11415,84 +11415,68 @@ Pic: Petrel Hns
 Gender: Male
 Music: Rocket
 Double Battle: No
-AI: Basic Trainer
+AI: Smart Trainer / Prediction / Try To Faint
 Mugshot: Dark Red
-Items: Full Restore / Full Restore
 
-Pineco
-Level: 30
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Pin Missile
+Claydol @ Sitrus Berry
+Level: 44
+Ability: Levitate
+Relaxed Nature
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 0 Spe
+- Trick Room
+- Stealth Rock
+- Earth Power
+- Psychic
+
+Forretress @ Custap Berry
+Level: 44
+Ability: Sturdy
+Relaxed Nature
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 0 Spe
+- Stealth Rock
+- Gyro Ball
+- Bug Bite
 - Explosion
-- Spikes
-- Spike Cannon
 
-Larvitar
-Level: 30
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Rock Slide
-- Screech
-- Bite
-- Thrash
-
-Magcargo
-Level: 30
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Smog
-- Flamethrower
+Magcargo @ Passho Berry
+Level: 44
+Ability: Flame Body
+Quiet Nature
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 0 Spe
+- Lava Plume
 - Ancient Power
-- Curse
+- Earth Power
+- Yawn
 
-Cloyster
-Level: 30
+Cloyster @ Never-Melt Ice
+Level: 45
+Ability: Shell Armor
+Brave Nature
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 0 Spe
+- Icicle Spear
+- Rock Blast
+- Razor Shell
+- Ice Shard
+
+Weezing-Galar @ Black Sludge
+Level: 45
+Ability: Levitate
+Relaxed Nature
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 0 Spe
+- Sludge Bomb
+- Dazzling Gleam
+- Will-O-Wisp
+- Clear Smog
+
+Galvantula @ Magnet
+Level: 46
+Ability: Compound Eyes
+Timid Nature
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Ice Beam
-- Clamp
-- Spike Cannon
-- Surf
-
-=== TRAINER_PETREL_2_HNS ===
-Name: PETREL
-Class: Rocket Admin Hns
-Pic: Petrel Hns
-Gender: Male
-Music: Rocket
-Double Battle: No
-AI: Basic Trainer
-Mugshot: Dark Red
-Items: Full Restore / Full Restore
-
-Forretress
-Level: 38
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Pin Missile
-- Explosion
-- Spikes
-- Spike Cannon
-
-Pupitar
-Level: 38
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Rock Slide
-- Screech
-- Bite
-- Thrash
-
-Magcargo
-Level: 39
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Smog
-- Flamethrower
-- Ancient Power
-- Curse
-
-Cloyster
-Level: 38
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Ice Beam
-- Clamp
-- Spike Cannon
-- Surf
+- Thunder
+- Bug Buzz
+- Sticky Web
+- Volt Switch
 
 === TRAINER_ARIANA_1_HNS ===
 Name: ARIANA
