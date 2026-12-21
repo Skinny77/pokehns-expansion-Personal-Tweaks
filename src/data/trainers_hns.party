@@ -10060,57 +10060,69 @@ Pic: Silver Hns
 Gender: Male
 Music: Silver
 Double Battle: No
-AI: Basic Trainer
+AI: Smart Trainer / Prediction / Try To Faint
 Mugshot: Dark Red
-Items: Full Restore / Full Restore
+Items: Hyper Potion
 
-Ursaluna Bloodmoon @ Chesto Berry
-Level: 64
+Luxray @ Magnet
+Level: 44
+Ability: Intimidate
+Adamant Nature
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Hammer Arm
-- Moonblast
-- Ancient Power
-- Rest
-
-Crobat @ Leftovers
-Level: 64
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Air Slash
-- Venoshock
-- Dark Pulse
-- Facade
-
-Octillery @ Never Melt Ice
-Level: 64
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Surf
-- Ice Beam
-- Psybeam
-- Signal Beam
-
-Houndoom @ Charcoal
-Level: 64
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Fire Blast
-- Iron Tail
+- Thunder Fang
 - Crunch
-- Sunny Day
+- Ice Fang
+- Volt Switch
 
-Meganium @ Miracle Seed
-Level: 64
+Crobat @ Sharp Beak
+Level: 44
+Ability: Inner Focus
+Jolly Nature
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Synthesis
-- MoonBlast
-- Petal Blizzard
-- Body Slam
+- Cross Poison
+- Aerial Ace
+- U-turn
+- Bite
 
-Tyranitar @ Quick Claw
-Level: 64
+Ursaring @ Sitrus Berry
+Level: 45
+Ability: Guts
+Adamant Nature
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Crunch
+- Return
 - Earthquake
-- Stone Edge
-- Fire Fang
+- Crunch
+- Hammer Arm
+
+Alakazam @ Twisted Spoon
+Level: 45
+Ability: Inner Focus
+Timid Nature
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Psychic
+- Dazzling Gleam
+- Shadow Ball
+- Energy Ball
+
+Lucario @ Expert Belt
+Level: 45
+Ability: Inner Focus
+Naive Nature
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Aura Sphere
+- Flash Cannon
+- Extreme Speed
+- Ice Punch
+
+Meganium @ Big Root
+Level: 46
+Ability: Overgrow
+Modest Nature
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Giga Drain
+- Dazzling Gleam
+- Ancient Power
+- Synthesis
 
 === TRAINER_RIVAL_CHIKORITA_7_HNS ===
 Name: {B_RIVAL_NAME}
@@ -10448,57 +10460,69 @@ Pic: Silver Hns
 Gender: Male
 Music: Silver
 Double Battle: No
-AI: Basic Trainer
+AI: Smart Trainer / Prediction / Try To Faint
 Mugshot: Dark Red
-Items: Full Restore / Full Restore
+Items: Hyper Potion
 
-Ursaluna Bloodmoon @ Chesto Berry
-Level: 64
+Luxray @ Magnet
+Level: 44
+Ability: Intimidate
+Adamant Nature
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Hammer Arm
-- Moonblast
-- Ancient Power
-- Rest
-
-Crobat @ Leftovers
-Level: 64
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Air Slash
-- Venoshock
-- Dark Pulse
-- Facade
-
-Octillery @ Never Melt Ice
-Level: 64
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Surf
-- Ice Beam
-- Psybeam
-- Signal Beam
-
-Victreebel @ Scope Lens
-Level: 64
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Sludge Bomb
-- Razor Leaf
-- Sleep Powder
-- Growth
-
-Typhlosion @ Charcoal
-Level: 64
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Fire Blast
-- Earthquake
-- Iron Tail
-- Thunder Punch
-
-Tyranitar @ Quick Claw
-Level: 64
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Thunder Fang
 - Crunch
+- Ice Fang
+- Volt Switch
+
+Crobat @ Sharp Beak
+Level: 44
+Ability: Inner Focus
+Jolly Nature
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Cross Poison
+- Aerial Ace
+- U-turn
+- Bite
+
+Ursaring @ Sitrus Berry
+Level: 45
+Ability: Guts
+Adamant Nature
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Return
 - Earthquake
-- Stone Edge
-- Fire Fang
+- Crunch
+- Hammer Arm
+
+Alakazam @ Twisted Spoon
+Level: 45
+Ability: Inner Focus
+Timid Nature
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Psychic
+- Dazzling Gleam
+- Shadow Ball
+- Energy Ball
+
+Lucario @ Expert Belt
+Level: 45
+Ability: Inner Focus
+Naive Nature
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Aura Sphere
+- Flash Cannon
+- Extreme Speed
+- Ice Punch
+
+Typhlosion-Hisui @ Spell Tag
+Level: 46
+Ability: Blaze
+Timid Nature
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Flamethrower
+- Shadow Ball
+- Extrasensory
+- Will-O-Wisp
 
 === TRAINER_RIVAL_CYNDAQUIL_7_HNS ===
 Name: {B_RIVAL_NAME}
@@ -10836,57 +10860,69 @@ Pic: Silver Hns
 Gender: Male
 Music: Silver
 Double Battle: No
-AI: Basic Trainer
+AI: Smart Trainer / Prediction / Try To Faint
 Mugshot: Dark Red
-Items: Full Restore / Full Restore
+Items: Hyper Potion
 
-Ursaluna Bloodmoon @ Chesto Berry
-Level: 64
+Luxray @ Magnet
+Level: 44
+Ability: Intimidate
+Adamant Nature
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Thunder Fang
+- Crunch
+- Ice Fang
+- Volt Switch
+
+Crobat @ Sharp Beak
+Level: 44
+Ability: Inner Focus
+Jolly Nature
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Cross Poison
+- Aerial Ace
+- U-turn
+- Bite
+
+Ursaring @ Sitrus Berry
+Level: 45
+Ability: Guts
+Adamant Nature
+IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
+- Return
+- Earthquake
+- Crunch
 - Hammer Arm
-- Moonblast
-- Ancient Power
-- Rest
 
-Crobat @ Leftovers
-Level: 64
+Alakazam @ Twisted Spoon
+Level: 45
+Ability: Inner Focus
+Timid Nature
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Air Slash
-- Venoshock
-- Dark Pulse
-- Facade
+- Psychic
+- Dazzling Gleam
+- Shadow Ball
+- Energy Ball
 
-Victreebel @ Scope Lens
-Level: 64
+Lucario @ Expert Belt
+Level: 45
+Ability: Inner Focus
+Naive Nature
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Sludge Bomb
-- Razor Leaf
-- Sleep Powder
-- Growth
+- Aura Sphere
+- Flash Cannon
+- Extreme Speed
+- Ice Punch
 
-Houndoom @ Charcoal
-Level: 64
+Feraligatr @ Mystic Water
+Level: 46
+Ability: Torrent
+Adamant Nature
 IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Fire Blast
-- Iron Tail
+- Waterfall
 - Crunch
-- Double Team
-
-Feraligatr @ Scope Lens
-Level: 64
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Ice Beam
-- Surf
-- Slash
-- Earthquake
-
-Tyranitar @ Quick Claw
-Level: 64
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Crunch
-- Earthquake
-- Stone Edge
-- Fire Fang
+- Ice Fang
+- Aqua Jet
 
 === TRAINER_RIVAL_TOTODILE_7_HNS ===
 Name: {B_RIVAL_NAME}
