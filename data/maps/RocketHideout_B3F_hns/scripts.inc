@@ -1,7 +1,12 @@
 RocketHideout_B3F_hns_MapScripts::
 	map_script MAP_SCRIPT_ON_FRAME_TABLE, RocketHideout_B3F_OnFrame
 	map_script MAP_SCRIPT_ON_LOAD, RocketHideout_B3F_OnLoad
+	map_script MAP_SCRIPT_ON_TRANSITION, RocketHideout_B3F_OnTransition
 	.byte 0
+
+RocketHideout_B3F_OnTransition::
+	setflag FLAG_HIDE_ROCKETHIDEOUT3_SILVER
+	end
 
 RocketHideout_B3F_OnLoad::
 	call_if_set FLAG_HIDE_ROCKETHIDEOUT3_GATE, RocketHideout_B3F_HideGate
@@ -151,6 +156,27 @@ RocketHideout_B3F_Trigger_Silver::
 	waitmovement 0
 	turnobject OBJ_EVENT_ID_PLAYER, DIR_WEST
 	msgbox RocketHideout_B3F_Text_Rival, MSGBOX_DEFAULT
+	goto_if_eq VAR_STARTER_MON, 0, RocketHideout_B3F_EventScript_Silver_Battle_Cyndaquil
+	goto_if_eq VAR_STARTER_MON, 1, RocketHideout_B3F_EventScript_Silver_Battle_Totodile
+	goto_if_eq VAR_STARTER_MON, 2, RocketHideout_B3F_EventScript_Silver_Battle_Chikorita
+	release
+	end
+
+RocketHideout_B3F_EventScript_Silver_Battle_Cyndaquil::
+	trainerbattle_no_intro TRAINER_RIVAL_CYNDAQUIL_6_HNS, RocketHideout_B3F_Text_Rival_Win
+	goto RocketHideout_B3F_EventScript_SilverAfterBattle
+
+RocketHideout_B3F_EventScript_Silver_Battle_Totodile::
+	trainerbattle_no_intro TRAINER_RIVAL_TOTODILE_6_HNS, RocketHideout_B3F_Text_Rival_Win
+	goto RocketHideout_B3F_EventScript_SilverAfterBattle
+
+RocketHideout_B3F_EventScript_Silver_Battle_Chikorita::
+	trainerbattle_no_intro TRAINER_RIVAL_CHIKORITA_6_HNS, RocketHideout_B3F_Text_Rival_Win
+	goto RocketHideout_B3F_EventScript_SilverAfterBattle
+
+RocketHideout_B3F_EventScript_SilverAfterBattle::
+	playbgm MUS_HG_RIVAL_EXIT, FALSE
+	msgbox RocketHideout_B3F_Text_Rival_AfterBattle, MSGBOX_DEFAULT
 	closemessage
 	applymovement LOCALID_ROCKETHIDEOUT3_SILVER, RocketHideout_B3F_Movement_SilverLeave
 	waitmovement 0
@@ -292,10 +318,18 @@ RocketHideout_B3F_Text_Rival:
     .string "useless.\p"
     .string "I'm furious that I lost to a\n"
     .string "bleeding heart like him.\p"
-    .string "But it makes me question myself.\p"
+    .string "THIS IS ALL YOUR FAULT!\n"
+    .string "I'm taking it out on you!$"
+
+RocketHideout_B3F_Text_Rival_Win:
+    .string "What?! I lost again?!$"
+
+RocketHideout_B3F_Text_Rival_AfterBattle:
+    .string "…\p"
+    .string "This makes me question myself.\p"
     .string "Is there something I'm doing\n"
     .string "wrong?\p"
-    .string "Could it be that love made his\n"
+    .string "Could it be that love makes your\n"
     .string "team so powerful?$"
 
 @=======[PETREL]==============================================================================================================================
