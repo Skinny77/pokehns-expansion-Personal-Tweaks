@@ -226,6 +226,9 @@ MahoganyTown_Pokemart:
 	.2byte ITEM_PEAT_BLOCK
 	.2byte ITEM_AUSPICIOUS_ARMOR
 	.2byte ITEM_MALICIOUS_ARMOR
+	.2byte ITEM_SWEET_APPLE
+	.2byte ITEM_TART_APPLE
+	.2byte ITEM_SYRUPY_APPLE
 	.2byte ITEM_NONE
 	release
 	end
