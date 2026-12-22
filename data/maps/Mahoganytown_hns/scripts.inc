@@ -1,7 +1,12 @@
 Mahoganytown_hns_MapScripts::
 	map_script MAP_SCRIPT_ON_LOAD, Mahoganytown_OnLoad
 	map_script MAP_SCRIPT_ON_FRAME_TABLE, Mahoganytown_OnFrame
-	.byte 0
+	map_script MAP_SCRIPT_ON_TRANSITION, MahoganyTown_OnTransition
+
+MahoganyTown_OnTransition::
+	setweather WEATHER_NONE
+	doweather
+	end
 
 Mahoganytown_OnLoad::
 	call_if_ge VAR_MAHOGANY_TOWN_STATE, 13, MahoganyTown_EventScript_FixTree
