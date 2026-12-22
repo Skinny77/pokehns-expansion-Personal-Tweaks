@@ -224,6 +224,8 @@ MahoganyTown_Pokemart:
 	.2byte ITEM_MOON_STONE
 	.2byte ITEM_BLACK_AUGURITE
 	.2byte ITEM_PEAT_BLOCK
+	.2byte ITEM_AUSPICIOUS_ARMOR
+	.2byte ITEM_MALICIOUS_ARMOR
 	.2byte ITEM_NONE
 	release
 	end
