@@ -1,6 +1,17 @@
 MahoganyTown_Gym_hns_MapScripts::
+	map_script MAP_SCRIPT_ON_TRANSITION, MahoganyTown_Gym_OnTransition
 	.byte 0
 
+MahoganyTown_Gym_OnTransition:
+	goto_if_set FLAG_DEFEATED_MAHOGANY_GYM, MahoganyTown_Gym_OnTransition_Clear
+	setweather WEATHER_SNOW
+	doweather
+	end
+
+MahoganyTown_Gym_OnTransition_Clear:
+	setweather WEATHER_NONE
+	doweather
+	end
 
 MahoganyTown_Gym_EventScript_Statue::
 	lock
