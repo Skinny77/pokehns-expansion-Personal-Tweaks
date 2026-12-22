@@ -3,7 +3,7 @@ MahoganyTown_Gym_hns_MapScripts::
 	.byte 0
 
 MahoganyTown_Gym_OnTransition:
-	goto_if_set FLAG_DEFEATED_MAHOGANY_GYM, MahoganyTown_Gym_OnTransition_Clear
+	goto_if_set FLAG_DEFEATED_MAHOGANY_TOWN_GYM, MahoganyTown_Gym_OnTransition_Clear
 	setweather WEATHER_SNOW
 	doweather
 	end
