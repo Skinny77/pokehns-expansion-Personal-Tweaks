@@ -3527,11 +3527,11 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
     {
         .dexNotRequired = TRUE,
         .baseHP        = 65,
-        .baseAttack    = 76,
+        .baseAttack    = 86,
         .baseDefense   = 84,
         .baseSpeed     = 105,
         .baseSpAttack  = 54,
-        .baseSpDefense = 96,
+        .baseSpDefense = 116,
         .types = MON_TYPES(TYPE_NORMAL, TYPE_FIGHTING),
         .catchRate = 60,
         .expYield = (P_UPDATED_EXP_YIELDS >= GEN_5) ? 168 : 178,
